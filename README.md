@@ -167,3 +167,4 @@ pytest tests/ -v
 - RAG chatbot interface
 - Knowledge graph visualization
 - Domain-specific NER (biomedical / legal)
+# SearchSync
