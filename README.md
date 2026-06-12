@@ -1,4 +1,4 @@
-# Hybrid IR + IE System for arXiv Research Papers
+# SearchSync - Hybrid IR + IE System for arXiv Research Papers
 
 A Python-based academic project that combines **Information Retrieval (IR)** and **Information Extraction (IE)** to search and extract structured data from arXiv research papers.
 
