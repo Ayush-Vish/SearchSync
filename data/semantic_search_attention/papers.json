@@ -1,0 +1,1709 @@
+[
+  {
+    "id": "1312.5150v1",
+    "title": "Semantic Jira - Semantic Expert Finder in the Bug Tracking Tool Jira",
+    "abstract": "The semantic expert recommender extension for the Jira bug tracking system semantically searches for similar tickets in Jira and recommends experts and links to existing organizational (Wiki) knowledge for each ticket. This helps to avoid redundant work and supports the search and collaboration with experts in the project management and maintenance phase based on semantically enriched tickets in Jira.",
+    "authors": [
+      "Velten Heyn",
+      "Adrian Paschke"
+    ],
+    "categories": [
+      "cs.SE"
+    ],
+    "published": "2013-12-18T14:20:04Z",
+    "url": "http://arxiv.org/abs/1312.5150v1"
+  },
+  {
+    "id": "2208.00791v1",
+    "title": "Partial Connection Based on Channel Attention for Differentiable Neural Architecture Search",
+    "abstract": "Differentiable neural architecture search (DARTS), as a gradient-guided search method, greatly reduces the cost of computation and speeds up the search. In DARTS, the architecture parameters are introduced to the candidate operations, but the parameters of some weight-equipped operations may not be trained well in the initial stage, which causes unfair competition between candidate operations. The weight-free operations appear in large numbers which results in the phenomenon of performance crash. Besides, a lot of memory will be occupied during training supernet which causes the memory utilization to be low. In this paper, a partial channel connection based on channel attention for differentiable neural architecture search (ADARTS) is proposed. Some channels with higher weights are selected through the attention mechanism and sent into the operation space while the other channels are directly contacted with the processed channels. Selecting a few channels with higher attention weights can better transmit important feature information into the search space and greatly improve search efficiency and memory utilization. The instability of network structure caused by random selection can also be avoided. The experimental results show that ADARTS achieved 2.46% and 17.06% classification error rates on CIFAR-10 and CIFAR-100, respectively. ADARTS can effectively solve the problem that too many skip connections appear in the search process and obtain network structures with better performance.",
+    "authors": [
+      "Yu Xue",
+      "Jiafeng Qin"
+    ],
+    "categories": [
+      "cs.LG"
+    ],
+    "published": "2022-08-01T12:05:55Z",
+    "url": "http://arxiv.org/abs/2208.00791v1"
+  },
+  {
+    "id": "2504.08280v2",
+    "title": "PNE-SGAN: Probabilistic NDT-Enhanced Semantic Graph Attention Network for LiDAR Loop Closure Detection",
+    "abstract": "LiDAR loop closure detection (LCD) is crucial for consistent Simultaneous Localization and Mapping (SLAM) but faces challenges in robustness and accuracy. Existing methods, including semantic graph approaches, often suffer from coarse geometric representations and lack temporal robustness against noise, dynamics, and viewpoint changes. We introduce PNE-SGAN, a Probabilistic NDT-Enhanced Semantic Graph Attention Network, to overcome these limitations. PNE-SGAN enhances semantic graphs by using Normal Distributions Transform (NDT) covariance matrices as rich, discriminative geometric node features, processed via a Graph Attention Network (GAT). Crucially, it integrates graph similarity scores into a probabilistic temporal filtering framework (modeled as an HMM/Bayes filter), incorporating uncertain odometry for motion modeling and utilizing forward-backward smoothing to effectively handle ambiguities. Evaluations on challenging KITTI sequences (00 and 08) demonstrate state-of-the-art performance, achieving Average Precision of 96.2\\% and 95.1\\%, respectively. PNE-SGAN significantly outperforms existing methods, particularly in difficult bidirectional loop scenarios where others falter. By synergizing detailed NDT geometry with principled probabilistic temporal reasoning, PNE-SGAN offers a highly accurate and robust solution for LiDAR LCD, enhancing SLAM reliability in complex, large-scale environments.",
+    "authors": [
+      "Xiong Li",
+      "Shulei Liu",
+      "Xingning Chen",
+      "Yisong Wu",
+      "Dong Zhu"
+    ],
+    "categories": [
+      "cs.CV",
+      "cs.RO"
+    ],
+    "published": "2025-04-11T06:25:11Z",
+    "url": "http://arxiv.org/abs/2504.08280v2"
+  },
+  {
+    "id": "2006.07180v1",
+    "title": "High-Level ETL for Semantic Data Warehouses -- Full Version",
+    "abstract": "The popularity of the Semantic Web (SW) encourages organizations to organize and publish semantic data using the RDF model. This growth poses new requirements to Business Intelligence (BI) technologies to enable On-Line Analytical Processing (OLAP)-like analysis over semantic data. The incorporation of semantic data into a Data Warehouse (DW) is not supported by the traditional Extract-Transform-Load (ETL) tools because they do not consider semantic issues in the integration process. In this paper, we propose a layer-based integration process and a set of high-level RDF-based ETL constructs required to define, map, extract, process, transform, integrate, update, and load (multidimensional) semantic data. Different to other ETL tools, we automate the ETL data flows by creating metadata at the schema level. Therefore, it relieves ETL developers from the burden of manual mapping at the ETL operation level. We create a prototype, named Semantic ETL Construct (SETLCONSTRUCT), based on the innovative ETL constructs proposed here. To evaluate SETLCONSTRUCT, we create a multidimensional semantic DW by integrating a Danish Business dataset and an EU Subsidy dataset using it and compare it with the previous programmable framework SETLPROG in terms of productivity, development time and performance. The evaluation shows that 1) SETLCONSTRUCT uses 92% fewer Number of Typed Characters (NOTC) than SETLPROG, and SETLAUTO (the extension of SETLCONSTRUCT for generating ETL execution flow automatically) further reduces the Number of Used Concepts (NOUC) by another 25%; 2) using SETLCONSTRUCT, the development time is almost cut in half compared to SETLPROG, and is cut by another 27% using SETLAUTO; 3) SETLCONSTRUCT is scalable and has similar performance compared to SETLPROG.",
+    "authors": [
+      "Rudra Pratap Deb Nath",
+      "Oscar Romero",
+      "Torben Bach Pedersen",
+      "Katja Hose"
+    ],
+    "categories": [
+      "cs.DB"
+    ],
+    "published": "2020-06-12T13:35:24Z",
+    "url": "http://arxiv.org/abs/2006.07180v1"
+  },
+  {
+    "id": "2405.05431v2",
+    "title": "Searching for Programmatic Policies in Semantic Spaces",
+    "abstract": "Syntax-guided synthesis is commonly used to generate programs encoding policies. In this approach, the set of programs, that can be written in a domain-specific language defines the search space, and an algorithm searches within this space for programs that encode strong policies. In this paper, we propose an alternative method for synthesizing programmatic policies, where we search within an approximation of the language's semantic space. We hypothesized that searching in semantic spaces is more sample-efficient compared to syntax-based spaces. Our rationale is that the search is more efficient if the algorithm evaluates different agent behaviors as it searches through the space, a feature often missing in syntax-based spaces. This is because small changes in the syntax of a program often do not result in different agent behaviors. We define semantic spaces by learning a library of programs that present different agent behaviors. Then, we approximate the semantic space by defining a neighborhood function for local search algorithms, where we replace parts of the current candidate program with programs from the library. We evaluated our hypothesis in a real-time strategy game called MicroRTS. Empirical results support our hypothesis that searching in semantic spaces can be more sample-efficient than searching in syntax-based spaces.",
+    "authors": [
+      "Rubens O. Moraes",
+      "Levi H. S. Lelis"
+    ],
+    "categories": [
+      "cs.LG",
+      "cs.AI",
+      "cs.PL"
+    ],
+    "published": "2024-05-08T21:24:49Z",
+    "url": "http://arxiv.org/abs/2405.05431v2"
+  },
+  {
+    "id": "2204.08084v3",
+    "title": "Learning 3D Semantics from Pose-Noisy 2D Images with Hierarchical Full Attention Network",
+    "abstract": "We propose a novel framework to learn 3D point cloud semantics from 2D multi-view image observations containing pose error. On the one hand, directly learning from the massive, unstructured and unordered 3D point cloud is computationally and algorithmically more difficult than learning from compactly-organized and context-rich 2D RGB images. On the other hand, both LiDAR point cloud and RGB images are captured in standard automated-driving datasets. This motivates us to conduct a \"task transfer\" paradigm so that 3D semantic segmentation benefits from aggregating 2D semantic cues, albeit pose noises are contained in 2D image observations. Among all difficulties, pose noise and erroneous prediction from 2D semantic segmentation approaches are the main challenges for the task transfer. To alleviate the influence of those factor, we perceive each 3D point using multi-view images and for each single image a patch observation is associated. Moreover, the semantic labels of a block of neighboring 3D points are predicted simultaneously, enabling us to exploit the point structure prior to further improve the performance. A hierarchical full attention network~(HiFANet) is designed to sequentially aggregates patch, bag-of-frames and inter-point semantic cues, with hierarchical attention mechanism tailored for different level of semantic cues. Also, each preceding attention block largely reduces the feature size before feeding to the next attention block, making our framework slim. Experiment results on Semantic-KITTI show that the proposed framework outperforms existing 3D point cloud based methods significantly, it requires much less training data and exhibits tolerance to pose noise. The code is available at https://github.com/yuhanghe01/HiFANet.",
+    "authors": [
+      "Yuhang He",
+      "Lin Chen",
+      "Junkun Xie",
+      "Long Chen"
+    ],
+    "categories": [
+      "cs.CV"
+    ],
+    "published": "2022-04-17T20:24:26Z",
+    "url": "http://arxiv.org/abs/2204.08084v3"
+  },
+  {
+    "id": "0807.4618v1",
+    "title": "AceWiki: A Natural and Expressive Semantic Wiki",
+    "abstract": "We present AceWiki, a prototype of a new kind of semantic wiki using the controlled natural language Attempto Controlled English (ACE) for representing its content. ACE is a subset of English with a restricted grammar and a formal semantics. The use of ACE has two important advantages over existing semantic wikis. First, we can improve the usability and achieve a shallow learning curve. Second, ACE is more expressive than the formal languages of existing semantic wikis. Our evaluation shows that people who are not familiar with the formal foundations of the Semantic Web are able to deal with AceWiki after a very short learning phase and without the help of an expert.",
+    "authors": [
+      "Tobias Kuhn"
+    ],
+    "categories": [
+      "cs.HC",
+      "cs.AI"
+    ],
+    "published": "2008-07-29T09:54:44Z",
+    "url": "http://arxiv.org/abs/0807.4618v1"
+  },
+  {
+    "id": "1403.0068v1",
+    "title": "Semantic Annotation and Search for Educational Resources Supporting Distance Learning",
+    "abstract": "Multimedia educational resources play an important role in education, particularly for distance learning environments. With the rapid growth of the multimedia web, large numbers of education articles video resources are increasingly being created by several different organizations. It is crucial to explore, share, reuse, and link these educational resources for better e-learning experiences. Most of the video resources are currently annotated in an isolated way, which means that they lack semantic connections. Thus, providing the facilities for annotating these video resources is highly demanded. These facilities create the semantic connections among video resources and allow their metadata to be understood globally. Adopting Linked Data technology, this paper introduces a video annotation and browser platform with two online tools: Notitia and Sansu-Wolke. Notitia enables users to semantically annotate video resources using vocabularies defined in the Linked Data cloud. Sansu-Wolke allows users to browse semantically linked educational video resources with enhanced web information from different online resources. In the prototype development, the platform uses existing video resources for education articles. The result of the initial development demonstrates the benefits of applying Linked Data technology in the aspects of reusability, scalability, and extensibility",
+    "authors": [
+      "C. Nithya",
+      "K. Saravanan"
+    ],
+    "categories": [
+      "cs.IR",
+      "cs.CY",
+      "cs.DL"
+    ],
+    "published": "2014-03-01T09:26:35Z",
+    "url": "http://arxiv.org/abs/1403.0068v1"
+  },
+  {
+    "id": "2401.11841v1",
+    "title": "Semantic Web Technology for Agent Communication Protocols",
+    "abstract": "One relevant aspect in the development of the Semantic Web framework is the achievement of a real inter-agents communication capability at the semantic level. The agents should be able to communicate and understand each other using standard communication protocols freely, that is, without needing a laborious a priori preparation, before the communication takes place. For that setting we present in this paper a proposal that promotes to describe standard communication protocols using Semantic Web technology (specifically, OWL-DL and SWRL). Those protocols are constituted by communication acts. In our proposal those communication acts are described as terms that belong to a communication acts ontology, that we have developed, called CommOnt. The intended semantics associated to the communication acts in the ontology is expressed through social commitments that are formalized as fluents in the Event Calculus. In summary, OWL-DL reasoners and rule engines help in our proposal for reasoning about protocols. We define some comparison relationships (dealing with notions of equivalence and specialization) between protocols used by agents from different systems.",
+    "authors": [
+      "Idoia Berges",
+      "Jes\u00fas Berm\u00fadez",
+      "Alfredo Go\u00f1i",
+      "Arantza Illarramendi"
+    ],
+    "categories": [
+      "cs.MA"
+    ],
+    "published": "2024-01-22T10:58:51Z",
+    "url": "http://arxiv.org/abs/2401.11841v1"
+  },
+  {
+    "id": "1302.1393v1",
+    "title": "Semantic integration process of business components to support information system designers",
+    "abstract": "The present work is inscribed within the intersection of two scientific thematic: the engineering by reuse of components and ontologies alignment. The integration of Business Components (BC) is a research problem that has been identified in the field of engineering by reuse. Our proposal aims to provide assistance to designers of information systems in the integration phase. It is a process guided by domain ontology to provide semantic integration of BC. This process allows the detection and resolution of semantic conflicts naming type encountered in the process of integration of BC.",
+    "authors": [
+      "Hicham Elasri",
+      "Abderrahim Sekkaki"
+    ],
+    "categories": [
+      "cs.SE"
+    ],
+    "published": "2013-02-06T15:01:33Z",
+    "url": "http://arxiv.org/abs/1302.1393v1"
+  },
+  {
+    "id": "2209.08575v1",
+    "title": "SegNeXt: Rethinking Convolutional Attention Design for Semantic Segmentation",
+    "abstract": "We present SegNeXt, a simple convolutional network architecture for semantic segmentation. Recent transformer-based models have dominated the field of semantic segmentation due to the efficiency of self-attention in encoding spatial information. In this paper, we show that convolutional attention is a more efficient and effective way to encode contextual information than the self-attention mechanism in transformers. By re-examining the characteristics owned by successful segmentation models, we discover several key components leading to the performance improvement of segmentation models. This motivates us to design a novel convolutional attention network that uses cheap convolutional operations. Without bells and whistles, our SegNeXt significantly improves the performance of previous state-of-the-art methods on popular benchmarks, including ADE20K, Cityscapes, COCO-Stuff, Pascal VOC, Pascal Context, and iSAID. Notably, SegNeXt outperforms EfficientNet-L2 w/ NAS-FPN and achieves 90.6% mIoU on the Pascal VOC 2012 test leaderboard using only 1/10 parameters of it. On average, SegNeXt achieves about 2.0% mIoU improvements compared to the state-of-the-art methods on the ADE20K datasets with the same or fewer computations. Code is available at https://github.com/uyzhang/JSeg (Jittor) and https://github.com/Visual-Attention-Network/SegNeXt (Pytorch).",
+    "authors": [
+      "Meng-Hao Guo",
+      "Cheng-Ze Lu",
+      "Qibin Hou",
+      "Zhengning Liu",
+      "Ming-Ming Cheng",
+      "Shi-Min Hu"
+    ],
+    "categories": [
+      "cs.CV"
+    ],
+    "published": "2022-09-18T14:33:49Z",
+    "url": "http://arxiv.org/abs/2209.08575v1"
+  },
+  {
+    "id": "1911.08877v1",
+    "title": "Improving Semantic Segmentation of Aerial Images Using Patch-based Attention",
+    "abstract": "The trade-off between feature representation power and spatial localization accuracy is crucial for the dense classification/semantic segmentation of aerial images. High-level features extracted from the late layers of a neural network are rich in semantic information, yet have blurred spatial details; low-level features extracted from the early layers of a network contain more pixel-level information, but are isolated and noisy. It is therefore difficult to bridge the gap between high and low-level features due to their difference in terms of physical information content and spatial distribution. In this work, we contribute to solve this problem by enhancing the feature representation in two ways. On the one hand, a patch attention module (PAM) is proposed to enhance the embedding of context information based on a patch-wise calculation of local attention. On the other hand, an attention embedding module (AEM) is proposed to enrich the semantic information of low-level features by embedding local focus from high-level features. Both of the proposed modules are light-weight and can be applied to process the extracted features of convolutional neural networks (CNNs). Experiments show that, by integrating the proposed modules into the baseline Fully Convolutional Network (FCN), the resulting local attention network (LANet) greatly improves the performance over the baseline and outperforms other attention based methods on two aerial image datasets.",
+    "authors": [
+      "Lei Ding",
+      "Hao Tang",
+      "Lorenzo Bruzzone"
+    ],
+    "categories": [
+      "cs.CV"
+    ],
+    "published": "2019-11-20T13:12:04Z",
+    "url": "http://arxiv.org/abs/1911.08877v1"
+  },
+  {
+    "id": "1702.04292v1",
+    "title": "Integrating Three Mechanisms of Visual Attention for Active Visual Search",
+    "abstract": "Algorithms for robotic visual search can benefit from the use of visual attention methods in order to reduce computational costs. Here, we describe how three distinct mechanisms of visual attention can be integrated and productively used to improve search performance. The first is viewpoint selection as has been proposed earlier using a greedy search over a probabilistic occupancy grid representation. The second is top-down object-based attention using a histogram backprojection method, also previously described. The third is visual saliency. This is novel in the sense that it is not used as a region-of-interest method for the current image but rather as a noncombinatorial form of look-ahead in search for future viewpoint selection. Additionally, the integration of these three attentional schemes within a single framework is unique and not previously studied. We examine our proposed method in scenarios where little or no information regarding the environment is available. Through extensive experiments on a mobile robot, we show that our method improves visual search performance by reducing the time and number of actions required.",
+    "authors": [
+      "Amir Rasouli",
+      "John K. Tsotsos"
+    ],
+    "categories": [
+      "cs.CV",
+      "cs.RO"
+    ],
+    "published": "2017-02-14T17:06:37Z",
+    "url": "http://arxiv.org/abs/1702.04292v1"
+  },
+  {
+    "id": "2212.01485v4",
+    "title": "A Theory of Semantic Communication",
+    "abstract": "Semantic communication is an emerging research area that has gained a wide range of attention recently. Despite this growing interest, there remains a notable absence of a comprehensive and widely-accepted framework for characterizing semantic communication. This paper introduces a new conceptualization of semantic communication and formulates two fundamental problems, which we term language exploitation and language design. Our contention is that the challenge of language design can be effectively situated within the broader framework of joint source-channel coding theory, underpinned by a comprehensive end-to-end distortion metric. To tackle the language exploitation problem, we put forth three approaches: semantic encoding, semantic decoding, and a synergistic combination of both in the form of combined semantic encoding and decoding. Furthermore, we establish the semantic distortion-cost region as a critical framework for assessing the language exploitation problem. For each of the three proposed approaches, the achievable distortion-cost region is characterized. Overall, this paper aims to shed light on the intricate dynamics of semantic communication, paving the way for a deeper understanding of this evolving field.",
+    "authors": [
+      "Yulin Shao",
+      "Qi Cao",
+      "Deniz Gunduz"
+    ],
+    "categories": [
+      "cs.IT"
+    ],
+    "published": "2022-12-02T23:18:21Z",
+    "url": "http://arxiv.org/abs/2212.01485v4"
+  },
+  {
+    "id": "2309.05113v1",
+    "title": "Personalized Search Via Neural Contextual Semantic Relevance Ranking",
+    "abstract": "Existing neural relevance models do not give enough consideration for query and item context information which diversifies the search results to adapt for personal preference. To bridge this gap, this paper presents a neural learning framework to personalize document ranking results by leveraging the signals to capture how the document fits into users' context. In particular, it models the relationships between document content and user query context using both lexical representations and semantic embeddings such that the user's intent can be better understood by data enrichment of personalized query context information. Extensive experiments performed on the search dataset, demonstrate the effectiveness of the proposed method.",
+    "authors": [
+      "Deguang Kong",
+      "Daniel Zhou",
+      "Zhiheng Huang",
+      "Steph Sigalas"
+    ],
+    "categories": [
+      "cs.IR"
+    ],
+    "published": "2023-09-10T19:01:12Z",
+    "url": "http://arxiv.org/abs/2309.05113v1"
+  },
+  {
+    "id": "2310.06848v1",
+    "title": "DeepTriNet: A Tri-Level Attention Based DeepLabv3+ Architecture for Semantic Segmentation of Satellite Images",
+    "abstract": "The segmentation of satellite images is crucial in remote sensing applications. Existing methods face challenges in recognizing small-scale objects in satellite images for semantic segmentation primarily due to ignoring the low-level characteristics of the underlying network and due to containing distinct amounts of information by different feature maps. Thus, in this research, a tri-level attention-based DeepLabv3+ architecture (DeepTriNet) is proposed for the semantic segmentation of satellite images. The proposed hybrid method combines squeeze-and-excitation networks (SENets) and tri-level attention units (TAUs) with the vanilla DeepLabv3+ architecture, where the TAUs are used to bridge the semantic feature gap among encoders output and the SENets used to put more weight on relevant features. The proposed DeepTriNet finds which features are the more relevant and more generalized way by its self-supervision rather we annotate them. The study showed that the proposed DeepTriNet performs better than many conventional techniques with an accuracy of 98% and 77%, IoU 80% and 58%, precision 88% and 68%, and recall of 79% and 55% on the 4-class Land-Cover.ai dataset and the 15-class GID-2 dataset respectively. The proposed method will greatly contribute to natural resource management and change detection in rural and urban regions through efficient and semantic satellite image segmentation",
+    "authors": [
+      "Tareque Bashar Ovi",
+      "Shakil Mosharrof",
+      "Nomaiya Bashree",
+      "Md Shofiqul Islam",
+      "Muhammad Nazrul Islam"
+    ],
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "published": "2023-09-05T18:35:34Z",
+    "url": "http://arxiv.org/abs/2310.06848v1"
+  },
+  {
+    "id": "1102.0831v1",
+    "title": "Intelligent Semantic Web Search Engines: A Brief Survey",
+    "abstract": "The World Wide Web (WWW) allows the people to share the information (data) from the large database repositories globally. The amount of information grows billions of databases. We need to search the information will specialize tools known generically search engine. There are many of search engines available today, retrieving meaningful information is difficult. However to overcome this problem in search engines to retrieve meaningful information intelligently, semantic web technologies are playing a major role. In this paper we present survey on the search engine generations and the role of search engines in intelligent web and semantic search technologies.",
+    "authors": [
+      "G. Madhu",
+      "Dr. A. Govardhan",
+      "Dr. T. V. Rajinikanth"
+    ],
+    "categories": [
+      "cs.AI"
+    ],
+    "published": "2011-02-04T03:56:09Z",
+    "url": "http://arxiv.org/abs/1102.0831v1"
+  },
+  {
+    "id": "2202.09741v5",
+    "title": "Visual Attention Network",
+    "abstract": "While originally designed for natural language processing tasks, the self-attention mechanism has recently taken various computer vision areas by storm. However, the 2D nature of images brings three challenges for applying self-attention in computer vision. (1) Treating images as 1D sequences neglects their 2D structures. (2) The quadratic complexity is too expensive for high-resolution images. (3) It only captures spatial adaptability but ignores channel adaptability. In this paper, we propose a novel linear attention named large kernel attention (LKA) to enable self-adaptive and long-range correlations in self-attention while avoiding its shortcomings. Furthermore, we present a neural network based on LKA, namely Visual Attention Network (VAN). While extremely simple, VAN surpasses similar size vision transformers(ViTs) and convolutional neural networks(CNNs) in various tasks, including image classification, object detection, semantic segmentation, panoptic segmentation, pose estimation, etc. For example, VAN-B6 achieves 87.8% accuracy on ImageNet benchmark and set new state-of-the-art performance (58.2 PQ) for panoptic segmentation. Besides, VAN-B2 surpasses Swin-T 4% mIoU (50.1 vs. 46.1) for semantic segmentation on ADE20K benchmark, 2.6% AP (48.8 vs. 46.2) for object detection on COCO dataset. It provides a novel method and a simple yet strong baseline for the community. Code is available at https://github.com/Visual-Attention-Network.",
+    "authors": [
+      "Meng-Hao Guo",
+      "Cheng-Ze Lu",
+      "Zheng-Ning Liu",
+      "Ming-Ming Cheng",
+      "Shi-Min Hu"
+    ],
+    "categories": [
+      "cs.CV"
+    ],
+    "published": "2022-02-20T06:35:18Z",
+    "url": "http://arxiv.org/abs/2202.09741v5"
+  },
+  {
+    "id": "2003.06561v1",
+    "title": "Semantically-Enriched Search Engine for Geoportals: A Case Study with ArcGIS Online",
+    "abstract": "Many geoportals such as ArcGIS Online are established with the goal of improving geospatial data reusability and achieving intelligent knowledge discovery. However, according to previous research, most of the existing geoportals adopt Lucene-based techniques to achieve their core search functionality, which has a limited ability to capture the user's search intentions. To better understand a user's search intention, query expansion can be used to enrich the user's query by adding semantically similar terms. In the context of geoportals and geographic information retrieval, we advocate the idea of semantically enriching a user's query from both geospatial and thematic perspectives. In the geospatial aspect, we propose to enrich a query by using both place partonomy and distance decay. In terms of the thematic aspect, concept expansion and embedding-based document similarity are used to infer the implicit information hidden in a user's query. This semantic query expansion 1 2 G. Mai et al. framework is implemented as a semantically-enriched search engine using ArcGIS Online as a case study. A benchmark dataset is constructed to evaluate the proposed framework. Our evaluation results show that the proposed semantic query expansion framework is very effective in capturing a user's search intention and significantly outperforms a well-established baseline-Lucene's practical scoring function-with more than 3.0 increments in DCG@K (K=3,5,10).",
+    "authors": [
+      "Gengchen Mai",
+      "Krzysztof Janowicz",
+      "Sathya Prasad",
+      "Meilin Shi",
+      "Ling Cai",
+      "Rui Zhu",
+      "Blake Regalia",
+      "Ni Lao"
+    ],
+    "categories": [
+      "cs.IR",
+      "cs.CL"
+    ],
+    "published": "2020-03-14T06:16:30Z",
+    "url": "http://arxiv.org/abs/2003.06561v1"
+  },
+  {
+    "id": "1603.00260v1",
+    "title": "Event Search and Analytics: Detecting Events in Semantically Annotated Corpora for Search and Analytics",
+    "abstract": "In this article, I present the questions that I seek to answer in my PhD research. I posit to analyze natural language text with the help of semantic annotations and mine important events for navigating large text corpora. Semantic annotations such as named entities, geographic locations, and temporal expressions can help us mine events from the given corpora. These events thus provide us with useful means to discover the locked knowledge in them. I pose three problems that can help unlock this knowledge vault in semantically annotated text corpora: i. identifying important events; ii. semantic search; and iii. event analytics.",
+    "authors": [
+      "Dhruv Gupta"
+    ],
+    "categories": [
+      "cs.IR",
+      "cs.CL"
+    ],
+    "published": "2016-03-01T13:14:33Z",
+    "url": "http://arxiv.org/abs/1603.00260v1"
+  },
+  {
+    "id": "2508.17807v2",
+    "title": "Attention Debiasing for Token Pruning in Vision Language Models",
+    "abstract": "Vision-language models (VLMs) typically encode substantially more visual tokens than text tokens, resulting in significant token redundancy. Pruning uninformative visual tokens is therefore crucial for improving computational efficiency, and language-to-vision attention has become a widely used importance criterion for this purpose. However, we find that attention in VLMs is systematically biased. It disproportionately favors tokens appearing later in the sequence, manifesting as over-attention to lower image regions, and assigns inflated scores to semantically empty padding tokens. These behaviors stem from intrinsic recency bias and attention sink effects inherited from large language models (LLMs), and they distort attention-based pruning by preserving irrelevant visual content. To derive a pruning criterion better aligned with semantic relevance, we introduce two lightweight yet effective debiasing techniques that restore the reliability of attention. The first compensates for positional distortions by removing recency-induced attention trends, producing a content-aware and position-agnostic importance measure. The second suppresses attention sink effects by eliminating spurious attention on padding tokens. Our method is model-agnostic, pruning-method-agnostic, and task-agnostic, enabling plug-and-play integration with existing VLM pruning models. Despite its simplicity, our approach consistently delivers strong performance gains. We evaluate our method on ten vision-language benchmarks spanning both image-based and video-based tasks, in comparison with seven state-of-the-art visual token pruning methods and across two representative VLM architectures. Our method achieves substantial performance gains, demonstrating strong effectiveness and generalizability. Our code is available at https://github.com/intcomp/attention-bias.",
+    "authors": [
+      "Kai Zhao",
+      "Wubang Yuan",
+      "Yuchen Lin",
+      "Liting Ruan",
+      "Xiaofeng Lu",
+      "Deng-Ping Fan",
+      "Ming-Ming Cheng",
+      "Dan Zeng"
+    ],
+    "categories": [
+      "cs.CV"
+    ],
+    "published": "2025-08-25T08:56:32Z",
+    "url": "http://arxiv.org/abs/2508.17807v2"
+  },
+  {
+    "id": "2404.05163v1",
+    "title": "Semantic Flow: Learning Semantic Field of Dynamic Scenes from Monocular Videos",
+    "abstract": "In this work, we pioneer Semantic Flow, a neural semantic representation of dynamic scenes from monocular videos. In contrast to previous NeRF methods that reconstruct dynamic scenes from the colors and volume densities of individual points, Semantic Flow learns semantics from continuous flows that contain rich 3D motion information. As there is 2D-to-3D ambiguity problem in the viewing direction when extracting 3D flow features from 2D video frames, we consider the volume densities as opacity priors that describe the contributions of flow features to the semantics on the frames. More specifically, we first learn a flow network to predict flows in the dynamic scene, and propose a flow feature aggregation module to extract flow features from video frames. Then, we propose a flow attention module to extract motion information from flow features, which is followed by a semantic network to output semantic logits of flows. We integrate the logits with volume densities in the viewing direction to supervise the flow features with semantic labels on video frames. Experimental results show that our model is able to learn from multiple dynamic scenes and supports a series of new tasks such as instance-level scene editing, semantic completions, dynamic scene tracking and semantic adaption on novel scenes. Codes are available at https://github.com/tianfr/Semantic-Flow/.",
+    "authors": [
+      "Fengrui Tian",
+      "Yueqi Duan",
+      "Angtian Wang",
+      "Jianfei Guo",
+      "Shaoyi Du"
+    ],
+    "categories": [
+      "cs.CV"
+    ],
+    "published": "2024-04-08T03:06:19Z",
+    "url": "http://arxiv.org/abs/2404.05163v1"
+  },
+  {
+    "id": "2105.02358v2",
+    "title": "Beyond Self-attention: External Attention using Two Linear Layers for Visual Tasks",
+    "abstract": "Attention mechanisms, especially self-attention, have played an increasingly important role in deep feature representation for visual tasks. Self-attention updates the feature at each position by computing a weighted sum of features using pair-wise affinities across all positions to capture the long-range dependency within a single sample. However, self-attention has quadratic complexity and ignores potential correlation between different samples. This paper proposes a novel attention mechanism which we call external attention, based on two external, small, learnable, shared memories, which can be implemented easily by simply using two cascaded linear layers and two normalization layers; it conveniently replaces self-attention in existing popular architectures. External attention has linear complexity and implicitly considers the correlations between all data samples. We further incorporate the multi-head mechanism into external attention to provide an all-MLP architecture, external attention MLP (EAMLP), for image classification. Extensive experiments on image classification, object detection, semantic segmentation, instance segmentation, image generation, and point cloud analysis reveal that our method provides results comparable or superior to the self-attention mechanism and some of its variants, with much lower computational and memory costs.",
+    "authors": [
+      "Meng-Hao Guo",
+      "Zheng-Ning Liu",
+      "Tai-Jiang Mu",
+      "Shi-Min Hu"
+    ],
+    "categories": [
+      "cs.CV"
+    ],
+    "published": "2021-05-05T22:29:52Z",
+    "url": "http://arxiv.org/abs/2105.02358v2"
+  },
+  {
+    "id": "1511.05802v1",
+    "title": "What Users See - Structures in Search Engine Results Pages",
+    "abstract": "This paper investigates the composition of search engine results pages. We define what elements the most popular web search engines use on their results pages (e.g., organic results, advertisements, shortcuts) and to which degree they are used for popular vs. rare queries. Therefore, we send 500 queries of both types to the major search engines Google, Yahoo, Live.com and Ask. We count how often the different elements are used by the individual engines. In total, our study is based on 42,758 elements. Findings include that search engines use quite different approaches to results pages composition and therefore, the user gets to see quite different results sets depending on the search engine and search query used. Organic results still play the major role in the results pages, but different shortcuts are of some importance, too. Regarding the frequency of certain host within the results sets, we find that all search engines show Wikipedia results quite often, while other hosts shown depend on the search engine used. Both Google and Yahoo prefer results from their own offerings (such as YouTube or Yahoo Answers). Since we used the .com interfaces of the search engines, results may not be valid for other country-specific interfaces.",
+    "authors": [
+      "Nadine Hoechstoetter",
+      "Dirk Lewandowski"
+    ],
+    "categories": [
+      "cs.IR"
+    ],
+    "published": "2015-11-18T14:33:27Z",
+    "url": "http://arxiv.org/abs/1511.05802v1"
+  },
+  {
+    "id": "1708.04907v2",
+    "title": "Multi-View Stereo with Single-View Semantic Mesh Refinement",
+    "abstract": "While 3D reconstruction is a well-established and widely explored research topic, semantic 3D reconstruction has only recently witnessed an increasing share of attention from the Computer Vision community. Semantic annotations allow in fact to enforce strong class-dependent priors, as planarity for ground and walls, which can be exploited to refine the reconstruction often resulting in non-trivial performance improvements. State-of-the art methods propose volumetric approaches to fuse RGB image data with semantic labels; even if successful, they do not scale well and fail to output high resolution meshes. In this paper we propose a novel method to refine both the geometry and the semantic labeling of a given mesh. We refine the mesh geometry by applying a variational method that optimizes a composite energy made of a state-of-the-art pairwise photo-metric term and a single-view term that models the semantic consistency between the labels of the 3D mesh and those of the segmented images. We also update the semantic labeling through a novel Markov Random Field (MRF) formulation that, together with the classical data and smoothness terms, takes into account class-specific priors estimated directly from the annotated mesh. This is in contrast to state-of-the-art methods that are typically based on handcrafted or learned priors. We are the first, jointly with the very recent and seminal work of [M. Blaha et al arXiv:1706.08336, 2017], to propose the use of semantics inside a mesh refinement framework. Differently from [M. Blaha et al arXiv:1706.08336, 2017], which adopts a more classical pairwise comparison to estimate the flow of the mesh, we apply a single-view comparison between the semantically annotated image and the current 3D mesh labels; this improves the robustness in case of noisy segmentations.",
+    "authors": [
+      "Andrea Romanoni",
+      "Marco Ciccone",
+      "Francesco Visin",
+      "Matteo Matteucci"
+    ],
+    "categories": [
+      "cs.CV"
+    ],
+    "published": "2017-08-16T14:29:49Z",
+    "url": "http://arxiv.org/abs/1708.04907v2"
+  },
+  {
+    "id": "1908.09059v1",
+    "title": "Semi-Supervised Record Linkage for Construction of Large-Scale Sociocentric Networks in Resource-limited Settings: An application to the SEARCH Study in Rural Uganda and Kenya",
+    "abstract": "This paper presents a novel semi-supervised algorithmic approach to creating large scale sociocentric networks in rural East Africa. We describe the construction of 32 large-scale sociocentric social networks in rural Sub-Saharan Africa. Networks were constructed by applying a semi-supervised record-linkage algorithm to data from census-enumerated residents of the 32 communities included in the SEARCH study (NCT01864603), a community-cluster randomized HIV prevention trial in Uganda and Kenya. Contacts were solicited using a five question name generator in the domains of emotional support, food sharing, free time, health issues and money issues. The fully constructed networks include 170; 028 nodes and 362; 965 edges aggregated across communities (ranging from 4449 to 6829 nodes and from 2349 to 31,779 edges per community). Our algorithm matched on average 30% of named contacts in Kenyan communities and 50% of named contacts in Ugandan communities to residents named in census enumeration. Assortative mixing measures for eight different covariates reveal that residents in the network have a very strong tendency to associate with others who are similar to them in age, sex, and especially village. The networks in the SEARCH Study will provide a platform for improved understanding of health outcomes in rural East Africa. The network construction algorithm we present may facilitate future social network research in resource-limited settings.",
+    "authors": [
+      "Yiqun Chen",
+      "Wenjing Zheng",
+      "Lillian B. Brown",
+      "Gabriel Chamie",
+      "Dalsone Kwarisiima",
+      "Jane Kabami",
+      "Tamara D. Clark",
+      "Norton Sang",
+      "James Ayieko",
+      "Edwin D. Charlebois",
+      "Vivek Jain",
+      "Laura Balzer",
+      "Moses R Kamya",
+      "Diane Havlir",
+      "Maya Petersen",
+      "the SEARCH Collaboration"
+    ],
+    "categories": [
+      "stat.AP"
+    ],
+    "published": "2019-08-24T00:39:08Z",
+    "url": "http://arxiv.org/abs/1908.09059v1"
+  },
+  {
+    "id": "2403.16990v1",
+    "title": "Be Yourself: Bounded Attention for Multi-Subject Text-to-Image Generation",
+    "abstract": "Text-to-image diffusion models have an unprecedented ability to generate diverse and high-quality images. However, they often struggle to faithfully capture the intended semantics of complex input prompts that include multiple subjects. Recently, numerous layout-to-image extensions have been introduced to improve user control, aiming to localize subjects represented by specific tokens. Yet, these methods often produce semantically inaccurate images, especially when dealing with multiple semantically or visually similar subjects. In this work, we study and analyze the causes of these limitations. Our exploration reveals that the primary issue stems from inadvertent semantic leakage between subjects in the denoising process. This leakage is attributed to the diffusion model's attention layers, which tend to blend the visual features of different subjects. To address these issues, we introduce Bounded Attention, a training-free method for bounding the information flow in the sampling process. Bounded Attention prevents detrimental leakage among subjects and enables guiding the generation to promote each subject's individuality, even with complex multi-subject conditioning. Through extensive experimentation, we demonstrate that our method empowers the generation of multiple subjects that better align with given prompts and layouts.",
+    "authors": [
+      "Omer Dahary",
+      "Or Patashnik",
+      "Kfir Aberman",
+      "Daniel Cohen-Or"
+    ],
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.GR",
+      "cs.LG"
+    ],
+    "published": "2024-03-25T17:52:07Z",
+    "url": "http://arxiv.org/abs/2403.16990v1"
+  },
+  {
+    "id": "1105.1406v1",
+    "title": "Comparison Latent Semantic and WordNet Approach for Semantic Similarity Calculation",
+    "abstract": "Information exchange among many sources in Internet is more autonomous, dynamic and free. The situation drive difference view of concepts among sources. For example, word 'bank' has meaning as economic institution for economy domain, but for ecology domain it will be defined as slope of river or lake. In this aper, we will evaluate latent semantic and WordNet approach to calculate semantic similarity. The evaluation will be run for some concepts from different domain with reference by expert or human. Result of the evaluation can provide a contribution for mapping of concept, query rewriting, interoperability, etc.",
+    "authors": [
+      "I Wayan Simri Wicaksana",
+      "Bambang Wahyudi"
+    ],
+    "categories": [
+      "cs.IR"
+    ],
+    "published": "2011-05-07T01:28:09Z",
+    "url": "http://arxiv.org/abs/1105.1406v1"
+  },
+  {
+    "id": "2507.18503v1",
+    "title": "Human Scanpath Prediction in Target-Present Visual Search with Semantic-Foveal Bayesian Attention",
+    "abstract": "In goal-directed visual tasks, human perception is guided by both top-down and bottom-up cues. At the same time, foveal vision plays a crucial role in directing attention efficiently. Modern research on bio-inspired computational attention models has taken advantage of advancements in deep learning by utilizing human scanpath data to achieve new state-of-the-art performance. In this work, we assess the performance of SemBA-FAST, i.e. Semantic-based Bayesian Attention for Foveal Active visual Search Tasks, a top-down framework designed for predicting human visual attention in target-present visual search. SemBA-FAST integrates deep object detection with a probabilistic semantic fusion mechanism to generate attention maps dynamically, leveraging pre-trained detectors and artificial foveation to update top-down knowledge and improve fixation prediction sequentially. We evaluate SemBA-FAST on the COCO-Search18 benchmark dataset, comparing its performance against other scanpath prediction models. Our methodology achieves fixation sequences that closely match human ground-truth scanpaths. Notably, it surpasses baseline and other top-down approaches and competes, in some cases, with scanpath-informed models. These findings provide valuable insights into the capabilities of semantic-foveal probabilistic frameworks for human-like attention modelling, with implications for real-time cognitive computing and robotics.",
+    "authors": [
+      "Jo\u00e3o Luzio",
+      "Alexandre Bernardino",
+      "Plinio Moreno"
+    ],
+    "categories": [
+      "cs.CV"
+    ],
+    "published": "2025-07-24T15:19:23Z",
+    "url": "http://arxiv.org/abs/2507.18503v1"
+  },
+  {
+    "id": "2006.07587v3",
+    "title": "Semantic-driven Colorization",
+    "abstract": "Recent colorization works implicitly predict the semantic information while learning to colorize black-and-white images. Consequently, the generated color is easier to be overflowed, and the semantic faults are invisible. As a human experience in colorization, our brains first detect and recognize the objects in the photo, then imagine their plausible colors based on many similar objects we have seen in real life, and finally colorize them, as described in the teaser. In this study, we simulate that human-like action to let our network first learn to understand the photo, then colorize it. Thus, our work can provide plausible colors at a semantic level. Plus, the semantic information of the learned model becomes understandable and able to interact. Additionally, we also prove that Instance Normalization is also a missing ingredient for colorization, then re-design the inference flow of U-Net to have two streams of data, providing an appropriate way of normalizing the feature maps from the black-and-white image and its semantic map. As a result, our network can provide plausible colors competitive to the typical colorization works for specific objects.",
+    "authors": [
+      "Man M. Ho",
+      "Lu Zhang",
+      "Alexander Raake",
+      "Jinjia Zhou"
+    ],
+    "categories": [
+      "cs.CV"
+    ],
+    "published": "2020-06-13T08:13:30Z",
+    "url": "http://arxiv.org/abs/2006.07587v3"
+  },
+  {
+    "id": "2002.10294v1",
+    "title": "Semantic, Efficient, and Secure Search over Encrypted Cloud Data",
+    "abstract": "Companies and individuals demand more and more storage space and computing power. For this purpose, several new technologies have been designed and implemented, such as the cloud computing. This technology provides its users with storage space and computing power according to their needs in a flexible and personalized way. However, the outsourced data such as emails, electronic health records, and company reports are sensitive and confidential. Therefore, It is primordial to protect the outsourced data against possible external attacks and the cloud server itself. That is why it is highly recommended to encrypt the sensitive data before being outsourced to a remote server. To perform searches over outsourced data, it is no longer possible to exploit traditional search engines given that these data are encrypted. Consequently, lots of searchable encryption (SE) schemes have been proposed in the literature. Three major research axes of searchable encryption area have been studied in the literature. The first axis consists in ensuring the security of the search approach. Indeed, the search process should be performed without decryption any data and without causing any sensitive information leakage. The second axis consists in studying the search performance. In fact, the encrypted indexes are less efficient than the plaintext indexes, which makes the searchable encryption schemes very slow in practice. More the approach is secure, less it is efficient, thus, the challenge consists in finding the best compromise between security and performance. Finally, the third research axis consists in the quality of the returned results in terms of relevance and recall. The problem is that the encryption of the index causes the degradation of the recall and the precision. Therefore, the goal is to propose a technique that is able to obtain almost the same result obtained in the traditional search.",
+    "authors": [
+      "Fateh Boucenna"
+    ],
+    "categories": [
+      "cs.CR",
+      "cs.IR"
+    ],
+    "published": "2020-02-24T14:53:57Z",
+    "url": "http://arxiv.org/abs/2002.10294v1"
+  },
+  {
+    "id": "2309.10809v1",
+    "title": "Semantic Text Compression for Classification",
+    "abstract": "We study semantic compression for text where meanings contained in the text are conveyed to a source decoder, e.g., for classification. The main motivator to move to such an approach of recovering the meaning without requiring exact reconstruction is the potential resource savings, both in storage and in conveying the information to another node. Towards this end, we propose semantic quantization and compression approaches for text where we utilize sentence embeddings and the semantic distortion metric to preserve the meaning. Our results demonstrate that the proposed semantic approaches result in substantial (orders of magnitude) savings in the required number of bits for message representation at the expense of very modest accuracy loss compared to the semantic agnostic baseline. We compare the results of proposed approaches and observe that resource savings enabled by semantic quantization can be further amplified by semantic clustering. Importantly, we observe the generalizability of the proposed methodology which produces excellent results on many benchmark text classification datasets with a diverse array of contexts.",
+    "authors": [
+      "Emrecan Kutay",
+      "Aylin Yener"
+    ],
+    "categories": [
+      "cs.IT",
+      "cs.CL"
+    ],
+    "published": "2023-09-19T17:50:57Z",
+    "url": "http://arxiv.org/abs/2309.10809v1"
+  },
+  {
+    "id": "2208.03922v1",
+    "title": "CSSAM:Code Search via Attention Matching of Code Semantics and Structures",
+    "abstract": "Despite the continuous efforts in improving both the effectiveness and efficiency of code search, two issues remained unsolved. First, programming languages have inherent strong structural linkages, and feature mining of code as text form would omit the structural information contained inside it. Second, there is a potential semantic relationship between code and query, it is challenging to align code and text across sequences so that vectors are spatially consistent during similarity matching. To tackle both issues, in this paper, a code search model named CSSAM (Code Semantics and Structures Attention Matching) is proposed. By introducing semantic and structural matching mechanisms, CSSAM effectively extracts and fuses multidimensional code features. Specifically, the cross and residual layer was developed to facilitate high-latitude spatial alignment of code and query at the token level. By leveraging the residual interaction, a matching module is designed to preserve more code semantics and descriptive features, that enhances the adhesion between the code and its corresponding query text. Besides, to improve the model's comprehension of the code's inherent structure, a code representation structure named CSRG (Code Semantic Representation Graph) is proposed for jointly representing abstract syntax tree nodes and the data flow of the codes. According to the experimental results on two publicly available datasets containing 540k and 330k code segments, CSSAM significantly outperforms the baselines in terms of achieving the highest SR@1/5/10, MRR, and NDCG@50 on both datasets respectively. Moreover, the ablation study is conducted to quantitatively measure the impact of each key component of CSSAM on the efficiency and effectiveness of code search, which offers the insights into the improvement of advanced code search solutions.",
+    "authors": [
+      "Yi Hu",
+      "Bo Cai",
+      "Yaoxiang Yu"
+    ],
+    "categories": [
+      "cs.SE",
+      "cs.AI",
+      "cs.IR"
+    ],
+    "published": "2022-08-08T05:45:40Z",
+    "url": "http://arxiv.org/abs/2208.03922v1"
+  },
+  {
+    "id": "1411.2188v1",
+    "title": "Semantic-based Detection of Segment Outliers and Unusual Events for Wireless Sensor Networks",
+    "abstract": "Environmental scientists have increasingly been deploying wireless sensor networks to capture valuable data that measures and records precise information about our environment. One of the major challenges associated with wireless sensor networks is the quality of the data and more specifically the detection of segment outliers and unusual events. Most previous research has focused on detecting outliers that are errors that are caused by unreliable sensors and sensor nodes. However, there is an urgent need for the development of new tools capable of identifying, tagging and visualizing erroneous segment outliers and unusual events from sensor data streams. In this paper, we present a SOUE Detector (Segment Outlier and Unusual Event-Detector) system for wireless sensor networks that combines statistical analyses using Dynamic Time Warping (DTW) with domain expert knowledge (captured via an ontology and semantic inferencing rules). The resulting Web portal enables scientist to efficiently search across a collection of wireless sensor data streams and identify, retrieve and display segment outliers (both erroneous and genuine) within the data streams. In this paper, we firstly describe the detection algorithms, the implementation details and the functionality of the SOUE Detector system. Secondly we evaluate our approach using data that comprises sensor observations collected from a sensor network deployed in the Springbrook National Park in Queensland, Australia. The experimental results show that the SOUE-Detector can efficiently detect segment outliers and unusual events with high levels of precision and recall.",
+    "authors": [
+      "Lianli Gao",
+      "Michael Bruenig",
+      "Jane Hunter"
+    ],
+    "categories": [
+      "cs.OH"
+    ],
+    "published": "2014-11-09T02:58:33Z",
+    "url": "http://arxiv.org/abs/1411.2188v1"
+  },
+  {
+    "id": "1602.03218v2",
+    "title": "Learning Efficient Algorithms with Hierarchical Attentive Memory",
+    "abstract": "In this paper, we propose and investigate a novel memory architecture for neural networks called Hierarchical Attentive Memory (HAM). It is based on a binary tree with leaves corresponding to memory cells. This allows HAM to perform memory access in O(log n) complexity, which is a significant improvement over the standard attention mechanism that requires O(n) operations, where n is the size of the memory.   We show that an LSTM network augmented with HAM can learn algorithms for problems like merging, sorting or binary searching from pure input-output examples. In particular, it learns to sort n numbers in time O(n log n) and generalizes well to input sequences much longer than the ones seen during the training. We also show that HAM can be trained to act like classic data structures: a stack, a FIFO queue and a priority queue.",
+    "authors": [
+      "Marcin Andrychowicz",
+      "Karol Kurach"
+    ],
+    "categories": [
+      "cs.LG"
+    ],
+    "published": "2016-02-09T23:24:33Z",
+    "url": "http://arxiv.org/abs/1602.03218v2"
+  },
+  {
+    "id": "2311.03335v1",
+    "title": "Cross-Image Attention for Zero-Shot Appearance Transfer",
+    "abstract": "Recent advancements in text-to-image generative models have demonstrated a remarkable ability to capture a deep semantic understanding of images. In this work, we leverage this semantic knowledge to transfer the visual appearance between objects that share similar semantics but may differ significantly in shape. To achieve this, we build upon the self-attention layers of these generative models and introduce a cross-image attention mechanism that implicitly establishes semantic correspondences across images. Specifically, given a pair of images -- one depicting the target structure and the other specifying the desired appearance -- our cross-image attention combines the queries corresponding to the structure image with the keys and values of the appearance image. This operation, when applied during the denoising process, leverages the established semantic correspondences to generate an image combining the desired structure and appearance. In addition, to improve the output image quality, we harness three mechanisms that either manipulate the noisy latent codes or the model's internal representations throughout the denoising process. Importantly, our approach is zero-shot, requiring no optimization or training. Experiments show that our method is effective across a wide range of object categories and is robust to variations in shape, size, and viewpoint between the two input images.",
+    "authors": [
+      "Yuval Alaluf",
+      "Daniel Garibi",
+      "Or Patashnik",
+      "Hadar Averbuch-Elor",
+      "Daniel Cohen-Or"
+    ],
+    "categories": [
+      "cs.CV",
+      "cs.GR"
+    ],
+    "published": "2023-11-06T18:33:24Z",
+    "url": "http://arxiv.org/abs/2311.03335v1"
+  },
+  {
+    "id": "1911.10422v1",
+    "title": "SemEval-2010 Task 8: Multi-Way Classification of Semantic Relations Between Pairs of Nominals",
+    "abstract": "In response to the continuing research interest in computational semantic analysis, we have proposed a new task for SemEval-2010: multi-way classification of mutually exclusive semantic relations between pairs of nominals. The task is designed to compare different approaches to the problem and to provide a standard testbed for future research. In this paper, we define the task, describe the creation of the datasets, and discuss the results of the participating 28 systems submitted by 10 teams.",
+    "authors": [
+      "Iris Hendrickx",
+      "Su Nam Kim",
+      "Zornitsa Kozareva",
+      "Preslav Nakov",
+      "Diarmuid \u00d3 S\u00e9aghdha",
+      "Sebastian Pad\u00f3",
+      "Marco Pennacchiotti",
+      "Lorenza Romano",
+      "Stan Szpakowicz"
+    ],
+    "categories": [
+      "cs.CL",
+      "cs.AI",
+      "cs.IR"
+    ],
+    "published": "2019-11-23T21:49:10Z",
+    "url": "http://arxiv.org/abs/1911.10422v1"
+  },
+  {
+    "id": "2306.05427v2",
+    "title": "Grounded Text-to-Image Synthesis with Attention Refocusing",
+    "abstract": "Driven by the scalable diffusion models trained on large-scale datasets, text-to-image synthesis methods have shown compelling results. However, these models still fail to precisely follow the text prompt involving multiple objects, attributes, or spatial compositions. In this paper, we reveal the potential causes in the diffusion model's cross-attention and self-attention layers. We propose two novel losses to refocus attention maps according to a given spatial layout during sampling. Creating the layouts manually requires additional effort and can be tedious. Therefore, we explore using large language models (LLM) to produce these layouts for our method. We conduct extensive experiments on the DrawBench, HRS, and TIFA benchmarks to evaluate our proposed method. We show that our proposed attention refocusing effectively improves the controllability of existing approaches.",
+    "authors": [
+      "Quynh Phung",
+      "Songwei Ge",
+      "Jia-Bin Huang"
+    ],
+    "categories": [
+      "cs.CV"
+    ],
+    "published": "2023-06-08T17:59:59Z",
+    "url": "http://arxiv.org/abs/2306.05427v2"
+  },
+  {
+    "id": "2601.15305v1",
+    "title": "Gated Sparse Attention: Combining Computational Efficiency with Training Stability for Long-Context Language Models",
+    "abstract": "The computational burden of attention in long-context language models has motivated two largely independent lines of work: sparse attention mechanisms that reduce complexity by attending to selected tokens, and gated attention variants that improve training sta-bility while mitigating the attention sink phenomenon. We observe that these approaches address complementary weaknesses and propose Gated Sparse Attention (GSA), an architecture that realizes the benefits of both. GSA incorporates a gated lightning indexer with sigmoid activations that produce bounded, interpretable selection scores, an adaptive sparsity controller that modulates the number of attended tokens based on local uncertainty, and dual gating at the value and output stages. We establish theoretical foundations for the approach, including complexity analysis, expressiveness results, and convergence guarantees. In experiments with 1.7B parameter models trained on 400B tokens, GSA matches the efficiency of sparse-only baselines (12-16x speedup at 128K context) while achieving the quality gains associated with gated attention: perplexity improves from 6.03 to 5.70, RULER scores at 128K context nearly double, and attention to the first token, a proxy for attention sinks, drops from 47% to under 4%. Training stability improves markedly, with loss spikes reduced by 98%.",
+    "authors": [
+      "Alfred Shen",
+      "Aaron Shen"
+    ],
+    "categories": [
+      "cs.AI"
+    ],
+    "published": "2026-01-12T20:33:39Z",
+    "url": "http://arxiv.org/abs/2601.15305v1"
+  },
+  {
+    "id": "1404.7296v1",
+    "title": "A Deep Architecture for Semantic Parsing",
+    "abstract": "Many successful approaches to semantic parsing build on top of the syntactic analysis of text, and make use of distributional representations or statistical models to match parses to ontology-specific queries. This paper presents a novel deep learning architecture which provides a semantic parsing system through the union of two neural models of language semantics. It allows for the generation of ontology-specific queries from natural language statements and questions without the need for parsing, which makes it especially suitable to grammatically malformed or syntactically atypical text, such as tweets, as well as permitting the development of semantic parsers for resource-poor languages.",
+    "authors": [
+      "Edward Grefenstette",
+      "Phil Blunsom",
+      "Nando de Freitas",
+      "Karl Moritz Hermann"
+    ],
+    "categories": [
+      "cs.CL"
+    ],
+    "published": "2014-04-29T10:10:13Z",
+    "url": "http://arxiv.org/abs/1404.7296v1"
+  },
+  {
+    "id": "2405.09814v2",
+    "title": "Semantic Gesticulator: Semantics-Aware Co-Speech Gesture Synthesis",
+    "abstract": "In this work, we present Semantic Gesticulator, a novel framework designed to synthesize realistic gestures accompanying speech with strong semantic correspondence. Semantically meaningful gestures are crucial for effective non-verbal communication, but such gestures often fall within the long tail of the distribution of natural human motion. The sparsity of these movements makes it challenging for deep learning-based systems, trained on moderately sized datasets, to capture the relationship between the movements and the corresponding speech semantics. To address this challenge, we develop a generative retrieval framework based on a large language model. This framework efficiently retrieves suitable semantic gesture candidates from a motion library in response to the input speech. To construct this motion library, we summarize a comprehensive list of commonly used semantic gestures based on findings in linguistics, and we collect a high-quality motion dataset encompassing both body and hand movements. We also design a novel GPT-based model with strong generalization capabilities to audio, capable of generating high-quality gestures that match the rhythm of speech. Furthermore, we propose a semantic alignment mechanism to efficiently align the retrieved semantic gestures with the GPT's output, ensuring the naturalness of the final animation. Our system demonstrates robustness in generating gestures that are rhythmically coherent and semantically explicit, as evidenced by a comprehensive collection of examples. User studies confirm the quality and human-likeness of our results, and show that our system outperforms state-of-the-art systems in terms of semantic appropriateness by a clear margin.",
+    "authors": [
+      "Zeyi Zhang",
+      "Tenglong Ao",
+      "Yuyao Zhang",
+      "Qingzhe Gao",
+      "Chuan Lin",
+      "Baoquan Chen",
+      "Libin Liu"
+    ],
+    "categories": [
+      "cs.GR",
+      "cs.CV",
+      "cs.SD",
+      "eess.AS"
+    ],
+    "published": "2024-05-16T05:09:01Z",
+    "url": "http://arxiv.org/abs/2405.09814v2"
+  },
+  {
+    "id": "2209.10464v2",
+    "title": "Quantifying attention via dwell time and engagement in a social media browsing environment",
+    "abstract": "Modern computational systems have an unprecedented ability to detect, leverage and influence human attention. Prior work identified user engagement and dwell time as two key metrics of attention in digital environments, but these metrics have yet to be integrated into a unified model that can advance the theory andpractice of digital attention. We draw on work from cognitive science, digital advertising, and AI to propose a two-stage model of attention for social media environments that disentangles engagement and dwell. In an online experiment, we show that attention operates differently in these two stages and find clear evidence of dissociation: when dwelling on posts (Stage 1), users attend more to sensational than credible content, but when deciding whether to engage with content (Stage 2), users attend more to credible than sensational content. These findings have implications for the design and development of computational systems that measure and model human attention, such as newsfeed algorithms on social media.",
+    "authors": [
+      "Ziv Epstein",
+      "Hause Lin",
+      "Gordon Pennycook",
+      "David Rand"
+    ],
+    "categories": [
+      "cs.HC",
+      "cs.CY"
+    ],
+    "published": "2022-09-21T16:06:44Z",
+    "url": "http://arxiv.org/abs/2209.10464v2"
+  },
+  {
+    "id": "2303.17696v1",
+    "title": "Dual Cross-Attention for Medical Image Segmentation",
+    "abstract": "We propose Dual Cross-Attention (DCA), a simple yet effective attention module that is able to enhance skip-connections in U-Net-based architectures for medical image segmentation. DCA addresses the semantic gap between encoder and decoder features by sequentially capturing channel and spatial dependencies across multi-scale encoder features. First, the Channel Cross-Attention (CCA) extracts global channel-wise dependencies by utilizing cross-attention across channel tokens of multi-scale encoder features. Then, the Spatial Cross-Attention (SCA) module performs cross-attention to capture spatial dependencies across spatial tokens. Finally, these fine-grained encoder features are up-sampled and connected to their corresponding decoder parts to form the skip-connection scheme. Our proposed DCA module can be integrated into any encoder-decoder architecture with skip-connections such as U-Net and its variants. We test our DCA module by integrating it into six U-Net-based architectures such as U-Net, V-Net, R2Unet, ResUnet++, DoubleUnet and MultiResUnet. Our DCA module shows Dice Score improvements up to 2.05% on GlaS, 2.74% on MoNuSeg, 1.37% on CVC-ClinicDB, 1.12% on Kvasir-Seg and 1.44% on Synapse datasets. Our codes are available at: https://github.com/gorkemcanates/Dual-Cross-Attention",
+    "authors": [
+      "Gorkem Can Ates",
+      "Prasoon Mohan",
+      "Emrah Celik"
+    ],
+    "categories": [
+      "cs.CV",
+      "cs.LG",
+      "eess.IV"
+    ],
+    "published": "2023-03-30T20:24:57Z",
+    "url": "http://arxiv.org/abs/2303.17696v1"
+  },
+  {
+    "id": "2212.08151v1",
+    "title": "First De-Trend then Attend: Rethinking Attention for Time-Series Forecasting",
+    "abstract": "Transformer-based models have gained large popularity and demonstrated promising results in long-term time-series forecasting in recent years. In addition to learning attention in time domain, recent works also explore learning attention in frequency domains (e.g., Fourier domain, wavelet domain), given that seasonal patterns can be better captured in these domains. In this work, we seek to understand the relationships between attention models in different time and frequency domains. Theoretically, we show that attention models in different domains are equivalent under linear conditions (i.e., linear kernel to attention scores). Empirically, we analyze how attention models of different domains show different behaviors through various synthetic experiments with seasonality, trend and noise, with emphasis on the role of softmax operation therein. Both these theoretical and empirical analyses motivate us to propose a new method: TDformer (Trend Decomposition Transformer), that first applies seasonal-trend decomposition, and then additively combines an MLP which predicts the trend component with Fourier attention which predicts the seasonal component to obtain the final prediction. Extensive experiments on benchmark time-series forecasting datasets demonstrate that TDformer achieves state-of-the-art performance against existing attention-based models.",
+    "authors": [
+      "Xiyuan Zhang",
+      "Xiaoyong Jin",
+      "Karthick Gopalswamy",
+      "Gaurav Gupta",
+      "Youngsuk Park",
+      "Xingjian Shi",
+      "Hao Wang",
+      "Danielle C. Maddix",
+      "Yuyang Wang"
+    ],
+    "categories": [
+      "cs.LG"
+    ],
+    "published": "2022-12-15T21:34:19Z",
+    "url": "http://arxiv.org/abs/2212.08151v1"
+  },
+  {
+    "id": "1707.01532v1",
+    "title": "Gaussian Processes Semantic Map Representation",
+    "abstract": "In this paper, we develop a high-dimensional map building technique that incorporates raw pixelated semantic measurements into the map representation. The proposed technique uses Gaussian Processes (GPs) multi-class classification for map inference and is the natural extension of GP occupancy maps from binary to multi-class form. The technique exploits the continuous property of GPs and, as a result, the map can be inferred with any resolution. In addition, the proposed GP Semantic Map (GPSM) learns the structural and semantic correlation from measurements rather than resorting to assumptions, and can flexibly learn the spatial correlation as well as any additional non-spatial correlation between map points. We extend the OctoMap to Semantic OctoMap representation and compare with the GPSM mapping performance using NYU Depth V2 dataset. Evaluations of the proposed technique on multiple partially labeled RGBD scans and labels from noisy image segmentation show that the GP semantic map can handle sparse measurements, missing labels in the point cloud, as well as noise corrupted labels.",
+    "authors": [
+      "Maani Ghaffari Jadidi",
+      "Lu Gan",
+      "Steven A. Parkison",
+      "Jie Li",
+      "Ryan M. Eustice"
+    ],
+    "categories": [
+      "cs.RO"
+    ],
+    "published": "2017-07-05T18:41:51Z",
+    "url": "http://arxiv.org/abs/1707.01532v1"
+  },
+  {
+    "id": "1401.2517v1",
+    "title": "The semantic similarity ensemble",
+    "abstract": "Computational measures of semantic similarity between geographic terms provide valuable support across geographic information retrieval, data mining, and information integration. To date, a wide variety of approaches to geo-semantic similarity have been devised. A judgment of similarity is not intrinsically right or wrong, but obtains a certain degree of cognitive plausibility, depending on how closely it mimics human behavior. Thus selecting the most appropriate measure for a specific task is a significant challenge. To address this issue, we make an analogy between computational similarity measures and soliciting domain expert opinions, which incorporate a subjective set of beliefs, perceptions, hypotheses, and epistemic biases. Following this analogy, we define the semantic similarity ensemble (SSE) as a composition of different similarity measures, acting as a panel of experts having to reach a decision on the semantic similarity of a set of geographic terms. The approach is evaluated in comparison to human judgments, and results indicate that an SSE performs better than the average of its parts. Although the best member tends to outperform the ensemble, all ensembles outperform the average performance of each ensemble's member. Hence, in contexts where the best measure is unknown, the ensemble provides a more cognitively plausible approach.",
+    "authors": [
+      "Andrea Ballatore",
+      "Michela Bertolotto",
+      "David C. Wilson"
+    ],
+    "categories": [
+      "cs.CL"
+    ],
+    "published": "2014-01-11T10:35:37Z",
+    "url": "http://arxiv.org/abs/1401.2517v1"
+  },
+  {
+    "id": "2209.15001v3",
+    "title": "Dilated Neighborhood Attention Transformer",
+    "abstract": "Transformers are quickly becoming one of the most heavily applied deep learning architectures across modalities, domains, and tasks. In vision, on top of ongoing efforts into plain transformers, hierarchical transformers have also gained significant attention, thanks to their performance and easy integration into existing frameworks. These models typically employ localized attention mechanisms, such as the sliding-window Neighborhood Attention (NA) or Swin Transformer's Shifted Window Self Attention. While effective at reducing self attention's quadratic complexity, local attention weakens two of the most desirable properties of self attention: long range inter-dependency modeling, and global receptive field. In this paper, we introduce Dilated Neighborhood Attention (DiNA), a natural, flexible and efficient extension to NA that can capture more global context and expand receptive fields exponentially at no additional cost. NA's local attention and DiNA's sparse global attention complement each other, and therefore we introduce Dilated Neighborhood Attention Transformer (DiNAT), a new hierarchical vision transformer built upon both. DiNAT variants enjoy significant improvements over strong baselines such as NAT, Swin, and ConvNeXt. Our large model is faster and ahead of its Swin counterpart by 1.6% box AP in COCO object detection, 1.4% mask AP in COCO instance segmentation, and 1.4% mIoU in ADE20K semantic segmentation. Paired with new frameworks, our large variant is the new state of the art panoptic segmentation model on COCO (58.5 PQ) and ADE20K (49.4 PQ), and instance segmentation model on Cityscapes (45.1 AP) and ADE20K (35.4 AP) (no extra data). It also matches the state of the art specialized semantic segmentation models on ADE20K (58.1 mIoU), and ranks second on Cityscapes (84.5 mIoU) (no extra data).",
+    "authors": [
+      "Ali Hassani",
+      "Humphrey Shi"
+    ],
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "published": "2022-09-29T17:57:08Z",
+    "url": "http://arxiv.org/abs/2209.15001v3"
+  },
+  {
+    "id": "1311.3318v1",
+    "title": "A Study of Actor and Action Semantic Retention in Video Supervoxel Segmentation",
+    "abstract": "Existing methods in the semantic computer vision community seem unable to deal with the explosion and richness of modern, open-source and social video content. Although sophisticated methods such as object detection or bag-of-words models have been well studied, they typically operate on low level features and ultimately suffer from either scalability issues or a lack of semantic meaning. On the other hand, video supervoxel segmentation has recently been established and applied to large scale data processing, which potentially serves as an intermediate representation to high level video semantic extraction. The supervoxels are rich decompositions of the video content: they capture object shape and motion well. However, it is not yet known if the supervoxel segmentation retains the semantics of the underlying video content. In this paper, we conduct a systematic study of how well the actor and action semantics are retained in video supervoxel segmentation. Our study has human observers watching supervoxel segmentation videos and trying to discriminate both actor (human or animal) and action (one of eight everyday actions). We gather and analyze a large set of 640 human perceptions over 96 videos in 3 different supervoxel scales. Furthermore, we conduct machine recognition experiments on a feature defined on supervoxel segmentation, called supervoxel shape context, which is inspired by the higher order processes in human perception. Our ultimate findings suggest that a significant amount of semantics have been well retained in the video supervoxel segmentation and can be used for further video analysis.",
+    "authors": [
+      "Chenliang Xu",
+      "Richard F. Doell",
+      "Stephen Jos\u00e9 Hanson",
+      "Catherine Hanson",
+      "Jason J. Corso"
+    ],
+    "categories": [
+      "cs.CV"
+    ],
+    "published": "2013-11-13T21:58:55Z",
+    "url": "http://arxiv.org/abs/1311.3318v1"
+  },
+  {
+    "id": "2012.11583v2",
+    "title": "Semantic Audio-Visual Navigation",
+    "abstract": "Recent work on audio-visual navigation assumes a constantly-sounding target and restricts the role of audio to signaling the target's position. We introduce semantic audio-visual navigation, where objects in the environment make sounds consistent with their semantic meaning (e.g., toilet flushing, door creaking) and acoustic events are sporadic or short in duration. We propose a transformer-based model to tackle this new semantic AudioGoal task, incorporating an inferred goal descriptor that captures both spatial and semantic properties of the target. Our model's persistent multimodal memory enables it to reach the goal even long after the acoustic event stops. In support of the new task, we also expand the SoundSpaces audio simulations to provide semantically grounded sounds for an array of objects in Matterport3D. Our method strongly outperforms existing audio-visual navigation methods by learning to associate semantic, acoustic, and visual cues.",
+    "authors": [
+      "Changan Chen",
+      "Ziad Al-Halah",
+      "Kristen Grauman"
+    ],
+    "categories": [
+      "cs.CV",
+      "cs.LG",
+      "cs.RO",
+      "cs.SD",
+      "eess.AS"
+    ],
+    "published": "2020-12-21T18:59:04Z",
+    "url": "http://arxiv.org/abs/2012.11583v2"
+  },
+  {
+    "id": "2411.09702v1",
+    "title": "On the Surprising Effectiveness of Attention Transfer for Vision Transformers",
+    "abstract": "Conventional wisdom suggests that pre-training Vision Transformers (ViT) improves downstream performance by learning useful representations. Is this actually true? We investigate this question and find that the features and representations learned during pre-training are not essential. Surprisingly, using only the attention patterns from pre-training (i.e., guiding how information flows between tokens) is sufficient for models to learn high quality features from scratch and achieve comparable downstream performance. We show this by introducing a simple method called attention transfer, where only the attention patterns from a pre-trained teacher ViT are transferred to a student, either by copying or distilling the attention maps. Since attention transfer lets the student learn its own features, ensembling it with a fine-tuned teacher also further improves accuracy on ImageNet. We systematically study various aspects of our findings on the sufficiency of attention maps, including distribution shift settings where they underperform fine-tuning. We hope our exploration provides a better understanding of what pre-training accomplishes and leads to a useful alternative to the standard practice of fine-tuning",
+    "authors": [
+      "Alexander C. Li",
+      "Yuandong Tian",
+      "Beidi Chen",
+      "Deepak Pathak",
+      "Xinlei Chen"
+    ],
+    "categories": [
+      "cs.LG",
+      "cs.AI",
+      "cs.CV",
+      "cs.NE"
+    ],
+    "published": "2024-11-14T18:59:40Z",
+    "url": "http://arxiv.org/abs/2411.09702v1"
+  },
+  {
+    "id": "2302.04542v1",
+    "title": "Efficient Attention via Control Variates",
+    "abstract": "Random-feature-based attention (RFA) is an efficient approximation of softmax attention with linear runtime and space complexity. However, the approximation gap between RFA and conventional softmax attention is not well studied. Built upon previous progress of RFA, we characterize this gap through the lens of control variates and show that RFA can be decomposed into a sum of multiple control variate estimators for each element in the sequence. This new framework reveals that exact softmax attention can be recovered from RFA by manipulating each control variate. Besides, it allows us to develop a more flexible form of control variates, resulting in a novel attention mechanism that significantly reduces the approximation gap while maintaining linear complexity. Extensive experiments demonstrate that our model outperforms state-of-the-art efficient attention mechanisms on both vision and language tasks.",
+    "authors": [
+      "Lin Zheng",
+      "Jianbo Yuan",
+      "Chong Wang",
+      "Lingpeng Kong"
+    ],
+    "categories": [
+      "cs.LG",
+      "cs.CL",
+      "cs.CV"
+    ],
+    "published": "2023-02-09T10:16:20Z",
+    "url": "http://arxiv.org/abs/2302.04542v1"
+  },
+  {
+    "id": "2002.12349v3",
+    "title": "Technical Report: Reactive Semantic Planning in Unexplored Semantic Environments Using Deep Perceptual Feedback",
+    "abstract": "This paper presents a reactive planning system that enriches the topological representation of an environment with a tightly integrated semantic representation, achieved by incorporating and exploiting advances in deep perceptual learning and probabilistic semantic reasoning. Our architecture combines object detection with semantic SLAM, affording robust, reactive logical as well as geometric planning in unexplored environments. Moreover, by incorporating a human mesh estimation algorithm, our system is capable of reacting and responding in real time to semantically labeled human motions and gestures. New formal results allow tracking of suitably non-adversarial moving targets, while maintaining the same collision avoidance guarantees. We suggest the empirical utility of the proposed control architecture with a numerical study including comparisons with a state-of-the-art dynamic replanning algorithm, and physical implementation on both a wheeled and legged platform in different settings with both geometric and semantic goals.",
+    "authors": [
+      "Vasileios Vasilopoulos",
+      "Georgios Pavlakos",
+      "Sean L. Bowman",
+      "J. Diego Caporale",
+      "Kostas Daniilidis",
+      "George J. Pappas",
+      "Daniel E. Koditschek"
+    ],
+    "categories": [
+      "cs.RO"
+    ],
+    "published": "2020-02-25T23:02:30Z",
+    "url": "http://arxiv.org/abs/2002.12349v3"
+  },
+  {
+    "id": "2112.04368v1",
+    "title": "Semantic TrueLearn: Using Semantic Knowledge Graphs in Recommendation Systems",
+    "abstract": "In informational recommenders, many challenges arise from the need to handle the semantic and hierarchical structure between knowledge areas. This work aims to advance towards building a state-aware educational recommendation system that incorporates semantic relatedness between knowledge topics, propagating latent information across semantically related topics. We introduce a novel learner model that exploits this semantic relatedness between knowledge components in learning resources using the Wikipedia link graph, with the aim to better predict learner engagement and latent knowledge in a lifelong learning scenario. In this sense, Semantic TrueLearn builds a humanly intuitive knowledge representation while leveraging Bayesian machine learning to improve the predictive performance of the educational engagement. Our experiments with a large dataset demonstrate that this new semantic version of TrueLearn algorithm achieves statistically significant improvements in terms of predictive performance with a simple extension that adds semantic awareness to the model.",
+    "authors": [
+      "Sahan Bulathwela",
+      "Mar\u00eda P\u00e9rez-Ortiz",
+      "Emine Yilmaz",
+      "John Shawe-Taylor"
+    ],
+    "categories": [
+      "cs.IR",
+      "cs.AI",
+      "cs.CY",
+      "stat.AP",
+      "stat.ML"
+    ],
+    "published": "2021-12-08T16:23:27Z",
+    "url": "http://arxiv.org/abs/2112.04368v1"
+  },
+  {
+    "id": "1606.06434v1",
+    "title": "The Schema Editor of OpenIoT for Semantic Sensor Networks",
+    "abstract": "Ontologies provide conceptual abstractions over data, in domains such as the Internet of Things, in a way that sensor data can be harvested and interpreted by people and applications. The Semantic Sensor Network (SSN) ontology is the de-facto standard for semantic representation of sensor observations and metadata, and it is used at the core of the open source platform for the Internet of Things, OpenIoT. In this paper we present a Schema Editor that provides an intuitive web interface for defining new types of sensors, and concrete instances of them, using the SSN ontology as the core model. This editor is fully integrated with the OpenIoT platform for generating virtual sensor descriptions and automating their semantic annotation and registration process.",
+    "authors": [
+      "Prem Prakash Jayaraman",
+      "Jean-Paul Calbimonte",
+      "Hoan Nguyen Mau Quoc"
+    ],
+    "categories": [
+      "cs.AI",
+      "cs.HC"
+    ],
+    "published": "2016-06-21T06:20:22Z",
+    "url": "http://arxiv.org/abs/1606.06434v1"
+  },
+  {
+    "id": "2406.13770v2",
+    "title": "Elliptical Attention",
+    "abstract": "Pairwise dot-product self-attention is key to the success of transformers that achieve state-of-the-art performance across a variety of applications in language and vision. This dot-product self-attention computes attention weights among the input tokens using Euclidean distance, which makes the model prone to representation collapse and vulnerable to contaminated samples. In this paper, we propose using a Mahalanobis distance metric for computing the attention weights to stretch the underlying feature space in directions of high contextual relevance. In particular, we define a hyper-ellipsoidal neighborhood around each query to increase the attention weights of the tokens lying in the contextually important directions. We term this novel class of attention Elliptical Attention. Our Elliptical Attention provides two benefits: 1) reducing representation collapse and 2) enhancing the model's robustness as Elliptical Attention pays more attention to contextually relevant information rather than focusing on some small subset of informative features. We empirically demonstrate the advantages of Elliptical Attention over the baseline dot-product attention and state-of-the-art attention methods on various practical tasks, including object classification, image segmentation, and language modeling across different data modalities.",
+    "authors": [
+      "Stefan K. Nielsen",
+      "Laziz U. Abdullaev",
+      "Rachel S. Y. Teo",
+      "Tan M. Nguyen"
+    ],
+    "categories": [
+      "cs.LG",
+      "cs.AI",
+      "cs.CL",
+      "cs.CV",
+      "stat.ML"
+    ],
+    "published": "2024-06-19T18:38:11Z",
+    "url": "http://arxiv.org/abs/2406.13770v2"
+  },
+  {
+    "id": "2204.03059v2",
+    "title": "Semantic Sensor Network Ontology based Decision Support System for Forest Fire Management",
+    "abstract": "The forests are significant assets for every country. When it gets destroyed, it may negatively impact the environment, and forest fire is one of the primary causes. Fire weather indices are widely used to measure fire danger and are used to issue bushfire warnings. It can also be used to predict the demand for emergency management resources. Sensor networks have grown in popularity in data collection and processing capabilities for a variety of applications in industries such as medical, environmental monitoring, home automation etc. Semantic sensor networks can collect various climatic circumstances like wind speed, temperature, and relative humidity. However, estimating fire weather indices is challenging due to the various issues involved in processing the data streams generated by the sensors. Hence, the importance of forest fire detection has increased day by day. The underlying Semantic Sensor Network (SSN) ontologies are built to allow developers to create rules for calculating fire weather indices and also the convert dataset into Resource Description Framework (RDF). This research describes the various steps involved in developing rules for calculating fire weather indices. Besides, this work presents a Web-based mapping interface to help users visualize the changes in fire weather indices over time. With the help of the inference rule, it designed a decision support system using the SSN ontology and query on it through SPARQL. The proposed fire management system acts according to the situation, supports reasoning and the general semantics of the open-world followed by all the ontologies",
+    "authors": [
+      "Ritesh Chandra",
+      "Kumar Abhishek",
+      "Sonali Agarwal",
+      "Navjot Singh"
+    ],
+    "categories": [
+      "cs.AI",
+      "cs.CY"
+    ],
+    "published": "2022-04-03T19:10:00Z",
+    "url": "http://arxiv.org/abs/2204.03059v2"
+  },
+  {
+    "id": "2307.13365v3",
+    "title": "Pay Attention to What You Need",
+    "abstract": "Although large language models (LLMs) have achieved significant success in natural language processing, they still struggle with long-context comprehension. Traditional approaches to mitigating this issue typically rely on fine-tuning or retraining, which is both resource-intensive and challenging to deploy in lightweight industrial settings. In this paper, we investigate the potential to accomplish this without any additional resources. Through an in-depth study of the attention mechanism in LLMs, we propose a method called Scaled ReAttention (SRA) to strengthen LLMs' ability to interpret and retrieve information by strategically manipulating their attention scores during inference. Through extensive experiments, we demonstrate that integrating SRA significantly boosts LLMs' performance on a variety of downstream tasks, highlighting its practical potential for enhancing language understanding without incurring the overhead of traditional training.",
+    "authors": [
+      "Yifei Gao",
+      "Shaohong Chen",
+      "Lei Wang",
+      "Ruiting Dai",
+      "Ziyun Zhang",
+      "Kerui Ren",
+      "Jiaji Wu",
+      "Jun Cheng"
+    ],
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "published": "2023-07-25T09:34:42Z",
+    "url": "http://arxiv.org/abs/2307.13365v3"
+  },
+  {
+    "id": "2403.15624v2",
+    "title": "Semantic Gaussians: Open-Vocabulary Scene Understanding with 3D Gaussian Splatting",
+    "abstract": "Open-vocabulary 3D scene understanding presents a significant challenge in computer vision, with wide-ranging applications in embodied agents and augmented reality systems. Existing methods adopt neurel rendering methods as 3D representations and jointly optimize color and semantic features to achieve rendering and scene understanding simultaneously. In this paper, we introduce Semantic Gaussians, a novel open-vocabulary scene understanding approach based on 3D Gaussian Splatting. Our key idea is to distill knowledge from 2D pre-trained models to 3D Gaussians. Unlike existing methods, we design a versatile projection approach that maps various 2D semantic features from pre-trained image encoders into a novel semantic component of 3D Gaussians, which is based on spatial relationship and need no additional training. We further build a 3D semantic network that directly predicts the semantic component from raw 3D Gaussians for fast inference. The quantitative results on ScanNet segmentation and LERF object localization demonstates the superior performance of our method. Additionally, we explore several applications of Semantic Gaussians including object part segmentation, instance segmentation, scene editing, and spatiotemporal segmentation with better qualitative results over 2D and 3D baselines, highlighting its versatility and effectiveness on supporting diverse downstream tasks.",
+    "authors": [
+      "Jun Guo",
+      "Xiaojian Ma",
+      "Yue Fan",
+      "Huaping Liu",
+      "Qing Li"
+    ],
+    "categories": [
+      "cs.CV"
+    ],
+    "published": "2024-03-22T21:28:19Z",
+    "url": "http://arxiv.org/abs/2403.15624v2"
+  },
+  {
+    "id": "1502.04348v1",
+    "title": "Semantic Modeling of Analytic-based Relationships with Direct Qualification",
+    "abstract": "Successfully modeling state and analytics-based semantic relationships of documents enhances representation, importance, relevancy, provenience, and priority of the document. These attributes are the core elements that form the machine-based knowledge representation for documents. However, modeling document relationships that can change over time can be inelegant, limited, complex or overly burdensome for semantic technologies. In this paper, we present Direct Qualification (DQ), an approach for modeling any semantically referenced document, concept, or named graph with results from associated applied analytics. The proposed approach supplements the traditional subject-object relationships by providing a third leg to the relationship; the qualification of how and why the relationship exists. To illustrate, we show a prototype of an event-based system with a realistic use case for applying DQ to relevancy analytics of PageRank and Hyperlink-Induced Topic Search (HITS).",
+    "authors": [
+      "Norman Ahmed",
+      "Jason Bryant",
+      "Gregory Hasseler",
+      "Matthew Paulini"
+    ],
+    "categories": [
+      "cs.IR"
+    ],
+    "published": "2015-02-15T19:01:14Z",
+    "url": "http://arxiv.org/abs/1502.04348v1"
+  },
+  {
+    "id": "1908.04626v2",
+    "title": "Attention is not not Explanation",
+    "abstract": "Attention mechanisms play a central role in NLP systems, especially within recurrent neural network (RNN) models. Recently, there has been increasing interest in whether or not the intermediate representations offered by these modules may be used to explain the reasoning for a model's prediction, and consequently reach insights regarding the model's decision-making process. A recent paper claims that `Attention is not Explanation' (Jain and Wallace, 2019). We challenge many of the assumptions underlying this work, arguing that such a claim depends on one's definition of explanation, and that testing it needs to take into account all elements of the model, using a rigorous experimental design. We propose four alternative tests to determine when/whether attention can be used as explanation: a simple uniform-weights baseline; a variance calibration based on multiple random seed runs; a diagnostic framework using frozen weights from pretrained models; and an end-to-end adversarial attention training protocol. Each allows for meaningful interpretation of attention mechanisms in RNN models. We show that even when reliable adversarial distributions can be found, they don't perform well on the simple diagnostic, indicating that prior work does not disprove the usefulness of attention mechanisms for explainability.",
+    "authors": [
+      "Sarah Wiegreffe",
+      "Yuval Pinter"
+    ],
+    "categories": [
+      "cs.CL"
+    ],
+    "published": "2019-08-13T13:15:04Z",
+    "url": "http://arxiv.org/abs/1908.04626v2"
+  },
+  {
+    "id": "2303.15105v1",
+    "title": "Vision Transformer with Quadrangle Attention",
+    "abstract": "Window-based attention has become a popular choice in vision transformers due to its superior performance, lower computational complexity, and less memory footprint. However, the design of hand-crafted windows, which is data-agnostic, constrains the flexibility of transformers to adapt to objects of varying sizes, shapes, and orientations. To address this issue, we propose a novel quadrangle attention (QA) method that extends the window-based attention to a general quadrangle formulation. Our method employs an end-to-end learnable quadrangle regression module that predicts a transformation matrix to transform default windows into target quadrangles for token sampling and attention calculation, enabling the network to model various targets with different shapes and orientations and capture rich context information. We integrate QA into plain and hierarchical vision transformers to create a new architecture named QFormer, which offers minor code modifications and negligible extra computational cost. Extensive experiments on public benchmarks demonstrate that QFormer outperforms existing representative vision transformers on various vision tasks, including classification, object detection, semantic segmentation, and pose estimation. The code will be made publicly available at \\href{https://github.com/ViTAE-Transformer/QFormer}{QFormer}.",
+    "authors": [
+      "Qiming Zhang",
+      "Jing Zhang",
+      "Yufei Xu",
+      "Dacheng Tao"
+    ],
+    "categories": [
+      "cs.CV"
+    ],
+    "published": "2023-03-27T11:13:50Z",
+    "url": "http://arxiv.org/abs/2303.15105v1"
+  },
+  {
+    "id": "2601.18771v1",
+    "title": "Dep-Search: Learning Dependency-Aware Reasoning Traces with Persistent Memory",
+    "abstract": "Large Language Models (LLMs) have demonstrated remarkable capabilities in complex reasoning tasks, particularly when augmented with search mechanisms that enable systematic exploration of external knowledge bases. The field has evolved from traditional retrieval-augmented generation (RAG) frameworks to more sophisticated search-based frameworks that orchestrate multi-step reasoning through explicit search strategies. However, existing search frameworks still rely heavily on implicit natural language reasoning to determine search strategies and how to leverage retrieved information across reasoning steps. This reliance on implicit reasoning creates fundamental challenges for managing dependencies between sub-questions, efficiently reusing previously retrieved knowledge, and learning optimal search strategies through reinforcement learning. To address these limitations, we propose Dep-Search, a dependency-aware search framework that advances beyond existing search frameworks by integrating structured reasoning, retrieval, and persistent memory through GRPO. Dep-Search introduces explicit control mechanisms that enable the model to decompose questions with dependency relationships, retrieve information when needed, access previously stored knowledge from memory, and summarize long reasoning contexts into reusable memory entries. Through extensive experiments on seven diverse question answering datasets, we demonstrate that Dep-Search significantly enhances LLMs' ability to tackle complex multi-hop reasoning tasks, achieving substantial improvements over strong baselines across different model scales.",
+    "authors": [
+      "Yanming Liu",
+      "Xinyue Peng",
+      "Zixuan Yan",
+      "Yanxin Shen",
+      "Wenjie Xu",
+      "Yuefeng Huang",
+      "Xinyi Wang",
+      "Jiannan Cao",
+      "Jianwei Yin",
+      "Xuhong Zhang"
+    ],
+    "categories": [
+      "cs.CL",
+      "cs.AI",
+      "cs.IR"
+    ],
+    "published": "2026-01-26T18:42:33Z",
+    "url": "http://arxiv.org/abs/2601.18771v1"
+  },
+  {
+    "id": "1406.7093v1",
+    "title": "Using multi-categorization semantic analysis and personalization for semantic search",
+    "abstract": "Semantic search technology has received more attention in the last years. Compared with the keyword based search, semantic search is used to excavate the latent semantics information and help users find the information items that they want indeed. In this paper, we present a novel approach for semantic search which combines Multi-Categorization Semantic Analysis with personalization technology. The MCSA approach can classify documents into multiple categories, which is distinct from the existing approaches of classifying documents into a single category. Then, the search history and personal information for users are significantly considered in analysing and matching the original search result by Term Vector DataBase. A series of personalization algorithms are proposed to match personal information and search history. At last, the related experiments are made to validate the effectiveness and efficiency of our method. The experimental results show that our method based on MCSA and personalization outperforms some existing methods with the higher search accuracy and the lower extra time cost.",
+    "authors": [
+      "Yinglong Ma",
+      "Moyi Shi"
+    ],
+    "categories": [
+      "cs.IR"
+    ],
+    "published": "2014-06-27T07:43:38Z",
+    "url": "http://arxiv.org/abs/1406.7093v1"
+  },
+  {
+    "id": "cmp-lg/9606024v1",
+    "title": "A Data-Oriented Approach to Semantic Interpretation",
+    "abstract": "In Data-Oriented Parsing (DOP), an annotated language corpus is used as a stochastic grammar. The most probable analysis of a new input sentence is constructed by combining sub-analyses from the corpus in the most probable way. This approach has been succesfully used for syntactic analysis, using corpora with syntactic annotations such as the Penn Treebank. If a corpus with semantically annotated sentences is used, the same approach can also generate the most probable semantic interpretation of an input sentence. The present paper explains this semantic interpretation method, and summarizes the results of a preliminary experiment. Semantic annotations were added to the syntactic annotations of most of the sentences of the ATIS corpus. A data-oriented semantic interpretation algorithm was succesfully tested on this semantically enriched corpus.",
+    "authors": [
+      "Rens Bod",
+      "Remko Bonnema",
+      "Remko Scha"
+    ],
+    "categories": [
+      "cs.CL"
+    ],
+    "published": "1996-06-18T18:45:10Z",
+    "url": "http://arxiv.org/abs/cmp-lg/9606024v1"
+  },
+  {
+    "id": "1809.09924v4",
+    "title": "Hierarchy-based Image Embeddings for Semantic Image Retrieval",
+    "abstract": "Deep neural networks trained for classification have been found to learn powerful image representations, which are also often used for other tasks such as comparing images w.r.t. their visual similarity. However, visual similarity does not imply semantic similarity. In order to learn semantically discriminative features, we propose to map images onto class embeddings whose pair-wise dot products correspond to a measure of semantic similarity between classes. Such an embedding does not only improve image retrieval results, but could also facilitate integrating semantics for other tasks, e.g., novelty detection or few-shot learning. We introduce a deterministic algorithm for computing the class centroids directly based on prior world-knowledge encoded in a hierarchy of classes such as WordNet. Experiments on CIFAR-100, NABirds, and ImageNet show that our learned semantic image embeddings improve the semantic consistency of image retrieval results by a large margin.",
+    "authors": [
+      "Bj\u00f6rn Barz",
+      "Joachim Denzler"
+    ],
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.IR",
+      "cs.LG"
+    ],
+    "published": "2018-09-26T11:58:19Z",
+    "url": "http://arxiv.org/abs/1809.09924v4"
+  },
+  {
+    "id": "2506.05334v2",
+    "title": "Search Arena: Analyzing Search-Augmented LLMs",
+    "abstract": "Search-augmented language models combine web search with Large Language Models (LLMs) to improve response groundedness and freshness. However, analyzing these systems remains challenging: existing datasets are limited in scale and narrow in scope, often constrained to static, single-turn, fact-checking questions. In this work, we introduce Search Arena, a crowd-sourced, large-scale, human-preference dataset of over 24,000 paired multi-turn user interactions with search-augmented LLMs. The dataset spans diverse intents and languages, and contains full system traces with around 12,000 human preference votes. Our analysis reveals that user preferences are influenced by the number of citations, even when the cited content does not directly support the attributed claims, uncovering a gap between perceived and actual credibility. Furthermore, user preferences vary across cited sources, revealing that community-driven platforms are generally preferred and static encyclopedic sources are not always appropriate and reliable. To assess performance across different settings, we conduct cross-arena analyses by testing search-augmented LLMs in a general-purpose chat environment and conventional LLMs in search-intensive settings. We find that web search does not degrade and may even improve performance in non-search settings; however, the quality in search settings is significantly affected if solely relying on the model's parametric knowledge. We open-sourced the dataset to support future research. Our dataset and code are available at: https://github.com/lmarena/search-arena.",
+    "authors": [
+      "Mihran Miroyan",
+      "Tsung-Han Wu",
+      "Logan King",
+      "Tianle Li",
+      "Jiayi Pan",
+      "Xinyan Hu",
+      "Wei-Lin Chiang",
+      "Anastasios N. Angelopoulos",
+      "Trevor Darrell",
+      "Narges Norouzi",
+      "Joseph E. Gonzalez"
+    ],
+    "categories": [
+      "cs.CL",
+      "cs.IR",
+      "cs.LG"
+    ],
+    "published": "2025-06-05T17:59:26Z",
+    "url": "http://arxiv.org/abs/2506.05334v2"
+  },
+  {
+    "id": "2506.19852v2",
+    "title": "Radial Attention: $O(n\\log n)$ Sparse Attention with Energy Decay for Long Video Generation",
+    "abstract": "Recent advances in diffusion models have enabled high-quality video generation, but the additional temporal dimension significantly increases computational costs, making training and inference on long videos prohibitively expensive. In this paper, we identify a phenomenon we term Spatiotemporal Energy Decay in video diffusion models: post-softmax attention scores diminish as spatial and temporal distance between tokens increase, akin to the physical decay of signal or waves over space and time in nature. Motivated by this, we propose Radial Attention, a scalable sparse attention mechanism with $\\mathcal{O}(n \\log n)$ complexity that translates energy decay into exponentially decaying compute density, which is significantly more efficient than standard $\\mathcal{O}(n^2)$ dense attention and more expressive than linear attention. Specifically, Radial Attention employs a simple, static attention mask where each token attends to spatially nearby tokens, with the attention window size shrinking with temporal distance. Moreover, it allows pre-trained video diffusion models to extend their generation length with efficient LoRA-based fine-tuning. Extensive experiments show that Radial Attention maintains video quality across Wan2.1-14B, HunyuanVideo, and Mochi 1, achieving up to a 1.9$\\times$ speedup over the original dense attention. With minimal tuning, it enables video generation up to 4$\\times$ longer while reducing training costs by up to 4.4$\\times$ compared to direct fine-tuning and accelerating inference by up to 3.7$\\times$ compared to dense attention inference. Code is released at \\href{https://github.com/mit-han-lab/radial-attention}{https://github.com/mit-han-lab/radial-attention}.",
+    "authors": [
+      "Xingyang Li",
+      "Muyang Li",
+      "Tianle Cai",
+      "Haocheng Xi",
+      "Shuo Yang",
+      "Yujun Lin",
+      "Lvmin Zhang",
+      "Songlin Yang",
+      "Jinbo Hu",
+      "Kelly Peng",
+      "Maneesh Agrawala",
+      "Ion Stoica",
+      "Kurt Keutzer",
+      "Song Han"
+    ],
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "published": "2025-06-24T17:59:59Z",
+    "url": "http://arxiv.org/abs/2506.19852v2"
+  },
+  {
+    "id": "2407.21732v2",
+    "title": "On the Zero-Error Capacity of Semantic Channels with Input and Output Memories",
+    "abstract": "This paper investigates the zero-error capacity of channels with memory. Motivated by the nuanced requirements of semantic communication that incorporate memory, we advance the classical enlightened dictator channel by introducing a new category known as the semantic channel. We analyze the zero-error capacity of the semantic channel using a comprehensive framework that accommodates multiple input and output memories. Our approach reveals a more sophisticated and detailed model compared to the classical memory channels, highlighting the impact of memory on achieving error-free communication.",
+    "authors": [
+      "Qi Cao",
+      "Yulin Shao",
+      "Shangwei Ge"
+    ],
+    "categories": [
+      "cs.IT"
+    ],
+    "published": "2024-07-31T16:35:51Z",
+    "url": "http://arxiv.org/abs/2407.21732v2"
+  },
+  {
+    "id": "1609.09405v2",
+    "title": "Evaluating Induced CCG Parsers on Grounded Semantic Parsing",
+    "abstract": "We compare the effectiveness of four different syntactic CCG parsers for a semantic slot-filling task to explore how much syntactic supervision is required for downstream semantic analysis. This extrinsic, task-based evaluation provides a unique window to explore the strengths and weaknesses of semantics captured by unsupervised grammar induction systems. We release a new Freebase semantic parsing dataset called SPADES (Semantic PArsing of DEclarative Sentences) containing 93K cloze-style questions paired with answers. We evaluate all our models on this dataset. Our code and data are available at https://github.com/sivareddyg/graph-parser.",
+    "authors": [
+      "Yonatan Bisk",
+      "Siva Reddy",
+      "John Blitzer",
+      "Julia Hockenmaier",
+      "Mark Steedman"
+    ],
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "published": "2016-09-29T16:09:29Z",
+    "url": "http://arxiv.org/abs/1609.09405v2"
+  },
+  {
+    "id": "2604.03836v2",
+    "title": "Cost-Efficient Multi-Scale Fovea for Semantic-Based Visual Search Attention",
+    "abstract": "Semantics are one of the primary sources of top-down preattentive information. Modern deep object detectors excel at extracting such valuable semantic cues from complex visual scenes. However, the size of the visual input to be processed by these detectors can become a bottleneck, particularly in terms of time costs, affecting an artificial attention system's biological plausibility and real-time deployability. Inspired by classical exponential density roll-off topologies, we apply a new artificial foveation module to our novel attention prediction pipeline: the Semantic-based Bayesian Attention (SemBA) framework. We aim at reducing detection-related computational costs without compromising visual task accuracy, thereby making SemBA more biologically plausible. The proposed multi-scale pyramidal field-of-view retains maximum acuity at an innermost level, around a focal point, while gradually increasing distortion for outer levels to mimic peripheral uncertainty via downsampling. In this work we evaluate the performance of our novel Multi-Scale Fovea, incorporated into SemBA, on target-present visual search. We also compare it against other artificial foveal systems, and conduct ablation studies with different deep object detection models to assess the impact of the new topology in terms of computational costs. We experimentally demonstrate that including the new Multi-Scale Fovea module effectively reduces inherent processing costs while improving SemBA's scanpath prediction accuracy. Remarkably, we show that SemBA closely approximates human consistency while retaining the actual human fovea's proportions.",
+    "authors": [
+      "Jo\u00e3o Luzio",
+      "Alexandre Bernardino",
+      "Plinio Moreno"
+    ],
+    "categories": [
+      "eess.IV",
+      "cs.CV"
+    ],
+    "published": "2026-04-04T19:27:48Z",
+    "url": "http://arxiv.org/abs/2604.03836v2"
+  },
+  {
+    "id": "1801.08186v3",
+    "title": "MAttNet: Modular Attention Network for Referring Expression Comprehension",
+    "abstract": "In this paper, we address referring expression comprehension: localizing an image region described by a natural language expression. While most recent work treats expressions as a single unit, we propose to decompose them into three modular components related to subject appearance, location, and relationship to other objects. This allows us to flexibly adapt to expressions containing different types of information in an end-to-end framework. In our model, which we call the Modular Attention Network (MAttNet), two types of attention are utilized: language-based attention that learns the module weights as well as the word/phrase attention that each module should focus on; and visual attention that allows the subject and relationship modules to focus on relevant image components. Module weights combine scores from all three modules dynamically to output an overall score. Experiments show that MAttNet outperforms previous state-of-art methods by a large margin on both bounding-box-level and pixel-level comprehension tasks. Demo and code are provided.",
+    "authors": [
+      "Licheng Yu",
+      "Zhe Lin",
+      "Xiaohui Shen",
+      "Jimei Yang",
+      "Xin Lu",
+      "Mohit Bansal",
+      "Tamara L. Berg"
+    ],
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.CL"
+    ],
+    "published": "2018-01-24T20:54:26Z",
+    "url": "http://arxiv.org/abs/1801.08186v3"
+  },
+  {
+    "id": "0808.1455v1",
+    "title": "Personal Semantic Web Through A Space Based Computing Environment",
+    "abstract": "The Semantic Web through technologies such to support the canonical representation information and presenting it to users in a method by which its meaning can be understood or at least communi- cated and interpreted by all parties. As the Semantic Web evolves into more of a computing platform rather than an information platform more dynamic structures, interactions and behaviours will evolve leading to systems which localise and personalise this Dynamic Semantic Web.",
+    "authors": [
+      "Ian Oliver",
+      "Jukka Honkola"
+    ],
+    "categories": [
+      "cs.NI",
+      "cs.MA"
+    ],
+    "published": "2008-08-11T07:13:43Z",
+    "url": "http://arxiv.org/abs/0808.1455v1"
+  },
+  {
+    "id": "1109.0032v1",
+    "title": "Semantic Integration in the IFF",
+    "abstract": "The IEEE P1600.1 Standard Upper Ontology (SUO) project aims to specify an upper ontology that will provide a structure and a set of general concepts upon which domain ontologies could be constructed. The Information Flow Framework (IFF), which is being developed under the auspices of the SUO Working Group, represents the structural aspect of the SUO. The IFF is based on category theory. Semantic integration of object-level ontologies in the IFF is represented with its fusion construction. The IFF maintains ontologies using powerful composition primitives, which includes the fusion construction.",
+    "authors": [
+      "Robert E. Kent"
+    ],
+    "categories": [
+      "cs.DL",
+      "cs.LO",
+      "math.CT"
+    ],
+    "published": "2011-08-31T20:45:08Z",
+    "url": "http://arxiv.org/abs/1109.0032v1"
+  },
+  {
+    "id": "2104.10450v1",
+    "title": "Making Differentiable Architecture Search less local",
+    "abstract": "Neural architecture search (NAS) is a recent methodology for automating the design of neural network architectures. Differentiable neural architecture search (DARTS) is a promising NAS approach that dramatically increases search efficiency. However, it has been shown to suffer from performance collapse, where the search often leads to detrimental architectures. Many recent works try to address this issue of DARTS by identifying indicators for early stopping, regularising the search objective to reduce the dominance of some operations, or changing the parameterisation of the search problem. In this work, we hypothesise that performance collapses can arise from poor local optima around typical initial architectures and weights. We address this issue by developing a more global optimisation scheme that is able to better explore the space without changing the DARTS problem formulation. Our experiments show that our changes in the search algorithm allow the discovery of architectures with both better test performance and fewer parameters.",
+    "authors": [
+      "Erik Bodin",
+      "Federico Tomasi",
+      "Zhenwen Dai"
+    ],
+    "categories": [
+      "cs.LG"
+    ],
+    "published": "2021-04-21T10:36:43Z",
+    "url": "http://arxiv.org/abs/2104.10450v1"
+  },
+  {
+    "id": "2306.10474v2",
+    "title": "A Universal Semantic-Geometric Representation for Robotic Manipulation",
+    "abstract": "Robots rely heavily on sensors, especially RGB and depth cameras, to perceive and interact with the world. RGB cameras record 2D images with rich semantic information while missing precise spatial information. On the other side, depth cameras offer critical 3D geometry data but capture limited semantics. Therefore, integrating both modalities is crucial for learning representations for robotic perception and control. However, current research predominantly focuses on only one of these modalities, neglecting the benefits of incorporating both. To this end, we present $\\textbf{Semantic-Geometric Representation} (\\textbf{SGR})$, a universal perception module for robotics that leverages the rich semantic information of large-scale pre-trained 2D models and inherits the merits of 3D spatial reasoning. Our experiments demonstrate that SGR empowers the agent to successfully complete a diverse range of simulated and real-world robotic manipulation tasks, outperforming state-of-the-art methods significantly in both single-task and multi-task settings. Furthermore, SGR possesses the capability to generalize to novel semantic attributes, setting it apart from the other methods. Project website: https://semantic-geometric-representation.github.io.",
+    "authors": [
+      "Tong Zhang",
+      "Yingdong Hu",
+      "Hanchen Cui",
+      "Hang Zhao",
+      "Yang Gao"
+    ],
+    "categories": [
+      "cs.RO",
+      "cs.AI",
+      "cs.CV",
+      "cs.LG"
+    ],
+    "published": "2023-06-18T04:34:17Z",
+    "url": "http://arxiv.org/abs/2306.10474v2"
+  },
+  {
+    "id": "1911.11423v2",
+    "title": "Single Headed Attention RNN: Stop Thinking With Your Head",
+    "abstract": "The leading approaches in language modeling are all obsessed with TV shows of my youth - namely Transformers and Sesame Street. Transformers this, Transformers that, and over here a bonfire worth of GPU-TPU-neuromorphic wafer scale silicon. We opt for the lazy path of old and proven techniques with a fancy crypto inspired acronym: the Single Headed Attention RNN (SHA-RNN). The author's lone goal is to show that the entire field might have evolved a different direction if we had instead been obsessed with a slightly different acronym and slightly different result. We take a previously strong language model based only on boring LSTMs and get it to within a stone's throw of a stone's throw of state-of-the-art byte level language model results on enwik8. This work has undergone no intensive hyperparameter optimization and lived entirely on a commodity desktop machine that made the author's small studio apartment far too warm in the midst of a San Franciscan summer. The final results are achievable in plus or minus 24 hours on a single GPU as the author is impatient. The attention mechanism is also readily extended to large contexts with minimal computation. Take that Sesame Street.",
+    "authors": [
+      "Stephen Merity"
+    ],
+    "categories": [
+      "cs.CL",
+      "cs.AI",
+      "cs.NE"
+    ],
+    "published": "2019-11-26T09:45:33Z",
+    "url": "http://arxiv.org/abs/1911.11423v2"
+  },
+  {
+    "id": "2509.07963v1",
+    "title": "Customizing the Inductive Biases of Softmax Attention using Structured Matrices",
+    "abstract": "The core component of attention is the scoring function, which transforms the inputs into low-dimensional queries and keys and takes the dot product of each pair. While the low-dimensional projection improves efficiency, it causes information loss for certain tasks that have intrinsically high-dimensional inputs. Additionally, attention uses the same scoring function for all input pairs, without imposing a distance-dependent compute bias for neighboring tokens in the sequence. In this work, we address these shortcomings by proposing new scoring functions based on computationally efficient structured matrices with high ranks, including Block Tensor-Train (BTT) and Multi-Level Low Rank (MLR) matrices. On in-context regression tasks with high-dimensional inputs, our proposed scoring functions outperform standard attention for any fixed compute budget. On language modeling, a task that exhibits locality patterns, our MLR-based attention method achieves improved scaling laws compared to both standard attention and variants of sliding window attention. Additionally, we show that both BTT and MLR fall under a broader family of efficient structured matrices capable of encoding either full-rank or distance-dependent compute biases, thereby addressing significant shortcomings of standard attention. Finally, we show that MLR attention has promising results for long-range time-series forecasting.",
+    "authors": [
+      "Yilun Kuang",
+      "Noah Amsel",
+      "Sanae Lotfi",
+      "Shikai Qiu",
+      "Andres Potapczynski",
+      "Andrew Gordon Wilson"
+    ],
+    "categories": [
+      "cs.LG"
+    ],
+    "published": "2025-09-09T17:50:58Z",
+    "url": "http://arxiv.org/abs/2509.07963v1"
+  },
+  {
+    "id": "2603.04826v1",
+    "title": "The Semantic Arrow of Time, Part V: The Leibniz Bridge -- Toward a Unified Theory of Semantic Time",
+    "abstract": "This is the final paper in the five-part series The Semantic Arrow of Time. Part I identified the FITO category mistake -- treating forward temporal flow as sufficient for establishing meaning. Part II presented the constructive alternative: the OAE link state machine with its mandatory reflecting phase. Part III showed the FITO fallacy operating at industrial scale in RDMA completion semantics. Part IV traced the same pattern through file synchronization, email, human memory, and language model hallucination.   This paper closes the series by constructing the Leibniz Bridge: a unified framework that connects the philosophical foundations (Leibniz's Identity of Indiscernibles, as formalized by Spekkens), the protocol engineering (OAE's bilateral transaction structure), and the physical substrate (indefinite causal order in quantum mechanics). The bridge rests on a single principle: mutual information conservation -- the requirement that every causal exchange preserve the total information accessible to both endpoints, with the direction of time emerging not from axiom but from entropy production when a reversible exchange commits.   We show that this principle dissolves the apparent impossibility of the FLP, Two Generals, and CAP theorems by revealing them as theorems about FITO systems, not about physics. We present the triangle network as the minimal topology for semantic consistency without centralized coordination. We conclude with open questions and a reflection on what distributed computing looks like when the FITO assumption is dropped.",
+    "authors": [
+      "Paul Borrill"
+    ],
+    "categories": [
+      "cs.DC"
+    ],
+    "published": "2026-03-05T05:19:47Z",
+    "url": "http://arxiv.org/abs/2603.04826v1"
+  },
+  {
+    "id": "2111.08739v2",
+    "title": "GAP Enhancing Semantic Interoperability of Genomic Datasets and Provenance Through Nanopublications",
+    "abstract": "While the publication of datasets in scientific repositories has become broadly recognised, the repositories tend to have increasing semantic-related problems. For instance, they present various data reuse obstacles for machine-actionable processes, especially in biological repositories, hampering the reproducibility of scientific experiments. An example of these shortcomings is the GenBank database. We propose GAP, an innovative data model to enhance the semantic data meaning to address these issues. The model focuses on converging related approaches like data provenance, semantic interoperability, FAIR principles, and nanopublications. Our experiments include a prototype to scrape genomic data and trace them to nanopublications as a proof of concept. For this, (meta)data are stored in a three-level nanopub data model. The first level is related to a target organism, specifying data in terms of biological taxonomy. The second level focuses on the biological strains of the target, the central part of our contribution. The strains express information related to deciphered (meta)data of the genetic variations of the genomic material. The third level stores related scientific papers (meta)data. We expect it will offer higher data storage flexibility and more extensive interoperability with other data sources by incorporating and adopting associated approaches to store genomic data in the proposed model.",
+    "authors": [
+      "Matheus Feijo\u00f3",
+      "Rodrigo Jardim",
+      "Sergio Serra",
+      "Maria Luiza Campos"
+    ],
+    "categories": [
+      "cs.DB",
+      "cs.DL",
+      "cs.IR"
+    ],
+    "published": "2021-11-16T19:26:05Z",
+    "url": "http://arxiv.org/abs/2111.08739v2"
+  },
+  {
+    "id": "1511.05798v1",
+    "title": "Problems with the use of Web search engines to find results in foreign languages",
+    "abstract": "Purpose - To test the ability of major search engines, Google, Yahoo, MSN, and Ask, to distinguish between German and English-language documents   Design/methodology/approach - 50 queries, using words common in German and in English, were posed to the engines. The advanced search option of language restriction was used, once in German and once in English. The first 20 results per engine in each language were investigated.   Findings - While none of the search engines faces problems in providing results in the language of the interface that is used, both Google and MSN face problems when the results are restricted to a foreign language.   Research limitations/implications - Search engines were only tested in German and in English. We have only anecdotal evidence that the problems are the same with other languages.   Practical implications - Searchers should not use the language restriction in Google and MSN when searching for foreign-language documents. Instead, searchers should use Yahoo or Ask. If searching for foreign language documents in Google or MSN, the interface in the target language/country should be used.   Value of paper - Demonstrates a problem with search engines that has not been previously investigated.",
+    "authors": [
+      "Dirk Lewandowski"
+    ],
+    "categories": [
+      "cs.IR"
+    ],
+    "published": "2015-11-18T14:26:58Z",
+    "url": "http://arxiv.org/abs/1511.05798v1"
+  },
+  {
+    "id": "2102.06191v3",
+    "title": "Unsupervised Semantic Segmentation by Contrasting Object Mask Proposals",
+    "abstract": "Being able to learn dense semantic representations of images without supervision is an important problem in computer vision. However, despite its significance, this problem remains rather unexplored, with a few exceptions that considered unsupervised semantic segmentation on small-scale datasets with a narrow visual domain. In this paper, we make a first attempt to tackle the problem on datasets that have been traditionally utilized for the supervised case. To achieve this, we introduce a two-step framework that adopts a predetermined mid-level prior in a contrastive optimization objective to learn pixel embeddings. This marks a large deviation from existing works that relied on proxy tasks or end-to-end clustering. Additionally, we argue about the importance of having a prior that contains information about objects, or their parts, and discuss several possibilities to obtain such a prior in an unsupervised manner.   Experimental evaluation shows that our method comes with key advantages over existing works. First, the learned pixel embeddings can be directly clustered in semantic groups using K-Means on PASCAL. Under the fully unsupervised setting, there is no precedent in solving the semantic segmentation task on such a challenging benchmark. Second, our representations can improve over strong baselines when transferred to new datasets, e.g. COCO and DAVIS. The code is available.",
+    "authors": [
+      "Wouter Van Gansbeke",
+      "Simon Vandenhende",
+      "Stamatios Georgoulis",
+      "Luc Van Gool"
+    ],
+    "categories": [
+      "cs.CV",
+      "cs.LG"
+    ],
+    "published": "2021-02-11T18:54:47Z",
+    "url": "http://arxiv.org/abs/2102.06191v3"
+  },
+  {
+    "id": "2208.08342v3",
+    "title": "Semantic Communications with Discrete-time Analog Transmission: A PAPR Perspective",
+    "abstract": "Recent progress in deep learning (DL)-based joint source-channel coding (DeepJSCC) has led to a new paradigm of semantic communications. Two salient features of DeepJSCC-based semantic communications are the exploitation of semantic-aware features directly from the source signal, and the discrete-time analog transmission (DTAT) of these features. Compared with traditional digital communications, semantic communications with DeepJSCC provide superior reconstruction performance at the receiver and graceful degradation with diminishing channel quality, but also exhibit a large peak-to-average power ratio (PAPR) in the transmitted signal. An open question has been whether the gains of DeepJSCC come from the additional freedom brought by the high-PAPR continuous-amplitude signal. In this paper, we address this question by exploring three PAPR reduction techniques in the application of image transmission. We confirm that the superior image reconstruction performance of DeepJSCC-based semantic communications can be retained while the transmitted PAPR is suppressed to an acceptable level. This observation is an important step towards the implementation of DeepJSCC in practical semantic communication systems.",
+    "authors": [
+      "Yulin Shao",
+      "Deniz Gunduz"
+    ],
+    "categories": [
+      "cs.IT",
+      "cs.LG",
+      "eess.IV",
+      "eess.SP"
+    ],
+    "published": "2022-08-17T15:07:25Z",
+    "url": "http://arxiv.org/abs/2208.08342v3"
+  },
+  {
+    "id": "2409.17625v3",
+    "title": "Benign Overfitting in Token Selection of Attention Mechanism",
+    "abstract": "Attention mechanism is a fundamental component of the transformer model and plays a significant role in its success. However, the theoretical understanding of how attention learns to select tokens is still an emerging area of research. In this work, we study the training dynamics and generalization ability of the attention mechanism under classification problems with label noise. We show that, with the characterization of signal-to-noise ratio (SNR), the token selection of attention mechanism achieves benign overfitting, i.e., maintaining high generalization performance despite fitting label noise. Our work also demonstrates an interesting delayed acquisition of generalization after an initial phase of overfitting. Finally, we provide experiments to support our theoretical analysis using both synthetic and real-world datasets.",
+    "authors": [
+      "Keitaro Sakamoto",
+      "Issei Sato"
+    ],
+    "categories": [
+      "cs.LG"
+    ],
+    "published": "2024-09-26T08:20:05Z",
+    "url": "http://arxiv.org/abs/2409.17625v3"
+  },
+  {
+    "id": "2001.02912v1",
+    "title": "Conversational Search for Learning Technologies",
+    "abstract": "Conversational search is based on a user-system cooperation with the objective to solve an information-seeking task. In this report, we discuss the implication of such cooperation with the learning perspective from both user and system side. We also focus on the stimulation of learning through a key component of conversational search, namely the multimodality of communication way, and discuss the implication in terms of information retrieval. We end with a research road map describing promising research directions and perspectives.",
+    "authors": [
+      "Sharon Oviatt",
+      "Laure Soulier"
+    ],
+    "categories": [
+      "cs.AI",
+      "cs.HC",
+      "cs.IR"
+    ],
+    "published": "2020-01-09T10:35:27Z",
+    "url": "http://arxiv.org/abs/2001.02912v1"
+  },
+  {
+    "id": "2510.13827v2",
+    "title": "Bridging the Semantic Gap: Contrastive Rewards for Multilingual Text-to-SQL with GRPO",
+    "abstract": "Current Text-to-SQL methods are evaluated and only focused on executable queries, overlooking the semantic alignment challenge -- both in terms of the semantic meaning of the query and the correctness of the execution results. Even execution accuracy itself shows significant drops when moving from English to other languages, with an average decline of 6 percentage points across non-English languages. We address these challenges by presenting a new framework that combines Group Relative Policy Optimization (GRPO) within a multilingual contrastive reward signal to enhance both task efficiency and semantic accuracy in Text-to-SQL systems in cross-lingual scenarios. Our method teaches models to obtain better correspondence between SQL generation and user intent by combining a reward signal based on semantic similarity. On the seven-language MultiSpider dataset, fine-tuning the LLaMA-3-3B model with GRPO improved the execution accuracy up to 87.4 percent (+26 pp over zero-shot) and semantic accuracy up to 52.29 percent (+32.86 pp). Adding our contrastive reward signal in the GRPO framework further improved the average semantic accuracy to 59.14 percent (+6.85 pp, up to +10 pp for Vietnamese). Our experiments showcase that a smaller, parameter-efficient 3B LLaMA model fine-tuned with our contrastive reward signal outperforms a much larger zero-shot 8B LLaMA model, with an uplift of 7.43 pp in execution accuracy (from 81.43 percent on the 8B model to 88.86 percent on the 3B model), and nearly matches its semantic accuracy (59.14 percent vs. 68.57 percent) -- all using just 3,000 reinforcement learning training examples. These results demonstrate how we can improve the performance of Text-to-SQL systems with contrastive rewards for directed semantic alignment, without requiring large-scale training datasets.",
+    "authors": [
+      "Ashish Kattamuri",
+      "Ishita Prasad",
+      "Meetu Malhotra",
+      "Arpita Vats",
+      "Rahul Raja",
+      "Albert Lie"
+    ],
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "published": "2025-10-10T03:07:55Z",
+    "url": "http://arxiv.org/abs/2510.13827v2"
+  },
+  {
+    "id": "2407.13885v1",
+    "title": "Attention in SRAM on Tenstorrent Grayskull",
+    "abstract": "When implementations of the Transformer's self-attention layer utilize SRAM instead of DRAM, they can achieve significant speedups. The Tenstorrent Grayskull architecture provides a large SRAM, distributed across a grid of cores. This work presents a fused kernel for Grayskull, that exclusively utilizes its large SRAM by combining matrix multiplication, attention score scaling and Softmax operations. Additionally, a dedicated Softmax kernel utilizing the SRAM and a CPU implementation serving as a baseline are presented. The Softmax operation consumes most of the runtime in the computation of attention weights from queries and keys on Grayskull. The speedup of the dedicated Softmax kernel compared to the CPU implementation is up to $10 \\times$, and the Softmax implementation inside the fused kernel is approximately $1.8 \\times$ faster than the dedicated Softmax kernel. The time and memory complexity of all implementations is quadratic in sequence length. Currently, the Grayskull e150 is approximately $30 \\times$ cheaper for the general public than an Nvidia H100 PCIe (a state-of-the-art GPU) and offers approximately $1.5 \\times$ more SRAM.",
+    "authors": [
+      "Moritz Th\u00fcning"
+    ],
+    "categories": [
+      "cs.LG",
+      "cs.PF"
+    ],
+    "published": "2024-07-18T20:19:36Z",
+    "url": "http://arxiv.org/abs/2407.13885v1"
+  },
+  {
+    "id": "2406.05816v4",
+    "title": "Attention as a Hypernetwork",
+    "abstract": "Transformers can under some circumstances generalize to novel problem instances whose constituent parts might have been encountered during training, but whose compositions have not. What mechanisms underlie this ability for compositional generalization? By reformulating multi-head attention as a hypernetwork, we reveal that a composable, low-dimensional latent code specifies key-query specific operations. We find empirically that this latent code is predictive of the subtasks the network performs on unseen task compositions, revealing that latent codes acquired during training are reused to solve unseen problem instances. To further examine the hypothesis that the intrinsic hypernetwork of multi-head attention supports compositional generalization, we ablate whether making the hypernetwork-generated linear value network nonlinear strengthens compositionality. We find that this modification improves compositional generalization on abstract reasoning tasks. In particular, we introduce a symbolic version of the Raven's Progressive Matrices human intelligence test, which gives us precise control over the problem compositions encountered during training and evaluation. We demonstrate on this task how scaling model size and data enables compositional generalization in transformers and gives rise to a functionally structured latent space.",
+    "authors": [
+      "Simon Schug",
+      "Seijin Kobayashi",
+      "Yassir Akram",
+      "Jo\u00e3o Sacramento",
+      "Razvan Pascanu"
+    ],
+    "categories": [
+      "cs.LG"
+    ],
+    "published": "2024-06-09T15:08:00Z",
+    "url": "http://arxiv.org/abs/2406.05816v4"
+  },
+  {
+    "id": "2008.05090v2",
+    "title": "Learning to Caricature via Semantic Shape Transform",
+    "abstract": "Caricature is an artistic drawing created to abstract or exaggerate facial features of a person. Rendering visually pleasing caricatures is a difficult task that requires professional skills, and thus it is of great interest to design a method to automatically generate such drawings. To deal with large shape changes, we propose an algorithm based on a semantic shape transform to produce diverse and plausible shape exaggerations. Specifically, we predict pixel-wise semantic correspondences and perform image warping on the input photo to achieve dense shape transformation. We show that the proposed framework is able to render visually pleasing shape exaggerations while maintaining their facial structures. In addition, our model allows users to manipulate the shape via the semantic map. We demonstrate the effectiveness of our approach on a large photograph-caricature benchmark dataset with comparisons to the state-of-the-art methods.",
+    "authors": [
+      "Wenqing Chu",
+      "Wei-Chih Hung",
+      "Yi-Hsuan Tsai",
+      "Yu-Ting Chang",
+      "Yijun Li",
+      "Deng Cai",
+      "Ming-Hsuan Yang"
+    ],
+    "categories": [
+      "cs.CV"
+    ],
+    "published": "2020-08-12T03:41:49Z",
+    "url": "http://arxiv.org/abs/2008.05090v2"
+  },
+  {
+    "id": "2203.02636v1",
+    "title": "Boosting Crowd Counting via Multifaceted Attention",
+    "abstract": "This paper focuses on the challenging crowd counting task. As large-scale variations often exist within crowd images, neither fixed-size convolution kernel of CNN nor fixed-size attention of recent vision transformers can well handle this kind of variation. To address this problem, we propose a Multifaceted Attention Network (MAN) to improve transformer models in local spatial relation encoding. MAN incorporates global attention from a vanilla transformer, learnable local attention, and instance attention into a counting model. Firstly, the local Learnable Region Attention (LRA) is proposed to assign attention exclusively for each feature location dynamically. Secondly, we design the Local Attention Regularization to supervise the training of LRA by minimizing the deviation among the attention for different feature locations. Finally, we provide an Instance Attention mechanism to focus on the most important instances dynamically during training. Extensive experiments on four challenging crowd counting datasets namely ShanghaiTech, UCF-QNRF, JHU++, and NWPU have validated the proposed method. Codes: https://github.com/LoraLinH/Boosting-Crowd-Counting-via-Multifaceted-Attention.",
+    "authors": [
+      "Hui Lin",
+      "Zhiheng Ma",
+      "Rongrong Ji",
+      "Yaowei Wang",
+      "Xiaopeng Hong"
+    ],
+    "categories": [
+      "cs.CV"
+    ],
+    "published": "2022-03-05T01:36:43Z",
+    "url": "http://arxiv.org/abs/2203.02636v1"
+  },
+  {
+    "id": "1305.4054v1",
+    "title": "Data Quality Principles in the Semantic Web",
+    "abstract": "The increasing size and availability of web data make data quality a core challenge in many applications. Principles of data quality are recognized as essential to ensure that data fit for their intended use in operations, decision-making, and planning. However, with the rise of the Semantic Web, new data quality issues appear and require deeper consideration. In this paper, we propose to extend the data quality principles to the context of Semantic Web. Based on our extensive industrial experience in data integration, we identify five main classes suited for data quality in Semantic Web. For each class, we list the principles that are involved at all stages of the data management process. Following these principles will provide a sound basis for better decision-making within organizations and will maximize long-term data integration and interoperability.",
+    "authors": [
+      "Ahmad Assaf",
+      "Aline Senart"
+    ],
+    "categories": [
+      "cs.DL",
+      "cs.IR"
+    ],
+    "published": "2013-05-17T12:00:42Z",
+    "url": "http://arxiv.org/abs/1305.4054v1"
+  },
+  {
+    "id": "2403.14138v1",
+    "title": "Evidential Semantic Mapping in Off-road Environments with Uncertainty-aware Bayesian Kernel Inference",
+    "abstract": "Robotic mapping with Bayesian Kernel Inference (BKI) has shown promise in creating semantic maps by effectively leveraging local spatial information. However, existing semantic mapping methods face challenges in constructing reliable maps in unstructured outdoor scenarios due to unreliable semantic predictions. To address this issue, we propose an evidential semantic mapping, which can enhance reliability in perceptually challenging off-road environments. We integrate Evidential Deep Learning into the semantic segmentation network to obtain the uncertainty estimate of semantic prediction. Subsequently, this semantic uncertainty is incorporated into an uncertainty-aware BKI, tailored to prioritize more confident semantic predictions when accumulating semantic information. By adaptively handling semantic uncertainties, the proposed framework constructs robust representations of the surroundings even in previously unseen environments. Comprehensive experiments across various off-road datasets demonstrate that our framework enhances accuracy and robustness, consistently outperforming existing methods in scenes with high perceptual uncertainties.",
+    "authors": [
+      "Junyoung Kim",
+      "Junwon Seo",
+      "Jihong Min"
+    ],
+    "categories": [
+      "cs.RO",
+      "cs.CV"
+    ],
+    "published": "2024-03-21T05:13:34Z",
+    "url": "http://arxiv.org/abs/2403.14138v1"
+  },
+  {
+    "id": "2310.07348v1",
+    "title": "Semantic Association Rule Learning from Time Series Data and Knowledge Graphs",
+    "abstract": "Digital Twins (DT) are a promising concept in cyber-physical systems research due to their advanced features including monitoring and automated reasoning. Semantic technologies such as Knowledge Graphs (KG) are recently being utilized in DTs especially for information modelling. Building on this move, this paper proposes a pipeline for semantic association rule learning in DTs using KGs and time series data. In addition to this initial pipeline, we also propose new semantic association rule criterion. The approach is evaluated on an industrial water network scenario. Initial evaluation shows that the proposed approach is able to learn a high number of association rules with semantic information which are more generalizable. The paper aims to set a foundation for further work on using semantic association rule learning especially in the context of industrial applications.",
+    "authors": [
+      "Erkan Karabulut",
+      "Victoria Degeler",
+      "Paul Groth"
+    ],
+    "categories": [
+      "cs.AI"
+    ],
+    "published": "2023-10-11T09:57:56Z",
+    "url": "http://arxiv.org/abs/2310.07348v1"
+  },
+  {
+    "id": "2506.20670v1",
+    "title": "MMSearch-R1: Incentivizing LMMs to Search",
+    "abstract": "Robust deployment of large multimodal models (LMMs) in real-world scenarios requires access to external knowledge sources, given the complexity and dynamic nature of real-world information. Existing approaches such as retrieval-augmented generation (RAG) and prompt engineered search agents rely on rigid pipelines, often leading to inefficient or excessive search behaviors. We present MMSearch-R1, the first end-to-end reinforcement learning framework that enables LMMs to perform on-demand, multi-turn search in real-world Internet environments. Our framework integrates both image and text search tools, allowing the model to reason about when and how to invoke them guided by an outcome-based reward with a search penalty. To support training, We collect a multimodal search VQA dataset through a semi-automated pipeline that covers diverse visual and textual knowledge needs and curate a search-balanced subset with both search-required and search-free samples, which proves essential for shaping efficient and on-demand search behavior. Extensive experiments on knowledge-intensive and info-seeking VQA tasks show that our model not only outperforms RAG-based baselines of the same model size, but also matches the performance of a larger RAG-based model while reducing search calls by over 30%. We further analyze key empirical findings to offer actionable insights for advancing research in multimodal search.",
+    "authors": [
+      "Jinming Wu",
+      "Zihao Deng",
+      "Wei Li",
+      "Yiding Liu",
+      "Bo You",
+      "Bo Li",
+      "Zejun Ma",
+      "Ziwei Liu"
+    ],
+    "categories": [
+      "cs.CV",
+      "cs.CL"
+    ],
+    "published": "2025-06-25T17:59:42Z",
+    "url": "http://arxiv.org/abs/2506.20670v1"
+  },
+  {
+    "id": "2411.19113v1",
+    "title": "Integration of Contextual Descriptors in Ontology Alignment for Enrichment of Semantic Correspondence",
+    "abstract": "This paper proposes a novel approach to semantic ontology alignment using contextual descriptors. A formalization was developed that enables the integration of essential and contextual descriptors to create a comprehensive knowledge model. The hierarchical structure of the semantic approach and the mathematical apparatus for analyzing potential conflicts between concepts, particularly in the example of \"Transparency\" and \"Privacy\" in the context of artificial intelligence, are demonstrated. Experimental studies showed a significant improvement in ontology alignment metrics after the implementation of contextual descriptors, especially in the areas of privacy, responsibility, and freedom & autonomy. The application of contextual descriptors achieved an average overall improvement of approximately 4.36%. The results indicate the effectiveness of the proposed approach for more accurately reflecting the complexity of knowledge and its contextual dependence.",
+    "authors": [
+      "Eduard Manziuk",
+      "Oleksander Barmak",
+      "Pavlo Radiuk",
+      "Vladislav Kuznetsov",
+      "Iurii Krak",
+      "Sergiy Yakovlev"
+    ],
+    "categories": [
+      "cs.CL",
+      "cs.IR"
+    ],
+    "published": "2024-11-28T12:59:32Z",
+    "url": "http://arxiv.org/abs/2411.19113v1"
+  },
+  {
+    "id": "2603.04810v1",
+    "title": "The Semantic Arrow of Time, Part IV: Why Transactions Fail",
+    "abstract": "This is the fourth of five papers comprising The Semantic Arrow of Time. Parts I-III established that computing's hidden arrow of time is semantic rather than thermodynamic, that bilateral transaction protocols create causal order through a mandatory reflecting phase, and that RDMA's completion semantics implement the FITO category mistake at industrial scale.   This paper traces the consequences of the FITO category mistake beyond the data center, into systems people use every day. We examine three domains where forward-only temporal assumptions destroy meaning: file synchronization, where cloud platforms silently delete user content because last-writer-wins cannot represent distributed causality; email, where timestamp-based ordering produces phantom messages, causality violations, and stuck synchronization; and memory--both human and artificial--where reconstructive processes that operate without transactional guarantees produce systematic semantic corruption.   In each domain, we identify the same structural pattern: a system that commits state changes forward in time without a reflecting phase, and that therefore cannot distinguish between successful semantic integration and mere temporal succession. The pattern is not coincidental. It is the FITO category mistake operating at different scales: bytes in a NIC buffer, files in a cloud, messages in an inbox, engrams in a hippocampus, tokens in a transformer.   We conclude that the semantic arrow of time is violated whenever a system treats the forward flow of information as sufficient evidence of meaning. Part V will show how the Leibniz Bridge provides a unified framework for closing this gap across all five domains.",
+    "authors": [
+      "Paul Borrill"
+    ],
+    "categories": [
+      "cs.DC"
+    ],
+    "published": "2026-03-05T04:54:24Z",
+    "url": "http://arxiv.org/abs/2603.04810v1"
+  },
+  {
+    "id": "1511.04717v1",
+    "title": "Applying Semantic Web Technologies for Improving the Visibility of Tourism Data",
+    "abstract": "Tourism industry is an extremely information-intensive, complex and dynamic activity. It can benefit from semantic Web technologies, due to the significant heterogeneity of information sources and the high volume of on-line data. The management of semantically diverse annotated tourism data is facilitated by ontologies that provide methods and standards, which allow flexibility and more intelligent access to on-line data. This paper provides a description of some of the early results of the Tourinflux project which aims to apply semantic Web technologies to support tourist actors in effectively finding and publishing information on the Web.",
+    "authors": [
+      "Fayrouz Soualah-Alila",
+      "Cyril Faucher",
+      "Fr\u00e9d\u00e9ric Bertrand",
+      "Micka\u00ebl Coustaty",
+      "Antoine Doucet"
+    ],
+    "categories": [
+      "cs.IR"
+    ],
+    "published": "2015-11-15T15:55:21Z",
+    "url": "http://arxiv.org/abs/1511.04717v1"
+  },
+  {
+    "id": "2207.04028v1",
+    "title": "CoCAtt: A Cognitive-Conditioned Driver Attention Dataset (Supplementary Material)",
+    "abstract": "The task of driver attention prediction has drawn considerable interest among researchers in robotics and the autonomous vehicle industry. Driver attention prediction can play an instrumental role in mitigating and preventing high-risk events, like collisions and casualties. However, existing driver attention prediction models neglect the distraction state and intention of the driver, which can significantly influence how they observe their surroundings. To address these issues, we present a new driver attention dataset, CoCAtt (Cognitive-Conditioned Attention). Unlike previous driver attention datasets, CoCAtt includes per-frame annotations that describe the distraction state and intention of the driver. In addition, the attention data in our dataset is captured in both manual and autopilot modes using eye-tracking devices of different resolutions. Our results demonstrate that incorporating the above two driver states into attention modeling can improve the performance of driver attention prediction. To the best of our knowledge, this work is the first to provide autopilot attention data. Furthermore, CoCAtt is currently the largest and the most diverse driver attention dataset in terms of autonomy levels, eye tracker resolutions, and driving scenarios. CoCAtt is available for download at https://cocatt-dataset.github.io.",
+    "authors": [
+      "Yuan Shen",
+      "Niviru Wijayaratne",
+      "Pranav Sriram",
+      "Aamir Hasan",
+      "Peter Du",
+      "Katherine Driggs-Campbell"
+    ],
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "published": "2022-07-08T17:35:17Z",
+    "url": "http://arxiv.org/abs/2207.04028v1"
+  },
+  {
+    "id": "2309.02387v1",
+    "title": "Semantic Communications Based on Adaptive Generative Models and Information Bottleneck",
+    "abstract": "Semantic communications represent a significant breakthrough with respect to the current communication paradigm, as they focus on recovering the meaning behind the transmitted sequence of symbols, rather than the symbols themselves. In semantic communications, the scope of the destination is not to recover a list of symbols symbolically identical to the transmitted ones, but rather to recover a message that is semantically equivalent to the semantic message emitted by the source. This paradigm shift introduces many degrees of freedom to the encoding and decoding rules that can be exploited to make the design of communication systems much more efficient. In this paper, we present an approach to semantic communication building on three fundamental ideas: 1) represent data over a topological space as a formal way to capture semantics, as expressed through relations; 2) use the information bottleneck principle as a way to identify relevant information and adapt the information bottleneck online, as a function of the wireless channel state, in order to strike an optimal trade-off between transmit power, reconstruction accuracy and delay; 3) exploit probabilistic generative models as a general tool to adapt the transmission rate to the wireless channel state and make possible the regeneration of the transmitted images or run classification tasks at the receiver side.",
+    "authors": [
+      "S. Barbarossa",
+      "D. Comminiello",
+      "E. Grassucci",
+      "F. Pezone",
+      "S. Sardellitti",
+      "P. Di Lorenzo"
+    ],
+    "categories": [
+      "eess.SP"
+    ],
+    "published": "2023-09-05T16:57:47Z",
+    "url": "http://arxiv.org/abs/2309.02387v1"
+  },
+  {
+    "id": "2411.00348v2",
+    "title": "Attention Tracker: Detecting Prompt Injection Attacks in LLMs",
+    "abstract": "Large Language Models (LLMs) have revolutionized various domains but remain vulnerable to prompt injection attacks, where malicious inputs manipulate the model into ignoring original instructions and executing designated action. In this paper, we investigate the underlying mechanisms of these attacks by analyzing the attention patterns within LLMs. We introduce the concept of the distraction effect, where specific attention heads, termed important heads, shift focus from the original instruction to the injected instruction. Building on this discovery, we propose Attention Tracker, a training-free detection method that tracks attention patterns on instruction to detect prompt injection attacks without the need for additional LLM inference. Our method generalizes effectively across diverse models, datasets, and attack types, showing an AUROC improvement of up to 10.0% over existing methods, and performs well even on small LLMs. We demonstrate the robustness of our approach through extensive evaluations and provide insights into safeguarding LLM-integrated systems from prompt injection vulnerabilities.",
+    "authors": [
+      "Kuo-Han Hung",
+      "Ching-Yun Ko",
+      "Ambrish Rawat",
+      "I-Hsin Chung",
+      "Winston H. Hsu",
+      "Pin-Yu Chen"
+    ],
+    "categories": [
+      "cs.CR",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "published": "2024-11-01T04:05:59Z",
+    "url": "http://arxiv.org/abs/2411.00348v2"
+  },
+  {
+    "id": "2505.18105v1",
+    "title": "ManuSearch: Democratizing Deep Search in Large Language Models with a Transparent and Open Multi-Agent Framework",
+    "abstract": "Recent advances in web-augmented large language models (LLMs) have exhibited strong performance in complex reasoning tasks, yet these capabilities are mostly locked in proprietary systems with opaque architectures. In this work, we propose \\textbf{ManuSearch}, a transparent and modular multi-agent framework designed to democratize deep search for LLMs. ManuSearch decomposes the search and reasoning process into three collaborative agents: (1) a solution planning agent that iteratively formulates sub-queries, (2) an Internet search agent that retrieves relevant documents via real-time web search, and (3) a structured webpage reading agent that extracts key evidence from raw web content. To rigorously evaluate deep reasoning abilities, we introduce \\textbf{ORION}, a challenging benchmark focused on open-web reasoning over long-tail entities, covering both English and Chinese. Experimental results show that ManuSearch substantially outperforms prior open-source baselines and even surpasses leading closed-source systems. Our work paves the way for reproducible, extensible research in open deep search systems. We release the data and code in https://github.com/RUCAIBox/ManuSearch",
+    "authors": [
+      "Lisheng Huang",
+      "Yichen Liu",
+      "Jinhao Jiang",
+      "Rongxiang Zhang",
+      "Jiahao Yan",
+      "Junyi Li",
+      "Wayne Xin Zhao"
+    ],
+    "categories": [
+      "cs.CL"
+    ],
+    "published": "2025-05-23T17:02:02Z",
+    "url": "http://arxiv.org/abs/2505.18105v1"
+  }
+]

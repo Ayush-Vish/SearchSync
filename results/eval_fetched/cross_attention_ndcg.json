@@ -1,0 +1,40 @@
+{
+  "source_file": "data\\cross_attention\\papers.json",
+  "query": "gpt",
+  "k": 5,
+  "relevance_array": [
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "ndcg_score": 0,
+  "top_papers": [
+    {
+      "rank": 1,
+      "title": "Dual Cross-Attention for Medical Image Segmentation",
+      "relevance": 0
+    },
+    {
+      "rank": 2,
+      "title": "Cross-Image Attention for Zero-Shot Appearance Transfer",
+      "relevance": 0
+    },
+    {
+      "rank": 3,
+      "title": "XLEnt: Mining a Large Cross-lingual Entity Dataset with Lexical-Semantic-Phonetic Word Alignment",
+      "relevance": 0
+    },
+    {
+      "rank": 4,
+      "title": "Cross-Frequency Coupling During Thermoacoustic Oscillations in a Pressurized Aeronautical Gas Turbine Model Combustor",
+      "relevance": 0
+    },
+    {
+      "rank": 5,
+      "title": "Vision Transformer with Cross-attention by Temporal Shift for Efficient Action Recognition",
+      "relevance": 0
+    }
+  ]
+}

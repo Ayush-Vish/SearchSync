@@ -1,0 +1,1647 @@
+[
+  {
+    "id": "2104.12405v2",
+    "title": "A dissemination workshop for introducing young Italian students to NLP",
+    "abstract": "We describe and make available the game-based material developed for a laboratory run at several Italian science festivals to popularize NLP among young students.",
+    "authors": [
+      "Lucio Messina",
+      "Lucia Busso",
+      "Claudia Roberta Combei",
+      "Ludovica Pannitto",
+      "Alessio Miaschi",
+      "Gabriele Sarti",
+      "Malvina Nissim"
+    ],
+    "categories": [
+      "cs.CL"
+    ],
+    "published": "2021-04-26T09:00:56Z",
+    "url": "http://arxiv.org/abs/2104.12405v2"
+  },
+  {
+    "id": "2104.12422v2",
+    "title": "Teaching NLP with Bracelets and Restaurant Menus: An Interactive Workshop for Italian Students",
+    "abstract": "Although Natural Language Processing (NLP) is at the core of many tools young people use in their everyday life, high school curricula (in Italy) do not include any computational linguistics education. This lack of exposure makes the use of such tools less responsible than it could be and makes choosing computational linguistics as a university degree unlikely. To raise awareness, curiosity, and longer-term interest in young people, we have developed an interactive workshop designed to illustrate the basic principles of NLP and computational linguistics to high school Italian students aged between 13 and 18 years. The workshop takes the form of a game in which participants play the role of machines needing to solve some of the most common problems a computer faces in understanding language: from voice recognition to Markov chains to syntactic parsing. Participants are guided through the workshop with the help of instructors, who present the activities and explain core concepts from computational linguistics. The workshop was presented at numerous outlets in Italy between 2019 and 2021, both face-to-face and online.",
+    "authors": [
+      "Ludovica Pannitto",
+      "Lucia Busso",
+      "Claudia Roberta Combei",
+      "Lucio Messina",
+      "Alessio Miaschi",
+      "Gabriele Sarti",
+      "Malvina Nissim"
+    ],
+    "categories": [
+      "cs.CL"
+    ],
+    "published": "2021-04-26T09:23:52Z",
+    "url": "http://arxiv.org/abs/2104.12422v2"
+  },
+  {
+    "id": "1808.01412v1",
+    "title": "Active Learning for Wireless IoT Intrusion Detection",
+    "abstract": "Internet of Things (IoT) is becoming truly ubiquitous in our everyday life, but it also faces unique security challenges. Intrusion detection is critical for the security and safety of a wireless IoT network. This paper discusses the human-in-the-loop active learning approach for wireless intrusion detection. We first present the fundamental challenges against the design of a successful Intrusion Detection System (IDS) for wireless IoT network. We then briefly review the rudimentary concepts of active learning and propose its employment in the diverse applications of wireless intrusion detection. Experimental example is also presented to show the significant performance improvement of the active learning method over traditional supervised learning approach. While machine learning techniques have been widely employed for intrusion detection, the application of human-in-the-loop machine learning that leverages both machine and human intelligence to intrusion detection of IoT is still in its infancy. We hope this article can assist the readers in understanding the key concepts of active learning and spur further research in this area.",
+    "authors": [
+      "Kai Yang",
+      "Jie Ren",
+      "Yanqiao Zhu",
+      "Weiyi Zhang"
+    ],
+    "categories": [
+      "cs.CR",
+      "cs.AI"
+    ],
+    "published": "2018-08-04T03:09:29Z",
+    "url": "http://arxiv.org/abs/1808.01412v1"
+  },
+  {
+    "id": "2411.05368v1",
+    "title": "Comparative Study of MAC Protocols for Wireless Mesh Network",
+    "abstract": "Wireless networking is encouraged by the constant enhancement of sensors' ability and wireless communication. To provide service quality support for multimedia viz. audio and video streams, the IEEE 802.11e MAC (Media Access Control) improves basic 802.11 MAC. IEEE 802.11 standard series such as IEEE 802.11a, b, g, n, p, and ac have been promoted and specified in the current communications and connection development. Each standard has functionality that matches the kind of applications for which the standard is intended. IEEE 802.11ac has better performance with fewer interferences and achieves gigabits per second capacity transfer rates. This paper discusses the comparative examination of the IEEE 802.11a, IEEE 802.11b, IEEE 802.11g, IEEE 802.11n, IEEE 802.11p, and IEEE 802.11ac standards which increase accuracy and performance pertaining to the IEEE 802.11 standard. In this paper, we investigate the design requirements for numerous simultaneous peer-to-peer connections. Further, this study offers a systematic review and analysis of the MAC layer in WMN (Wireless Mesh Network) and also highlights their open research issues and challenges. Finally, this paper discusses various potential directions for future research in this area with an emphasis on their strengths and limitations.",
+    "authors": [
+      "Ankita Singh",
+      "Shiv Prakash",
+      "Sudhakar Singh"
+    ],
+    "categories": [
+      "cs.NI"
+    ],
+    "published": "2024-11-08T06:48:44Z",
+    "url": "http://arxiv.org/abs/2411.05368v1"
+  },
+  {
+    "id": "2304.12678v1",
+    "title": "Critical Comparative Analysis and Recommendation in MAC Protocols for Wireless Mesh Networks Using Multi-objective Optimization and Statistical Testing",
+    "abstract": "Wireless Mesh Network (WMN) is surely one of the prominent networks in the modern era which is widely used in numerous evolving applications, viz. broadband home networking (BHN), community and neighbourhood networks (CNN), coordinated network management (CNM), and intelligent transportation systems (ITS), etc. It is a wireless network (WN) with multi-hop formed by many fixed wireless mesh routers (WMR) that are connected wirelessly with a mesh-alike backbone arrangement. In the IEEE 802.11s network, the node selection, scalability, stability, density of the nodes, mobility of the nodes, transmission power, and routing are major issues that WMN suffers. In this paper, a critical review of MAC protocols and their Quality of Service (QoS) parameters for WMN is presented to attain a better understanding of MAC protocols. Furthermore, the critical comparative analysis and recommendation of MAC procedures for WMN using Multi-objective optimization and statistical testing framework are performed. This framework is used for the analysis and recommendation of different protocols available for QoS parameters.",
+    "authors": [
+      "Ankita Singh",
+      "Sudhakar Singh",
+      "Shiv Prakash"
+    ],
+    "categories": [
+      "cs.NI",
+      "cs.PF"
+    ],
+    "published": "2023-04-25T09:25:23Z",
+    "url": "http://arxiv.org/abs/2304.12678v1"
+  },
+  {
+    "id": "1911.12296v3",
+    "title": "Holographic MIMO Surfaces for 6G Wireless Networks: Opportunities, Challenges, and Trends",
+    "abstract": "Future wireless networks are expected to evolve towards an intelligent and software reconfigurable paradigm enabling ubiquitous communications between humans and mobile devices. They will be also capable of sensing, controlling, and optimizing the wireless environment to fulfill the visions of low-power, high-throughput, massively-connected, and low-latency communications. A key conceptual enabler that is recently gaining increasing popularity is the Holographic Multiple Input Multiple Output Surface (HMIMOS) that refers to a low-cost transformative wireless planar structure comprising of sub-wavelength metallic or dielectric scattering particles, which is capable of impacting electromagnetic waves according to desired objectives. In this article, we provide an overview of HMIMOS communications by introducing the available hardware architectures for reconfigurable such metasurfaces and their main characteristics, as well as highlighting the opportunities and key challenges in designing HMIMOS-enabled communications.",
+    "authors": [
+      "Chongwen Huang",
+      "Sha Hu",
+      "George C. Alexandropoulos",
+      "Alessio Zappone",
+      "Chau Yuen",
+      "Rui Zhang",
+      "Marco Di Renzo",
+      "M\u00e9rouane Debbah"
+    ],
+    "categories": [
+      "cs.IT",
+      "cs.LG"
+    ],
+    "published": "2019-11-27T17:19:26Z",
+    "url": "http://arxiv.org/abs/1911.12296v3"
+  },
+  {
+    "id": "1710.04012v1",
+    "title": "Marine Wireless Big Data: Efficient Transmission, Related Applications, and Challenges",
+    "abstract": "The vast volume of marine wireless sampling data and its continuously explosive growth herald the coming of the era of marine wireless big data. Two challenges imposed by these data are how to fast, reliably, and sustainably deliver them in extremely hostile marine environments and how to apply them after collection. In this article, we first propose an architecture of heterogeneous marine networks that flexibly exploits the existing underwater wireless techniques as a potential solution for fast data transmission. We then investigate the possibilities of and develop the schemes for energy-efficient and reliable undersea transmission without or slightly with data rate reduction. After discussing the data transmission, we summarize the possible applications of the collected big data and particularly focus on the problems of applying these data in sea-surface object detection and marine object recognition. Open issues and challenges that need to be further explored regarding transmission and detection/recognition are also discussed in the article.",
+    "authors": [
+      "Yuzhou Li",
+      "Yu Zhang",
+      "Wei Li",
+      "Tao Jiang"
+    ],
+    "categories": [
+      "cs.IT"
+    ],
+    "published": "2017-10-11T11:29:05Z",
+    "url": "http://arxiv.org/abs/1710.04012v1"
+  },
+  {
+    "id": "1909.01415v2",
+    "title": "Reliability Bounds for Dependent Fading Wireless Channels",
+    "abstract": "Unreliable fading wireless channels are the main challenge for strict performance guarantees in mobile communications. Diversity schemes including massive number of antennas, huge spectrum bands and multi-connectivity links are applied to improve the outage performance. The success of these approaches relies heavily on the joint distribution of the underlying fading channels. In this work, we consider the $\\varepsilon$-outage capacity of slowly fading wireless diversity channels and provide lower and upper bounds for fixed marginal distributions of the individual channels. This answers the question about the best and worst case outage probability achievable over $n$ fading channels with a given distribution, e.g., Rayleigh fading, but not necessarily statistically independent. Interestingly, the best-case joint distribution enables achieving a zero-outage capacity greater than zero without channel state information at the transmitter for $n \\geq 2$. Furthermore, the results are applied to characterize the worst- and best-case joint distribution for zero-outage capacity with perfect channel state information everywhere. All results are specialized to Rayleigh fading and compared to the standard assumption of independent and identically distributed fading component channels. The results show a significant impact of the joint distribution and the gap between worst- and best-case can be arbitrarily large.",
+    "authors": [
+      "Karl-Ludwig Besser",
+      "Eduard A. Jorswieck"
+    ],
+    "categories": [
+      "cs.IT",
+      "eess.SP"
+    ],
+    "published": "2019-09-03T19:26:32Z",
+    "url": "http://arxiv.org/abs/1909.01415v2"
+  },
+  {
+    "id": "1412.0349v2",
+    "title": "Secure Communication with a Wireless-Powered Friendly Jammer",
+    "abstract": "In this paper, we propose to use a wireless-powered friendly jammer to enable secure communication between a source node and destination node, in the presence of an eavesdropper. We consider a two-phase communication protocol with fixed-rate transmission. In the first phase, wireless power transfer is conducted from the source to the jammer. In the second phase, the source transmits the information-bearing signal under the protection of a jamming signal sent by the jammer using the harvested energy in the first phase. We analytically characterize the long-time behavior of the proposed protocol and derive a closed-form expression for the throughput. We further optimize the rate parameters for maximizing the throughput subject to a secrecy outage probability constraint. Our analytical results show that the throughput performance differs significantly between the single-antenna jammer case and the multi-antenna jammer case. For instance, as the source transmit power increases, the throughput quickly reaches an upper bound with single-antenna jammer, while the throughput grows unbounded with multi-antenna jammer. Our numerical results also validate the derived analytical results.",
+    "authors": [
+      "Wanchun Liu",
+      "Xiangyun Zhou",
+      "Salman Durrani",
+      "Petar Popovski"
+    ],
+    "categories": [
+      "cs.IT"
+    ],
+    "published": "2014-12-01T05:05:38Z",
+    "url": "http://arxiv.org/abs/1412.0349v2"
+  },
+  {
+    "id": "2412.08520v1",
+    "title": "GR-NLP-TOOLKIT: An Open-Source NLP Toolkit for Modern Greek",
+    "abstract": "We present GR-NLP-TOOLKIT, an open-source natural language processing (NLP) toolkit developed specifically for modern Greek. The toolkit provides state-of-the-art performance in five core NLP tasks, namely part-of-speech tagging, morphological tagging, dependency parsing, named entity recognition, and Greeklishto-Greek transliteration. The toolkit is based on pre-trained Transformers, it is freely available, and can be easily installed in Python (pip install gr-nlp-toolkit). It is also accessible through a demonstration platform on HuggingFace, along with a publicly available API for non-commercial use. We discuss the functionality provided for each task, the underlying methods, experiments against comparable open-source toolkits, and future possible enhancements. The toolkit is available at: https://github.com/nlpaueb/gr-nlp-toolkit",
+    "authors": [
+      "Lefteris Loukas",
+      "Nikolaos Smyrnioudis",
+      "Chrysa Dikonomaki",
+      "Spyros Barbakos",
+      "Anastasios Toumazatos",
+      "John Koutsikakis",
+      "Manolis Kyriakakis",
+      "Mary Georgiou",
+      "Stavros Vassos",
+      "John Pavlopoulos",
+      "Ion Androutsopoulos"
+    ],
+    "categories": [
+      "cs.CL",
+      "cs.AI",
+      "cs.SE"
+    ],
+    "published": "2024-12-11T16:34:23Z",
+    "url": "http://arxiv.org/abs/2412.08520v1"
+  },
+  {
+    "id": "2507.10619v1",
+    "title": "Meta-Reinforcement Learning for Fast and Data-Efficient Spectrum Allocation in Dynamic Wireless Networks",
+    "abstract": "The dynamic allocation of spectrum in 5G / 6G networks is critical to efficient resource utilization. However, applying traditional deep reinforcement learning (DRL) is often infeasible due to its immense sample complexity and the safety risks associated with unguided exploration, which can cause severe network interference. To address these challenges, we propose a meta-learning framework that enables agents to learn a robust initial policy and rapidly adapt to new wireless scenarios with minimal data. We implement three meta-learning architectures, model-agnostic meta-learning (MAML), recurrent neural network (RNN), and an attention-enhanced RNN, and evaluate them against a non-meta-learning DRL algorithm, proximal policy optimization (PPO) baseline, in a simulated dynamic integrated access/backhaul (IAB) environment. Our results show a clear performance gap. The attention-based meta-learning agent reaches a peak mean network throughput of 48 Mbps, while the PPO baseline decreased drastically to 10 Mbps. Furthermore, our method reduces SINR and latency violations by more than 50% compared to PPO. It also shows quick adaptation, with a fairness index 0.7, showing better resource allocation. This work proves that meta-learning is a very effective and safer option for intelligent control in complex wireless systems.",
+    "authors": [
+      "Oluwaseyi Giwa",
+      "Tobi Awodunmila",
+      "Muhammad Ahmed Mohsin",
+      "Ahsan Bilal",
+      "Muhammad Ali Jamshed"
+    ],
+    "categories": [
+      "cs.LG",
+      "cs.AI",
+      "cs.NI"
+    ],
+    "published": "2025-07-13T21:29:39Z",
+    "url": "http://arxiv.org/abs/2507.10619v1"
+  },
+  {
+    "id": "2201.11799v2",
+    "title": "Graph-based Algorithm Unfolding for Energy-aware Power Allocation in Wireless Networks",
+    "abstract": "We develop a novel graph-based trainable framework to maximize the weighted sum energy efficiency (WSEE) for power allocation in wireless communication networks. To address the non-convex nature of the problem, the proposed method consists of modular structures inspired by a classical iterative suboptimal approach and enhanced with learnable components. More precisely, we propose a deep unfolding of the successive concave approximation (SCA) method. In our unfolded SCA (USCA) framework, the originally preset parameters are now learnable via graph convolutional neural networks (GCNs) that directly exploit multi-user channel state information as the underlying graph adjacency matrix. We show the permutation equivariance of the proposed architecture, which is a desirable property for models applied to wireless network data. The USCA framework is trained through a stochastic gradient descent approach using a progressive training strategy. The unsupervised loss is carefully devised to feature the monotonic property of the objective under maximum power constraints. Comprehensive numerical results demonstrate its generalizability across different network topologies of varying size, density, and channel distribution. Thorough comparisons illustrate the improved performance and robustness of USCA over state-of-the-art benchmarks.",
+    "authors": [
+      "Boning Li",
+      "Gunjan Verma",
+      "Santiago Segarra"
+    ],
+    "categories": [
+      "eess.SY",
+      "cs.LG"
+    ],
+    "published": "2022-01-27T20:23:24Z",
+    "url": "http://arxiv.org/abs/2201.11799v2"
+  },
+  {
+    "id": "2002.12271v5",
+    "title": "Deep Reinforcement Learning Based Intelligent Reflecting Surface for Secure Wireless Communications",
+    "abstract": "In this paper, we study an intelligent reflecting surface (IRS)-aided wireless secure communication system for physical layer security, where an IRS is deployed to adjust its surface reflecting elements to guarantee secure communication of multiple legitimate users in the presence of multiple eavesdroppers. Aiming to improve the system secrecy rate, a design problem for jointly optimizing the base station (BS)'s beamforming and the IRS's reflecting beamforming is formulated given the different quality of service (QoS) requirements and time-varying channel condition. As the system is highly dynamic and complex, and it is challenging to address the non-convex optimization problem, a novel deep reinforcement learning (DRL)-based secure beamforming approach is firstly proposed to achieve the optimal beamforming policy against eavesdroppers in dynamic environments. Furthermore, post-decision state (PDS) and prioritized experience replay (PER) schemes are utilized to enhance the learning efficiency and secrecy performance. Specifically, PDS is capable of tracing the environment dynamic characteristics and adjust the beamforming policy accordingly. Simulation results demonstrate that the proposed deep PDS-PER learning-based secure beamforming approach can significantly improve the system secrecy rate and QoS satisfaction probability in IRS-aided secure communication systems.",
+    "authors": [
+      "Helin Yang",
+      "Zehui Xiong",
+      "Jun Zhao",
+      "Dusit Niyato",
+      "Liang Xiao",
+      "Qingqing Wu"
+    ],
+    "categories": [
+      "eess.SP"
+    ],
+    "published": "2020-02-27T17:29:14Z",
+    "url": "http://arxiv.org/abs/2002.12271v5"
+  },
+  {
+    "id": "2502.05894v1",
+    "title": "Suppressing Leakage Magnetic Field in Wireless Power Transfer using Halbach Array-Based Resonators",
+    "abstract": "Wireless power transfer has the potential to seamlessly power electronic systems, such as electric vehicles, industrial robots, and mobile devices. However, the leakage magnetic field is a critical bottleneck that limits the transferable power level, and heavy ferromagnetic shields are needed for transferring large amounts of power. In this paper, we propose a ferrite-less coil design that generates an asymmetric magnetic field pattern focused on one side of the resonator, which effectively reduces the leakage magnetic field. The key to enabling the asymmetric field pattern is a coil winding strategy inspired by the Halbach array, a permanent magnet arrangement, which is then tailored for wireless power using an evolutionary strategy algorithm. Numerical analyses and simulations demonstrated that the proposed coil structure delivers the same amount of power as spiral coils, while achieving an 86.6% reduction in magnetic field intensity at a plane located 75 mm away from the resonator pair and a power efficiency of 96.0%. We verified our approach by measuring the power efficiency and magnetic field intensity of a test wireless power system operating at 6.78 MHz. These findings indicate that our approach can efficiently deliver over 50 times more power without increasing magnetic field exposure, making it a promising solution for high-power wireless power transfer applications.",
+    "authors": [
+      "Yuichi Honjo",
+      "Cedric Caremel",
+      "Yoshihiro Kawahara",
+      "Takuya Sasatani"
+    ],
+    "categories": [
+      "physics.app-ph",
+      "eess.SY"
+    ],
+    "published": "2025-02-09T13:19:08Z",
+    "url": "http://arxiv.org/abs/2502.05894v1"
+  },
+  {
+    "id": "2502.19176v2",
+    "title": "Beamforming and Waveform Optimization for RF Wireless Power Transfer with Beyond Diagonal Reconfigurable Intelligent Surfaces",
+    "abstract": "Radio frequency (RF) wireless power transfer (WPT) is a promising technology to seamlessly charge low-power devices, but its low end-to-end power transfer efficiency remains a critical challenge. To address the latter, low-cost transmit/radiating architectures, e.g., based on reconfigurable intelligent surfaces (RISs), have shown great potential. Beyond diagonal (BD) RIS is a novel branch of RIS offering enhanced performance over traditional diagonal RIS (D-RIS) in wireless communications, but its potential gains in RF-WPT remain unexplored. Motivated by this, we analyze a BD-RIS-assisted single-antenna RF-WPT system to charge a single rectifier, and formulate a joint beamforming and multi-carrier waveform optimization problem aiming to maximize the harvested power. We propose two solutions relying on semi-definite programming for fully connected BD-RIS, a successive convex approximation (SCA)-based beamforming approach, and an efficient low-complexity iterative method relying on SCA. Numerical results show that the proposed algorithms converge and that adding transmit sub-carriers or RIS elements improves the harvesting performance. We show that the transmit power budget impacts the relative power allocation among different sub-carriers depending on the rectifier's operating regime, while BD-RIS shapes the cascade channel differently for frequency-selective and flat scenarios. Finally, we verify by simulation that BD-RIS and D-RIS achieve the same performance under pure far-field line-of-sight conditions (in the absence of mutual coupling). Meanwhile, BD-RIS outperforms D-RIS as the non-line-of-sight components of the channel become dominant.",
+    "authors": [
+      "Amirhossein Azarbahram",
+      "Onel L. A. Lopez",
+      "Bruno Clerckx",
+      "Marco Di Renzo",
+      "Matti Latva-Aho"
+    ],
+    "categories": [
+      "eess.SP"
+    ],
+    "published": "2025-02-26T14:33:27Z",
+    "url": "http://arxiv.org/abs/2502.19176v2"
+  },
+  {
+    "id": "1212.5406v3",
+    "title": "Relaying Protocols for Wireless Energy Harvesting and Information Processing",
+    "abstract": "An emerging solution for prolonging the lifetime of energy constrained relay nodes in wireless networks is to avail the ambient radio-frequency (RF) signal and to simultaneously harvest energy and process information. In this paper, an amplify-and-forward (AF) relaying network is considered, where an energy constrained relay node harvests energy from the received RF signal and uses that harvested energy to forward the source information to the destination. Based on the time switching and power splitting receiver architectures, two relaying protocols, namely, i) time switching-based relaying (TSR) protocol and ii) power splitting-based relaying (PSR) protocol are proposed to enable energy harvesting and information processing at the relay. In order to determine the throughput, analytical expressions for the outage probability and the ergodic capacity are derived for delay-limited and delay-tolerant transmission modes, respectively. The numerical analysis provides practical insights into the effect of various system parameters, such as energy harvesting time, power splitting ratio, source transmission rate, source to relay distance, noise power, and energy harvesting efficiency, on the performance of wireless energy harvesting and information processing using AF relay nodes. In particular, the TSR protocol outperforms the PSR protocol in terms of throughput at relatively low signal-to-noise-ratios and high transmission rate.",
+    "authors": [
+      "A. A. Nasir",
+      "X. Zhou",
+      "S. Durrani",
+      "R. A. Kennedy"
+    ],
+    "categories": [
+      "cs.IT"
+    ],
+    "published": "2012-12-21T11:54:53Z",
+    "url": "http://arxiv.org/abs/1212.5406v3"
+  },
+  {
+    "id": "2106.02359v3",
+    "title": "How Good Is NLP? A Sober Look at NLP Tasks through the Lens of Social Impact",
+    "abstract": "Recent years have seen many breakthroughs in natural language processing (NLP), transitioning it from a mostly theoretical field to one with many real-world applications. Noting the rising number of applications of other machine learning and AI techniques with pervasive societal impact, we anticipate the rising importance of developing NLP technologies for social good. Inspired by theories in moral philosophy and global priorities research, we aim to promote a guideline for social good in the context of NLP. We lay the foundations via the moral philosophy definition of social good, propose a framework to evaluate the direct and indirect real-world impact of NLP tasks, and adopt the methodology of global priorities research to identify priority causes for NLP research. Finally, we use our theoretical framework to provide some practical guidelines for future NLP research for social good. Our data and code are available at http://github.com/zhijing-jin/nlp4sg_acl2021. In addition, we curate a list of papers and resources on NLP for social good at https://github.com/zhijing-jin/NLP4SocialGood_Papers.",
+    "authors": [
+      "Zhijing Jin",
+      "Geeticka Chauhan",
+      "Brian Tse",
+      "Mrinmaya Sachan",
+      "Rada Mihalcea"
+    ],
+    "categories": [
+      "cs.CL",
+      "cs.AI",
+      "cs.CY",
+      "cs.LG"
+    ],
+    "published": "2021-06-04T09:17:15Z",
+    "url": "http://arxiv.org/abs/2106.02359v3"
+  },
+  {
+    "id": "2412.04784v2",
+    "title": "NLP-ADBench: NLP Anomaly Detection Benchmark",
+    "abstract": "Anomaly detection (AD) is an important machine learning task with applications in fraud detection, content moderation, and user behavior analysis. However, AD is relatively understudied in a natural language processing (NLP) context, limiting its effectiveness in detecting harmful content, phishing attempts, and spam reviews. We introduce NLP-ADBench, the most comprehensive NLP anomaly detection (NLP-AD) benchmark to date, which includes eight curated datasets and 19 state-of-the-art algorithms. These span 3 end-to-end methods and 16 two-step approaches that adapt classical, non-AD methods to language embeddings from BERT and OpenAI. Our empirical results show that no single model dominates across all datasets, indicating a need for automated model selection. Moreover, two-step methods with transformer-based embeddings consistently outperform specialized end-to-end approaches, with OpenAI embeddings outperforming those of BERT. We release NLP-ADBench at https://github.com/USC-FORTIS/NLP-ADBench, providing a unified framework for NLP-AD and supporting future investigations.",
+    "authors": [
+      "Yuangang Li",
+      "Jiaqi Li",
+      "Zhuo Xiao",
+      "Tiankai Yang",
+      "Yi Nian",
+      "Xiyang Hu",
+      "Yue Zhao"
+    ],
+    "categories": [
+      "cs.CL",
+      "cs.LG"
+    ],
+    "published": "2024-12-06T05:30:41Z",
+    "url": "http://arxiv.org/abs/2412.04784v2"
+  },
+  {
+    "id": "1802.00893v1",
+    "title": "D2D Big Data: Content Deliveries over Wireless Device-to-Device Sharing in Large Scale Mobile Networks",
+    "abstract": "Recently the topic of how to effectively offload cellular traffic onto device-to-device (D2D) sharing among users in proximity has been gaining more and more attention of global researchers and engineers. Users utilize wireless short-range D2D communications for sharing contents locally, due to not only the rapid sharing experience and free cost, but also high accuracy on deliveries of interesting and popular contents, as well as strong social impacts among friends. Nevertheless, the existing related studies are mostly confined to small-scale datasets, limited dimensions of user features, or unrealistic assumptions and hypotheses on user behaviors. In this article, driven by emerging Big Data techniques, we propose to design a big data platform, named D2D Big Data, in order to encourage the wireless D2D communications among users effectively, to promote contents for providers accurately, and to carry out offloading intelligence for operators efficiently. We deploy a big data platform and further utilize a large-scale dataset (3.56 TBytes) from a popular D2D sharing application (APP), which contains 866 million D2D sharing activities on 4.5 million files disseminated via nearly 850 million users in 13 weeks. By abstracting and analyzing multidimensional features, including online behaviors, content properties, location relations, structural characteristics, meeting dynamics, social arborescence, privacy preservation policies and so on, we verify and evaluate the D2D Big Data platform regarding predictive content propagating coverage. Finally, we discuss challenges and opportunities regarding D2D Big Data and propose to unveil a promising upcoming future of wireless D2D communications.",
+    "authors": [
+      "Xiaofei Wang",
+      "Yuhua Zhang",
+      "Victor C. M. Leung",
+      "Nadra Guizani",
+      "Tianpeng Jiang"
+    ],
+    "categories": [
+      "cs.NI"
+    ],
+    "published": "2018-02-03T01:53:24Z",
+    "url": "http://arxiv.org/abs/1802.00893v1"
+  },
+  {
+    "id": "1810.03401v1",
+    "title": "PCI-MDR: Missing Data Recovery in Wireless Sensor Networks using Partial Canonical Identity Matrix",
+    "abstract": "Data loss in wireless sensor networks (WSNs) is quite prevalent. Since sensor nodes are employed for various critical applications, accurate recovery of missing data is important. Researchers have exploited different characteristics of WSN data, such as low rank, spatial and temporal correlation for missing data recovery. However, the performance of existing methods is dependent on various factors. For instance, correct rank estimation is required for exploiting the low-rank behaviour of WSNs, whereas correlation information among the nodes should be known for exploiting spatial correlation. Further, the amount of missing data should not be massive for exploiting temporal correlation. To overcome the above-mentioned drawbacks, a novel method PCI-MDR has been proposed in this paper. It utilizes compressive sensing with partial canonical identity matrix for the recovery of missing data in WSNs. To validate the proposed method, the results have been obtained on the real data set of temperature sensors from the Intel Lab. The proposed method is observed to perform superior to the existing methods, yielding significant improvement",
+    "authors": [
+      "Neha Jain",
+      "Anubha Gupta",
+      "Vivek Ashok Bohara"
+    ],
+    "categories": [
+      "eess.SP"
+    ],
+    "published": "2018-10-08T12:27:05Z",
+    "url": "http://arxiv.org/abs/1810.03401v1"
+  },
+  {
+    "id": "2105.00895v1",
+    "title": "Teaching NLP outside Linguistics and Computer Science classrooms: Some challenges and some opportunities",
+    "abstract": "NLP's sphere of influence went much beyond computer science research and the development of software applications in the past decade. We see people using NLP methods in a range of academic disciplines from Asian Studies to Clinical Oncology. We also notice the presence of NLP as a module in most of the data science curricula within and outside of regular university setups. These courses are taken by students from very diverse backgrounds. This paper takes a closer look at some issues related to teaching NLP to these diverse audiences based on my classroom experiences, and identifies some challenges the instructors face, particularly when there is no ecosystem of related courses for the students. In this process, it also identifies a few challenge areas for both NLP researchers and tool developers.",
+    "authors": [
+      "Sowmya Vajjala"
+    ],
+    "categories": [
+      "cs.CL"
+    ],
+    "published": "2021-05-03T14:30:32Z",
+    "url": "http://arxiv.org/abs/2105.00895v1"
+  },
+  {
+    "id": "1904.10442v5",
+    "title": "Saddlepoint Approximations for Short-Packet Wireless Communications",
+    "abstract": "In recent years, the derivation of nonasymptotic converse and achievability bounds on the maximum coding rate as a function of the error probability and blocklength has gained attention in the information theory literature. While these bounds are accurate for many scenarios of interest, they need to be evaluated numerically for most wireless channels of practical interest, and their evaluation is computationally demanding. This paper presents saddlepoint approximations of state-of-the-art converse and achievability bounds for noncoherent, single-antenna, Rayleigh block-fading channels. These approximations can be calculated efficiently and are shown to be accurate for SNR values as small as 0 dB and blocklengths of 168 channel uses or more.",
+    "authors": [
+      "Alejandro Lancho",
+      "J\u00f6han Ostman",
+      "Giuseppe Durisi",
+      "Tobias Koch",
+      "Gonzalo Vazquez-Vilar"
+    ],
+    "categories": [
+      "cs.IT"
+    ],
+    "published": "2019-04-23T17:47:16Z",
+    "url": "http://arxiv.org/abs/1904.10442v5"
+  },
+  {
+    "id": "2311.02935v1",
+    "title": "Channel Estimation and Training Design for Active RIS Aided Wireless Communications",
+    "abstract": "Active reconfigurable intelligent surface (ARIS) is a newly emerging RIS technique that leverages radio frequency (RF) reflection amplifiers to empower phase-configurable reflection elements (REs) in amplifying the incident signal. Thereby, ARIS can enhance wireless communications with the strengthened ARIS-aided links. In this letter, we propose exploiting the signal amplification capability of ARIS for channel estimation, aiming to improve the estimation precision. Nevertheless, the signal amplification inevitably introduces the thermal noise at the ARIS, which can hinder the acquisition of accurate channel state information (CSI) with conventional channel estimation methods based on passive RIS (PRIS). To address this issue, we further investigate this ARIS-specific channel estimation problem and propose a least-square (LS) based channel estimator, whose performance can be further improved with the design on ARIS reflection patterns at the channel training phase. Based on the proposed LS channel estimator, we optimize the training reflection patterns to minimize the channel estimation error variance. Extensive simulation results show that our proposed design can achieve accurate channel estimation in the presence of the ARIS noises.",
+    "authors": [
+      "Hao Chen",
+      "Nanxi Li",
+      "Ruizhe Long",
+      "Ying-Chang Liang"
+    ],
+    "categories": [
+      "eess.SP"
+    ],
+    "published": "2023-11-06T07:57:33Z",
+    "url": "http://arxiv.org/abs/2311.02935v1"
+  },
+  {
+    "id": "2010.03061v1",
+    "title": "A Survey on Recognizing Textual Entailment as an NLP Evaluation",
+    "abstract": "Recognizing Textual Entailment (RTE) was proposed as a unified evaluation framework to compare semantic understanding of different NLP systems. In this survey paper, we provide an overview of different approaches for evaluating and understanding the reasoning capabilities of NLP systems. We then focus our discussion on RTE by highlighting prominent RTE datasets as well as advances in RTE dataset that focus on specific linguistic phenomena that can be used to evaluate NLP systems on a fine-grained level. We conclude by arguing that when evaluating NLP systems, the community should utilize newly introduced RTE datasets that focus on specific linguistic phenomena.",
+    "authors": [
+      "Adam Poliak"
+    ],
+    "categories": [
+      "cs.CL"
+    ],
+    "published": "2020-10-06T22:23:00Z",
+    "url": "http://arxiv.org/abs/2010.03061v1"
+  },
+  {
+    "id": "2408.05664v1",
+    "title": "Training an NLP Scholar at a Small Liberal Arts College: A Backwards Designed Course Proposal",
+    "abstract": "The rapid growth in natural language processing (NLP) over the last couple years has generated student interest and excitement in learning more about the field. In this paper, we present two types of students that NLP courses might want to train. First, an \"NLP engineer\" who is able to flexibly design, build and apply new technologies in NLP for a wide range of tasks. Second, an \"NLP scholar\" who is able to pose, refine and answer questions in NLP and how it relates to the society, while also learning to effectively communicate these answers to a broader audience. While these two types of skills are not mutually exclusive -- NLP engineers should be able to think critically, and NLP scholars should be able to build systems -- we think that courses can differ in the balance of these skills. As educators at Small Liberal Arts Colleges, the strengths of our students and our institution favors an approach that is better suited to train NLP scholars. In this paper we articulate what kinds of skills an NLP scholar should have, and then adopt a backwards design to propose course components that can aid the acquisition of these skills.",
+    "authors": [
+      "Grusha Prasad",
+      "Forrest Davis"
+    ],
+    "categories": [
+      "cs.CL"
+    ],
+    "published": "2024-08-11T00:50:59Z",
+    "url": "http://arxiv.org/abs/2408.05664v1"
+  },
+  {
+    "id": "1312.6057v2",
+    "title": "On the Joint Impact of Beamwidth and Orientation Error on Throughput in Directional Wireless Poisson Networks",
+    "abstract": "We introduce a model for capturing the effects of beam misdirection on coverage and throughput in a directional wireless network using stochastic geometry. In networks employing ideal sector antennas without sidelobes, we find that concavity of the orientation error distribution is sufficient to prove monotonicity and quasi-concavity (both with respect to antenna beamwidth) of spatial throughput and transmission capacity, respectively. Additionally, we identify network conditions that produce opposite extremal choices in beamwidth (absolutely directed versus omni-directional) that maximize the two related throughput metrics. We conclude our paper with a numerical exploration of the relationship between mean orientation error, throughput-maximizing beamwidths, and maximum throughput, across radiation patterns of varied complexity.",
+    "authors": [
+      "Jeffrey Wildman",
+      "Pedro H J Nardelli",
+      "Matti Latva-aho",
+      "Steven Weber"
+    ],
+    "categories": [
+      "cs.IT",
+      "cs.NI"
+    ],
+    "published": "2013-12-20T17:51:54Z",
+    "url": "http://arxiv.org/abs/1312.6057v2"
+  },
+  {
+    "id": "1402.0521v2",
+    "title": "Cognitive Forwarding Control in Wireless Ad-Hoc Networks with Slow Fading Channels",
+    "abstract": "We propose a decentralized stochastic control solution for the broadcast message dissemination problem in wireless ad hoc networks with slow fading channels. We formulate the control problem as a dynamic robust game which is well justified by two key observations; first, the shared nature of the wireless medium which inevitably cross-couples the nodes' forwarding decisions, thus binding them together as strategic players; second, the stochastic dynamics associated with the link qualities which renders the transmission costs noisy, thus motivating a robust formulation. Given the non stationarity induced by the fading process, an online solution for the formulated game would then require an adaptive procedure capable of both convergence to and tracking strategic equilibria as the environment changes. To this end, we deploy the strategic and non stationary learning algorithm of regret tracking, the temporally adaptive variant of the celebrated regret matching algorithm, to guarantee the emergence and active tracking of the correlated equilibria in the dynamic robust forwarding game. We also make provision for exploiting the channel state information, when available, to enhance the convergence speed of the learning algorithm by conducting an accurate transmission cost estimation. This cost estimate can basically serve as a model which spares the algorithm from extra action exploration, thus rendering the learning process more sample efficient. Simulation results reveal that our proposed solution excels in terms of both the number of transmissions and load distribution while also maintaining near perfect delivery ratio, especially in dense crowded environments.",
+    "authors": [
+      "Vesal Hakami",
+      "Mehdi Dehghan"
+    ],
+    "categories": [
+      "cs.NI"
+    ],
+    "published": "2014-02-03T21:19:17Z",
+    "url": "http://arxiv.org/abs/1402.0521v2"
+  },
+  {
+    "id": "1606.04236v2",
+    "title": "Context-Aware Proactive Content Caching with Service Differentiation in Wireless Networks",
+    "abstract": "Content caching in small base stations or wireless infostations is considered to be a suitable approach to improve the efficiency in wireless content delivery. Placing the optimal content into local caches is crucial due to storage limitations, but it requires knowledge about the content popularity distribution, which is often not available in advance. Moreover, local content popularity is subject to fluctuations since mobile users with different interests connect to the caching entity over time. Which content a user prefers may depend on the user's context. In this paper, we propose a novel algorithm for context-aware proactive caching. The algorithm learns context-specific content popularity online by regularly observing context information of connected users, updating the cache content and observing cache hits subsequently. We derive a sublinear regret bound, which characterizes the learning speed and proves that our algorithm converges to the optimal cache content placement strategy in terms of maximizing the number of cache hits. Furthermore, our algorithm supports service differentiation by allowing operators of caching entities to prioritize customer groups. Our numerical results confirm that our algorithm outperforms state-of-the-art algorithms in a real world data set, with an increase in the number of cache hits of at least 14%.",
+    "authors": [
+      "Sabrina M\u00fcller",
+      "Onur Atan",
+      "Mihaela van der Schaar",
+      "Anja Klein"
+    ],
+    "categories": [
+      "cs.NI",
+      "cs.LG"
+    ],
+    "published": "2016-06-14T07:53:47Z",
+    "url": "http://arxiv.org/abs/1606.04236v2"
+  },
+  {
+    "id": "1912.01818v2",
+    "title": "Intelligent Reflecting Surface Enhanced Wireless Network: Two-timescale Beamforming Optimization",
+    "abstract": "Intelligent reflecting surface (IRS) has drawn a lot of attention recently as a promising new solution to achieve high spectral and energy efficiency for future wireless networks. By utilizing massive low-cost passive reflecting elements, the wireless propagation environment becomes controllable and thus can be made favorable for improving the communication performance. Prior works on IRS mainly rely on the instantaneous channel state information (I-CSI), which, however, is practically difficult to obtain for IRS-associated links due to its passive operation and large number of elements. To overcome this difficulty, we propose in this paper a new two-timescale (TTS) transmission protocol to maximize the achievable average sum-rate for an IRS-aided multiuser system under the general correlated Rician channel model. Specifically, the passive IRS phase-shifts are first optimized based on the statistical CSI (S-CSI) of all links, which varies much slowly as compared to their I-CSI, while the transmit beamforming/precoding vectors at the access point (AP) are then designed to cater to the I-CSI of the users' effective channels with the optimized IRS phase-shifts, thus significantly reducing the channel training overhead and passive beamforming complexity over the existing schemes based on the I-CSI of all channels. For the single-user case, a novel penalty dual decomposition (PDD)-based algorithm is proposed, where the IRS phase-shifts are updated in parallel to reduce the computational time. For the multiuser case, we propose a general TTS optimization algorithm by constructing a quadratic surrogate of the objective function, which cannot be explicitly expressed in closed-form. Simulation results are presented to validate the effectiveness of our proposed algorithms and evaluate the impact of S-CSI and channel correlation on the system performance.",
+    "authors": [
+      "Ming-Min Zhao",
+      "Qingqing Wu",
+      "Min-Jian Zhao",
+      "Rui Zhang"
+    ],
+    "categories": [
+      "cs.IT"
+    ],
+    "published": "2019-12-04T06:38:23Z",
+    "url": "http://arxiv.org/abs/1912.01818v2"
+  },
+  {
+    "id": "2506.23621v1",
+    "title": "Wireless Propagation Parameter Estimation with Convolutional Neural Networks",
+    "abstract": "Wireless channel propagation parameter estimation forms the foundation of channel sounding, estimation, modeling, and sensing. This paper introduces a Deep Learning approach for joint delay- and Doppler estimation from frequency and time samples of a radio channel transfer function.   Our work estimates the two-dimensional path parameters from a channel impulse response containing an unknown number of paths. Compared to existing deep learning-based methods, the parameters are not estimated via classification but in a quasi-grid-free manner. We employ a deterministic preprocessing scheme that incorporates a multi-channel windowing to increase the estimator's robustness and enables the use of a CNN architecture. The proposed architecture then jointly estimates the number of paths along with the respective delay and Doppler-shift parameters of the paths. Hence, it jointly solves the model order selection and parameter estimation task. We also integrate the CNN into an existing maximum-likelihood estimator framework for efficient initialization of a gradient-based iteration, to provide more accurate estimates.   In the analysis, we compare our approach to other methods in terms of estimate accuracy and model order error on synthetic data. Finally, we demonstrate its applicability to real-world measurement data from a anechoic bi-static RADAR emulation measurement.",
+    "authors": [
+      "Steffen Schieler",
+      "Sebastian Semper",
+      "Reiner Thom\u00e4"
+    ],
+    "categories": [
+      "eess.SP"
+    ],
+    "published": "2025-06-30T08:38:27Z",
+    "url": "http://arxiv.org/abs/2506.23621v1"
+  },
+  {
+    "id": "2204.07288v1",
+    "title": "Characterizing the Efficiency vs. Accuracy Trade-off for Long-Context NLP Models",
+    "abstract": "With many real-world applications of Natural Language Processing (NLP) comprising of long texts, there has been a rise in NLP benchmarks that measure the accuracy of models that can handle longer input sequences. However, these benchmarks do not consider the trade-offs between accuracy, speed, and power consumption as input sizes or model sizes are varied. In this work, we perform a systematic study of this accuracy vs. efficiency trade-off on two widely used long-sequence models - Longformer-Encoder-Decoder (LED) and Big Bird - during fine-tuning and inference on four datasets from the SCROLLS benchmark. To study how this trade-off differs across hyperparameter settings, we compare the models across four sequence lengths (1024, 2048, 3072, 4096) and two model sizes (base and large) under a fixed resource budget. We find that LED consistently achieves better accuracy at lower energy costs than Big Bird. For summarization, we find that increasing model size is more energy efficient than increasing sequence length for higher accuracy. However, this comes at the cost of a large drop in inference speed. For question answering, we find that smaller models are both more efficient and more accurate due to the larger training batch sizes possible under a fixed resource budget.",
+    "authors": [
+      "Phyllis Ang",
+      "Bhuwan Dhingra",
+      "Lisa Wu Wills"
+    ],
+    "categories": [
+      "cs.CL",
+      "cs.LG"
+    ],
+    "published": "2022-04-15T01:52:45Z",
+    "url": "http://arxiv.org/abs/2204.07288v1"
+  },
+  {
+    "id": "1407.0756v1",
+    "title": "Geometrical Localization Algorithm for 3-D Wireless Sensor Networks",
+    "abstract": "In this paper, we propose an efficient range free localization scheme for large scale three dimensional wireless sensor networks. Our system environment consists of two type of sensors, randomly deployed static sensors and global positioning system equipped moving sensors. These moving anchors travels across the network field and broadcast their current locations on specified intervals. As soon as the sensors which are deployed in random fashion receives three beacon messages (known locations broadcasted by anchors), they computes their locations automatically by using our proposed algorithm. One of our significant contributions is, we use only three different beacon messages to localize one sensor, while in the best of our knowledge, all previously proposed methods use at least four different known locations. The ability of our method to localize by using only three known locations not only saves computation, time, energy, but also reduces the number of anchors needed to be deployed and more importantly reduces the communication overheads. Experimental results demonstrate that our proposed scheme improves the overall efficiency of localization process significantly.   Important Note: Final version of this paper is accepted and published by Journal of Wireless Personal Communication, Springer : June, 2014 The final version of publication is available at link.springer.com Link: http://link.springer.com/article/10.1007\\%2Fs11277-014-1852-6",
+    "authors": [
+      "Rajesh Kumar",
+      "Sushil Kumar",
+      "Diksha Shukla",
+      "Ram Shringar Raw"
+    ],
+    "categories": [
+      "cs.NI"
+    ],
+    "published": "2014-07-03T01:08:50Z",
+    "url": "http://arxiv.org/abs/1407.0756v1"
+  },
+  {
+    "id": "2102.13461v1",
+    "title": "Methods for the Design and Evaluation of HCI+NLP Systems",
+    "abstract": "HCI and NLP traditionally focus on different evaluation methods. While HCI involves a small number of people directly and deeply, NLP traditionally relies on standardized benchmark evaluations that involve a larger number of people indirectly. We present five methodological proposals at the intersection of HCI and NLP and situate them in the context of ML-based NLP models. Our goal is to foster interdisciplinary collaboration and progress in both fields by emphasizing what the fields can learn from each other.",
+    "authors": [
+      "Hendrik Heuer",
+      "Daniel Buschek"
+    ],
+    "categories": [
+      "cs.CL",
+      "cs.HC"
+    ],
+    "published": "2021-02-26T13:37:10Z",
+    "url": "http://arxiv.org/abs/2102.13461v1"
+  },
+  {
+    "id": "2110.11033v1",
+    "title": "Fundamental Wireless Performance of a Building",
+    "abstract": "Over 80% of wireless traffic already takes place in buildings. Like water, gas, and electricity, wireless communication is becoming one of the most fundamental utilities of a building. It is well known that building structures have a significant impact on in-building wireless networks. If we seek to achieve the optimal network performance indoors, the buildings should be designed with the objective of maximizing wireless performance. So far, wireless performance has not yet been considered when designing a building. In this paper, we introduce a novel and interdisciplinary concept of building wireless performance (BWP) to a wide audience in both wireless communications and building design, emphasizing its broad impacts on wireless network development and deployment, and on building layout/material design. We first give an overview of the BWP evaluation framework proposed in our state-of-the-art works and explain their interconnections. Then, we outline the potential research directions in this exciting research area to encourage further interdisciplinary research.",
+    "authors": [
+      "Jiliang Zhang",
+      "Andr\u00e9s Alay\u00f3n Glazunov",
+      "Wenfei Yang",
+      "Jie Zhang"
+    ],
+    "categories": [
+      "cs.NI"
+    ],
+    "published": "2021-10-21T10:18:14Z",
+    "url": "http://arxiv.org/abs/2110.11033v1"
+  },
+  {
+    "id": "2009.03433v1",
+    "title": "A Distributed Power Control Algorithm for Energy Efficiency Maximization in Wireless Cellular Networks",
+    "abstract": "In this paper, we propose a distributed power control algorithm for addressing the global energy efficiency (GEE) maximization problem subject to satisfying a minimum target SINR for all user equipments (UEs) in wireless cellular networks. We state the problem as a multi-objective optimization problem which targets minimizing total power consumption and maximizing total throughput, simultaneously, while a minimum target SINR is guaranteed for all UEs. We propose an iterative scheme executed in the UEs to control their transmit power using individual channel state information (CSI) such that the GEE is maximized in a distributed manner. We prove the convergence of the proposed iterative algorithm to its corresponding unique fixed point also shown by our numerical results. Additionally, simulation results demonstrate that our proposed scheme outperforms other algorithms in the literature and performs like the centralized algorithm executed in the base station and maximizes the GEE using the global CSI.",
+    "authors": [
+      "Rojin Aslani",
+      "Mehdi Rasti"
+    ],
+    "categories": [
+      "eess.SP",
+      "cs.NI"
+    ],
+    "published": "2020-09-07T21:30:49Z",
+    "url": "http://arxiv.org/abs/2009.03433v1"
+  },
+  {
+    "id": "1411.2188v1",
+    "title": "Semantic-based Detection of Segment Outliers and Unusual Events for Wireless Sensor Networks",
+    "abstract": "Environmental scientists have increasingly been deploying wireless sensor networks to capture valuable data that measures and records precise information about our environment. One of the major challenges associated with wireless sensor networks is the quality of the data and more specifically the detection of segment outliers and unusual events. Most previous research has focused on detecting outliers that are errors that are caused by unreliable sensors and sensor nodes. However, there is an urgent need for the development of new tools capable of identifying, tagging and visualizing erroneous segment outliers and unusual events from sensor data streams. In this paper, we present a SOUE Detector (Segment Outlier and Unusual Event-Detector) system for wireless sensor networks that combines statistical analyses using Dynamic Time Warping (DTW) with domain expert knowledge (captured via an ontology and semantic inferencing rules). The resulting Web portal enables scientist to efficiently search across a collection of wireless sensor data streams and identify, retrieve and display segment outliers (both erroneous and genuine) within the data streams. In this paper, we firstly describe the detection algorithms, the implementation details and the functionality of the SOUE Detector system. Secondly we evaluate our approach using data that comprises sensor observations collected from a sensor network deployed in the Springbrook National Park in Queensland, Australia. The experimental results show that the SOUE-Detector can efficiently detect segment outliers and unusual events with high levels of precision and recall.",
+    "authors": [
+      "Lianli Gao",
+      "Michael Bruenig",
+      "Jane Hunter"
+    ],
+    "categories": [
+      "cs.OH"
+    ],
+    "published": "2014-11-09T02:58:33Z",
+    "url": "http://arxiv.org/abs/1411.2188v1"
+  },
+  {
+    "id": "2105.13704v1",
+    "title": "Natural Language Processing 4 All (NLP4All): A New Online Platform for Teaching and Learning NLP Concepts",
+    "abstract": "Natural Language Processing offers new insights into language data across almost all disciplines and domains, and allows us to corroborate and/or challenge existing knowledge. The primary hurdles to widening participation in and use of these new research tools are, first, a lack of coding skills in students across K-16, and in the population at large, and second, a lack of knowledge of how NLP-methods can be used to answer questions of disciplinary interest outside of linguistics and/or computer science. To broaden participation in NLP and improve NLP-literacy, we introduced a new tool web-based tool called Natural Language Processing 4 All (NLP4All). The intended purpose of NLP4All is to help teachers facilitate learning with and about NLP, by providing easy-to-use interfaces to NLP-methods, data, and analyses, making it possible for non- and novice-programmers to learn NLP concepts interactively.",
+    "authors": [
+      "Rebekah Baglini",
+      "Arthur Hjorth"
+    ],
+    "categories": [
+      "cs.CL"
+    ],
+    "published": "2021-05-28T09:57:22Z",
+    "url": "http://arxiv.org/abs/2105.13704v1"
+  },
+  {
+    "id": "2105.00813v2",
+    "title": "Transformers: \"The End of History\" for NLP?",
+    "abstract": "Recent advances in neural architectures, such as the Transformer, coupled with the emergence of large-scale pre-trained models such as BERT, have revolutionized the field of Natural Language Processing (NLP), pushing the state of the art for a number of NLP tasks. A rich family of variations of these models has been proposed, such as RoBERTa, ALBERT, and XLNet, but fundamentally, they all remain limited in their ability to model certain kinds of information, and they cannot cope with certain information sources, which was easy for pre-existing models. Thus, here we aim to shed light on some important theoretical limitations of pre-trained BERT-style models that are inherent in the general Transformer architecture. First, we demonstrate in practice on two general types of tasks -- segmentation and segment labeling -- and on four datasets that these limitations are indeed harmful and that addressing them, even in some very simple and naive ways, can yield sizable improvements over vanilla RoBERTa and XLNet models. Then, we offer a more general discussion on desiderata for future additions to the Transformer architecture that would increase its expressiveness, which we hope could help in the design of the next generation of deep NLP architectures.",
+    "authors": [
+      "Anton Chernyavskiy",
+      "Dmitry Ilvovsky",
+      "Preslav Nakov"
+    ],
+    "categories": [
+      "cs.CL",
+      "cs.IR",
+      "cs.LG"
+    ],
+    "published": "2021-04-09T08:29:42Z",
+    "url": "http://arxiv.org/abs/2105.00813v2"
+  },
+  {
+    "id": "2602.19174v4",
+    "title": "TurkicNLP: An NLP Toolkit for Turkic Languages",
+    "abstract": "Natural language processing for the Turkic language family, spoken by over 200 million people across Eurasia, remains fragmented, with most languages lacking unified tooling and resources. We present TurkicNLP, an open-source Python library providing a single, consistent NLP pipeline for Turkic languages across four script families: Latin, Cyrillic, Perso-Arabic, and Old Turkic Runic. The library covers tokenization, morphological analysis, part-of-speech tagging, dependency parsing, named entity recognition, bidirectional script transliteration, cross-lingual sentence embeddings, and machine translation through one language-agnostic API. A modular multi-backend architecture integrates rule-based finite-state transducers and neural models transparently, with automatic script detection and routing between script variants. Outputs follow the CoNLL-U standard for full interoperability and extension. Code and documentation are hosted at https://github.com/turkic-nlp/turkicnlp .",
+    "authors": [
+      "Sherzod Hakimov"
+    ],
+    "categories": [
+      "cs.CL"
+    ],
+    "published": "2026-02-22T13:08:21Z",
+    "url": "http://arxiv.org/abs/2602.19174v4"
+  },
+  {
+    "id": "1907.12364v1",
+    "title": "EyeSec: A Retrofittable Augmented Reality Tool for Troubleshooting Wireless Sensor Networks in the Field",
+    "abstract": "Wireless Sensor Networks (WSNs) often lack interfaces for remote debugging. Thus, fault diagnosis and troubleshooting are conducted at the deployment site. Currently, WSN operators lack dedicated tools that aid them in this process. Therefore, we introduce EyeSec, a tool for WSN monitoring and maintenance in the field. An Augmented Reality Device (AR Device) identifies sensor nodes using optical markers. Portable Sniffer Units capture network traffic and extract information. With those data, the AR Device network topology and data flows between sensor nodes are visualized. Unlike previous tools, EyeSec is fully portable, independent of any given infrastructure and does not require dedicated and expensive AR hardware. Using passive inspection only, it can be retrofitted to already deployed WSNs. We implemented a proof of concept on low-cost embedded hardware and commodity smart phones and demonstrate the usage of EyeSec within a WSN test bed using the 6LoWPAN transmission protocol.",
+    "authors": [
+      "Martin Striegel",
+      "Carsten Rolfes",
+      "Johann Heyszl",
+      "Fabian Helfert",
+      "Maximilian Hornung",
+      "Georg Sigl"
+    ],
+    "categories": [
+      "cs.NI",
+      "cs.CR",
+      "cs.HC"
+    ],
+    "published": "2019-07-08T14:11:49Z",
+    "url": "http://arxiv.org/abs/1907.12364v1"
+  },
+  {
+    "id": "1508.03940v3",
+    "title": "MmWave Massive MIMO Based Wireless Backhaul for 5G Ultra-Dense Network",
+    "abstract": "Ultra-dense network (UDN) has been considered as a promising candidate for future 5G network to meet the explosive data demand. To realize UDN, a reliable, Gigahertz bandwidth, and cost-effective backhaul connecting ultra-dense small-cell base stations (BSs) and macro-cell BS is prerequisite. Millimeter-wave (mmWave) can provide the potential Gbps traffic for wireless backhaul. Moreover, mmWave can be easily integrated with massive MIMO for the improved link reliability. In this article, we discuss the feasibility of mmWave massive MIMO based wireless backhaul for 5G UDN, and the benefits and challenges are also addressed. Especially, we propose a digitally-controlled phase-shifter network (DPSN) based hybrid precoding/combining scheme for mmWave massive MIMO, whereby the low-rank property of mmWave massive MIMO channel matrix is leveraged to reduce the required cost and complexity of transceiver with a negligible performance loss. One key feature of the proposed scheme is that the macro-cell BS can simultaneously support multiple small-cell BSs with multiple streams for each smallcell BS, which is essentially different from conventional hybrid precoding/combining schemes typically limited to single-user MIMO with multiple streams or multi-user MIMO with single stream for each user. Based on the proposed scheme, we further explore the fundamental issues of developing mmWave massive MIMO for wireless backhaul, and the associated challenges, insight, and prospect to enable the mmWave massive MIMO based wireless backhaul for 5G UDN are discussed.",
+    "authors": [
+      "Zhen Gao",
+      "Linglong Dai",
+      "De Mi",
+      "Zhaocheng Wang",
+      "Muhammad Ali Imran",
+      "Muhammad Zeeshan Shakir"
+    ],
+    "categories": [
+      "cs.IT"
+    ],
+    "published": "2015-08-17T07:20:01Z",
+    "url": "http://arxiv.org/abs/1508.03940v3"
+  },
+  {
+    "id": "0711.1273v1",
+    "title": "Practical Resource Allocation Algorithms for QoS in OFDMA-based Wireless Systems",
+    "abstract": "In this work we propose an efficient resource allocation algorithm for OFDMA based wireless systems supporting heterogeneous traffic. The proposed algorithm provides proportionally fairness to data users and short term rate guarantees to real-time users. Based on the QoS requirements, buffer occupancy and channel conditions, we propose a scheme for rate requirement determination for delay constrained sessions. Then we formulate and solve the proportional fair rate allocation problem subject to those rate requirements and power/bandwidth constraints. Simulations results show that the proposed algorithm provides significant improvement with respect to the benchmark algorithm.",
+    "authors": [
+      "Tolga Girici",
+      "Chenxi Zhu",
+      "Jonathan R. Agre",
+      "Anthony Ephremides"
+    ],
+    "categories": [
+      "cs.NI"
+    ],
+    "published": "2007-11-08T13:39:15Z",
+    "url": "http://arxiv.org/abs/0711.1273v1"
+  },
+  {
+    "id": "2409.14501v2",
+    "title": "Rydberg Atomic Quantum Receivers for Classical Wireless Communication and Sensing",
+    "abstract": "The Rydberg atomic quantum receivers (RAQR) are emerging quantum precision sensing platforms designed for receiving radio frequency (RF) signals. It relies on creation of Rydberg atoms from normal atoms by exciting one or more electrons to a very high energy level, thereby making the atom sensitive to RF signals. RAQRs realize RF-to-optical conversions based on light-atom interactions relying on the so called electromagnetically induced transparency (EIT) and Aulter-Townes splitting (ATS), so that the desired RF signal can be read out optically. The large dipole moments of Rydberg atoms associated with rich choices of Rydberg states and various modulation schemes facilitate an ultra-high sensitivity ($\\sim$ nV/cm/$\\sqrt{\\text{Hz}}$) and an ultra-broadband tunability (direct-current to Terahertz). RAQRs also exhibit compelling scalability and lend themselves to the construction of innovative, compact receivers. Initial experimental studies have demonstrated their capabilities in classical wireless communications and sensing. To fully harness their potential in a wide variety of applications, we commence by outlining the underlying fundamentals of Rydberg atoms, followed by the principles and schemes of RAQRs. Then, we overview the state-of-the-art studies from both physics and communication societies. Furthermore, we conceive Rydberg atomic quantum single-input single-output (RAQ-SISO) and multiple-input multiple-output (RAQ-MIMO) schemes for facilitating the integration of RAQRs with classical wireless systems. Finally, we conclude with a set of potent research directions.",
+    "authors": [
+      "Tierui Gong",
+      "Aveek Chandra",
+      "Chau Yuen",
+      "Yong Liang Guan",
+      "Rainer Dumke",
+      "Chong Meng Samson See",
+      "M\u00e9rouane Debbah",
+      "Lajos Hanzo"
+    ],
+    "categories": [
+      "eess.SP",
+      "cs.IT",
+      "quant-ph"
+    ],
+    "published": "2024-09-22T15:55:02Z",
+    "url": "http://arxiv.org/abs/2409.14501v2"
+  },
+  {
+    "id": "2310.20633v1",
+    "title": "Defining a New NLP Playground",
+    "abstract": "The recent explosion of performance of large language models (LLMs) has changed the field of Natural Language Processing (NLP) more abruptly and seismically than any other shift in the field's 80-year history. This has resulted in concerns that the field will become homogenized and resource-intensive. The new status quo has put many academic researchers, especially PhD students, at a disadvantage. This paper aims to define a new NLP playground by proposing 20+ PhD-dissertation-worthy research directions, covering theoretical analysis, new and challenging problems, learning paradigms, and interdisciplinary applications.",
+    "authors": [
+      "Sha Li",
+      "Chi Han",
+      "Pengfei Yu",
+      "Carl Edwards",
+      "Manling Li",
+      "Xingyao Wang",
+      "Yi R. Fung",
+      "Charles Yu",
+      "Joel R. Tetreault",
+      "Eduard H. Hovy",
+      "Heng Ji"
+    ],
+    "categories": [
+      "cs.CL"
+    ],
+    "published": "2023-10-31T17:02:33Z",
+    "url": "http://arxiv.org/abs/2310.20633v1"
+  },
+  {
+    "id": "1601.06684v2",
+    "title": "Large-Scale MIMO is Capable of Eliminating Power-Thirsty Channel Coding for Wireless Transmission of HEVC/H.265 Video",
+    "abstract": "A wireless video transmission architecture relying on the emerging large-scale multiple-input--multiple-output (LS-MIMO) technique is proposed. Upon using the most advanced High Efficiency Video Coding (HEVC) (also known as H.265), we demonstrate that the proposed architecture invoking the low-complexity linear zero-forcing (ZF) detector and dispensing with any channel coding is capable of significantly outperforming the conventional small-scale MIMO based architecture, even if the latter employs the high-complexity optimal maximum-likelihood (ML) detector and a rate-$1/3$ recursive systematic convolutional (RSC) channel codec. Specifically, compared to the conventional small-scale MIMO system, the effective system throughput of the proposed LS-MIMO based scheme is increased by a factor of up to three and the quality of reconstructed video quantified in terms of the peak signal-to-noise ratio (PSNR) is improved by about $22.5\\, \\text{dB}$ at a channel-SNR of $E_b/N_0 \\approx 6\\,\\text{dB}$ for delay-tolerant video-file delivery applications, and about $20\\,\\text{dB}$ for lip-synchronized real-time interactive video applications. Alternatively, viewing the attainable improvement from a power-saving perspective, a channel-SNR gain as high as $\u0394_{E_b/N_0}\\approx 5\\,\\text{dB}$ is observed at a PSNR of $36\\, \\text{dB}$ for the scenario of delay-tolerant video applications and again, an even higher gain is achieved in the real-time video application scenario. Therefore, we envisage that LS-MIMO aided wireless multimedia communications is capable of dispensing with power-thirsty channel codec altogether!",
+    "authors": [
+      "Shaoshi Yang",
+      "Cheng Zhou",
+      "Tiejun Lv",
+      "Lajos Hanzo"
+    ],
+    "categories": [
+      "cs.IT"
+    ],
+    "published": "2016-01-25T17:21:27Z",
+    "url": "http://arxiv.org/abs/1601.06684v2"
+  },
+  {
+    "id": "2104.01421v2",
+    "title": "Simultaneously Transmitting And Reflecting (STAR) RIS Aided Wireless Communications",
+    "abstract": "The novel concept of simultaneously transmitting and reflecting (STAR) reconfigurable intelligent surfaces (RISs) is investigated, where the incident wireless signal is divided into transmitted and reflected signals passing into both sides of the space surrounding the surface, thus facilitating a full-space manipulation of signal propagation. Based on the introduced basic signal model of `STAR', three practical operating protocols for STAR-RISs are proposed, namely energy splitting (ES), mode switching (MS), and time switching (TS). Moreover, a STAR-RIS aided downlink communication system is considered for both unicast and multicast transmission, where a multi-antenna base station (BS) sends information to two users, i.e., one on each side of the STAR-RIS. A power consumption minimization problem for the joint optimization of the active beamforming at the BS and the passive transmission and reflection beamforming at the STAR-RIS is formulated for each of the proposed operating protocols, subject to communication rate constraints of the users. For ES, the resulting highly-coupled non-convex optimization problem is solved by an iterative algorithm, which exploits the penalty method and successive convex approximation. Then, the proposed penalty-based iterative algorithm is extended to solve the mixed-integer non-convex optimization problem for MS. For TS, the optimization problem is decomposed into two subproblems, which can be consecutively solved using state-of-the-art algorithms and convex optimization techniques. Finally, our numerical results reveal that: 1) the TS and ES operating protocols are generally preferable for unicast and multicast transmission, respectively; and 2) the required power consumption for both scenarios is significantly reduced by employing the proposed STAR-RIS instead of conventional reflecting/transmiting-only RISs.",
+    "authors": [
+      "Xidong Mu",
+      "Yuanwei Liu",
+      "Li Guo",
+      "Jiaru Lin",
+      "Robert Schober"
+    ],
+    "categories": [
+      "cs.IT"
+    ],
+    "published": "2021-04-03T14:50:57Z",
+    "url": "http://arxiv.org/abs/2104.01421v2"
+  },
+  {
+    "id": "1606.01416v2",
+    "title": "Online Power Control Optimization for Wireless Transmission with Energy Harvesting and Storage",
+    "abstract": "We consider wireless transmission over fading channel powered by energy harvesting and storage devices. Assuming a finite battery storage capacity, we design an online power control strategy aiming at maximizing the long-term time-averaged transmission rate under battery operational constraints for energy harvesting. We first formulate the stochastic optimization problem, and then develop techniques to transform this problem and employ techniques from Lyapunov optimization to design the online power control solution. In particular, we propose an approach to handle unbounded channel fade which cannot by directly dealt with by Lyapunov framework. Our proposed algorithm determines the transmission power based only on the current energy state of the battery and channel fade conditions,without requiring any knowledge of the statistics of energy arrivals and fading channels. Our online power control solution is a three-stage closed-form solution depending on the battery energy level. It not only provides strategic energy conservation through the battery energy control, but also reveals an opportunistic transmission style based on fading condition, both of which improve the long-term time-averaged transmission rate. We further characterize the performance bound of our proposed algorithm to the optimal solution with a general fading distribution. Simulation results demonstrate a significant performance gain of our proposed online algorithm over alternative online approaches.",
+    "authors": [
+      "Fatemeh Amirnavaei",
+      "Min Dong"
+    ],
+    "categories": [
+      "cs.IT",
+      "eess.SY"
+    ],
+    "published": "2016-06-04T20:44:46Z",
+    "url": "http://arxiv.org/abs/1606.01416v2"
+  },
+  {
+    "id": "2404.08668v3",
+    "title": "A Survey on Patent Analysis: From NLP to Multimodal AI",
+    "abstract": "Recent advances in Pretrained Language Models (PLMs) and Large Language Models (LLMs) have demonstrated transformative capabilities across diverse domains. The field of patent analysis and innovation is not an exception, where natural language processing (NLP) techniques presents opportunities to streamline and enhance important tasks -- such as patent classification and patent retrieval -- in the patent cycle. This not only accelerates the efficiency of patent researchers and applicants, but also opens new avenues for technological innovation and discovery. Our survey provides a comprehensive summary of recent NLP-based methods -- including multimodal ones -- in patent analysis. We also introduce a novel taxonomy for categorization based on tasks in the patent life cycle, as well as the specifics of the methods. This interdisciplinary survey aims to serve as a comprehensive resource for researchers and practitioners who work at the intersection of NLP, Multimodal AI, and patent analysis, as well as patent offices to build efficient patent systems.",
+    "authors": [
+      "Homaira Huda Shomee",
+      "Zhu Wang",
+      "Sathya N. Ravi",
+      "Sourav Medya"
+    ],
+    "categories": [
+      "cs.IR",
+      "cs.AI"
+    ],
+    "published": "2024-04-02T20:44:06Z",
+    "url": "http://arxiv.org/abs/2404.08668v3"
+  },
+  {
+    "id": "1303.1795v5",
+    "title": "Rate Gain Region and Design Tradeoffs for Full-Duplex Wireless Communications",
+    "abstract": "In this paper, we analytically study the regime in which practical full-duplex systems can achieve larger rates than an equivalent half-duplex systems. The key challenge in practical full-duplex systems is uncancelled self-interference signal, which is caused by a combination of hardware and implementation imperfections. Thus, we first present a signal model which captures the effect of significant impairments such as oscillator phase noise, low-noise amplifier noise figure, mixer noise, and analog-to-digital converter quantization noise. Using the detailed signal model, we study the rate gain region, which is defined as the region of received signal-of-interest strength where full-duplex systems outperform half-duplex systems in terms of achievable rate. The rate gain region is derived as a piece-wise linear approximation in log-domain, and numerical results show that the approximation closely matches the exact region. Our analysis shows that when phase noise dominates mixer and quantization noise, full-duplex systems can use either active analog cancellation or base-band digital cancellation to achieve near-identical rate gain regions. Finally, as a design example, we numerically investigate the full-duplex system performance and rate gain region in typical indoor environments for practical wireless applications.",
+    "authors": [
+      "Elsayed Ahmed",
+      "Ahmed Eltawil",
+      "Ashutosh Sabharwal"
+    ],
+    "categories": [
+      "cs.IT"
+    ],
+    "published": "2013-03-07T19:56:32Z",
+    "url": "http://arxiv.org/abs/1303.1795v5"
+  },
+  {
+    "id": "1103.5589v1",
+    "title": "A Comparison of Link Layer Attacks on Wireless Sensor Networks",
+    "abstract": "Wireless sensor networks (WSNs) have many potential applications [1, 5] and unique challenges. They usually consist of hundreds or thousands small sensor nodes such as MICA2, which operate autonomously; conditions such as cost, invisible deployment and many application domains, lead to small size and limited resources sensors [2]. WSNs are susceptible to many types of link layer attacks [1] and most of traditional networks security techniques are unusable on WSNs [2]; due to wireless and shared nature of communication channel, untrusted transmissions, deployment in open environments, unattended nature and limited resources [1]. So, security is a vital requirement for these networks; but we have to design a proper security mechanism that attends to WSN's constraints and requirements. In this paper, we focus on security of WSNs, divide it (the WSNs security) into four categories and will consider them, include: an overview of WSNs, security in WSNs, the threat model on WSNs, a wide variety of WSNs' link layer attacks and a comparison of them. This work enables us to identify the purpose and capabilities of the attackers; also, the goal and effects of the link layer attacks on WSNs are introduced. Also, this paper discusses known approaches of security detection and defensive mechanisms against the link layer attacks; this would enable it security managers to manage the link layer attacks of WSNs more effectively.",
+    "authors": [
+      "Shahriar Mohammadi",
+      "Hossein Jadidoleslamy"
+    ],
+    "categories": [
+      "cs.CR"
+    ],
+    "published": "2011-03-29T10:22:32Z",
+    "url": "http://arxiv.org/abs/1103.5589v1"
+  },
+  {
+    "id": "2503.00209v1",
+    "title": "Autoencoder-Based Framework to Capture Vocabulary Quality in NLP",
+    "abstract": "Linguistic richness is essential for advancing natural language processing (NLP), as dataset characteristics often directly influence model performance. However, traditional metrics such as Type-Token Ratio (TTR), Vocabulary Diversity (VOCD), and Measure of Lexical Text Diversity (MTLD) do not adequately capture contextual relationships, semantic richness, and structural complexity. In this paper, we introduce an autoencoder-based framework that uses neural network capacity as a proxy for vocabulary richness, diversity, and complexity, enabling a dynamic assessment of the interplay between vocabulary size, sentence structure, and contextual depth. We validate our approach on two distinct datasets: the DIFrauD dataset, which spans multiple domains of deceptive and fraudulent text, and the Project Gutenberg dataset, representing diverse languages, genres, and historical periods. Experimental results highlight the robustness and adaptability of our method, offering practical guidance for dataset curation and NLP model design. By enhancing traditional vocabulary evaluation, our work fosters the development of more context-aware, linguistically adaptive NLP systems.",
+    "authors": [
+      "Vu Minh Hoang Dang",
+      "Rakesh M. Verma"
+    ],
+    "categories": [
+      "cs.CL"
+    ],
+    "published": "2025-02-28T21:45:28Z",
+    "url": "http://arxiv.org/abs/2503.00209v1"
+  },
+  {
+    "id": "2007.05952v1",
+    "title": "Deep Learning for Wireless Communications: An Emerging Interdisciplinary Paradigm",
+    "abstract": "Wireless communications are envisioned to bring about dramatic changes in the future, with a variety of emerging applications, such as virtual reality (VR), Internet of things (IoT), etc., becoming a reality. However, these compelling applications have imposed many new challenges, including unknown channel models, low-latency requirement in large-scale super-dense networks, etc. The amazing success of deep learning (DL) in various fields, particularly in computer science, has recently stimulated increasing interest in applying it to address those challenges. Hence, in this review, a pair of dominant methodologies of using DL for wireless communications are investigated. The first one is DL-based architecture design, which breaks the classical model-based block design rule of wireless communications in the past decades. The second one is DL-based algorithm design, which will be illustrated by several examples in a series of typical techniques conceived for 5G and beyond. Their principles, key features, and performance gains will be discussed. Furthermore, open problems and future research opportunities will also be pointed out, highlighting the interplay between DL and wireless communications. We expect that this review can stimulate more novel ideas and exciting contributions for intelligent wireless communications.",
+    "authors": [
+      "Linglong Dai",
+      "Ruicheng Jiao",
+      "Fumiyuki Adachi",
+      "H. Vincent Poor",
+      "Lajos Hanzo"
+    ],
+    "categories": [
+      "eess.SP",
+      "cs.IT"
+    ],
+    "published": "2020-07-12T10:18:12Z",
+    "url": "http://arxiv.org/abs/2007.05952v1"
+  },
+  {
+    "id": "1711.01505v1",
+    "title": "Towards Linguistically Generalizable NLP Systems: A Workshop and Shared Task",
+    "abstract": "This paper presents a summary of the first Workshop on Building Linguistically Generalizable Natural Language Processing Systems, and the associated Build It Break It, The Language Edition shared task. The goal of this workshop was to bring together researchers in NLP and linguistics with a shared task aimed at testing the generalizability of NLP systems beyond the distributions of their training data. We describe the motivation, setup, and participation of the shared task, provide discussion of some highlighted results, and discuss lessons learned.",
+    "authors": [
+      "Allyson Ettinger",
+      "Sudha Rao",
+      "Hal Daum\u00e9",
+      "Emily M. Bender"
+    ],
+    "categories": [
+      "cs.CL"
+    ],
+    "published": "2017-11-04T22:46:54Z",
+    "url": "http://arxiv.org/abs/1711.01505v1"
+  },
+  {
+    "id": "1612.07859v1",
+    "title": "Surveillance and Intervention of Infrastructure-Free Mobile Communications: A New Wireless Security Paradigm",
+    "abstract": "Conventional wireless security assumes wireless communications are rightful and aims to protect them against malicious eavesdropping and jamming attacks. However, emerging infrastructure-free mobile communication networks are likely to be illegally used (e.g., by criminals or terrorists) but difficult to be monitored, thus imposing new challenges on the public security. To tackle this issue, this article presents a paradigm shift of wireless security to the surveillance and intervention of infrastructure-free suspicious and malicious wireless communications, by exploiting legitimate eavesdropping and jamming jointly. In particular, {\\emph{proactive eavesdropping}} (via jamming) is proposed to intercept and decode information from suspicious communication links for the purpose of inferring their intentions and deciding further measures against them. {\\emph{Cognitive jamming}} (via eavesdropping) is also proposed so as to disrupt, disable, and even spoof the targeted malicious wireless communications to achieve various intervention tasks.",
+    "authors": [
+      "Jie Xu",
+      "Lingjie Duan",
+      "Rui Zhang"
+    ],
+    "categories": [
+      "cs.IT",
+      "cs.CR"
+    ],
+    "published": "2016-12-23T03:01:34Z",
+    "url": "http://arxiv.org/abs/1612.07859v1"
+  },
+  {
+    "id": "1812.05227v1",
+    "title": "Deep Learning Framework for Wireless Systems: Applications to Optical Wireless Communications",
+    "abstract": "Optical wireless communication (OWC) is a promising technology for future wireless communications owing to its potentials for cost-effective network deployment and high data rate. There are several implementation issues in the OWC which have not been encountered in radio frequency wireless communications. First, practical OWC transmitters need an illumination control on color, intensity, and luminance, etc., which poses complicated modulation design challenges. Furthermore, signal-dependent properties of optical channels raise non-trivial challenges both in modulation and demodulation of the optical signals. To tackle such difficulties, deep learning (DL) technologies can be applied for optical wireless transceiver design. This article addresses recent efforts on DL-based OWC system designs. A DL framework for emerging image sensor communication is proposed and its feasibility is verified by simulation. Finally, technical challenges and implementation issues for the DL-based optical wireless technology are discussed.",
+    "authors": [
+      "Hoon Lee",
+      "Sang Hyun Lee",
+      "Tony Q. S. Quek",
+      "Inkyu Lee"
+    ],
+    "categories": [
+      "cs.IT",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "published": "2018-12-13T01:59:01Z",
+    "url": "http://arxiv.org/abs/1812.05227v1"
+  },
+  {
+    "id": "2410.08918v1",
+    "title": "Wikimedia data for AI: a review of Wikimedia datasets for NLP tasks and AI-assisted editing",
+    "abstract": "Wikimedia content is used extensively by the AI community and within the language modeling community in particular. In this paper, we provide a review of the different ways in which Wikimedia data is curated to use in NLP tasks across pre-training, post-training, and model evaluations. We point to opportunities for greater use of Wikimedia content but also identify ways in which the language modeling community could better center the needs of Wikimedia editors. In particular, we call for incorporating additional sources of Wikimedia data, a greater focus on benchmarks for LLMs that encode Wikimedia principles, and greater multilingualism in Wikimedia-derived datasets.",
+    "authors": [
+      "Isaac Johnson",
+      "Lucie-Aim\u00e9e Kaffee",
+      "Miriam Redi"
+    ],
+    "categories": [
+      "cs.CY"
+    ],
+    "published": "2024-10-11T15:46:09Z",
+    "url": "http://arxiv.org/abs/2410.08918v1"
+  },
+  {
+    "id": "1506.01227v1",
+    "title": "3D Wireless: Modeling Wireless Performance by Combining Spatial and Temporal Behaviors",
+    "abstract": "Performance characterization is a fundamental issue in wireless networks for real time routing, wireless network simulation, and etc. There are four basic wireless operations that are required to be modeled, i.e., unicast, anycast, broadcast, and multicast. As observed in many recent works, the temporal and spatial distribution of packet receptions can have significant impact on wireless performance involving multiple links (anycast/broadcast/multicast). However, existing performance models and simulations overlook these two wireless behaviors, leading to biased performance estimation and simulation results. In this paper, we first explicitly identify the necessary \"3-Dimension\" information for wireless performance modeling, i.e., packet reception rate (PRR), PRR spatial distribution, and temporal distribution. We then propose a comprehensive modeling approach considering 3-Dimension Wireless information (called 3DW model). Further, we demonstrate the generality and wide applications of 3DW model by two case studies: 3DWbased network simulation and 3DW-based real time routing protocol. Extensive simulation and testbed experiments have been conducted. The results show that 3DW model achieves much more accurate performance estimation for both anycast and broadcast/multicast. 3DW-based simulation can effectively reserve the end-to-end performance metric of the input empirical traces. 3DW-based routing can select more efficient senders, achieving better transmission efficiency.",
+    "authors": [
+      "Zhiwei Zhao",
+      "Wei Dong",
+      "Jie Yu",
+      "Tao Gu",
+      "Jiajun Bu"
+    ],
+    "categories": [
+      "cs.NI"
+    ],
+    "published": "2015-06-03T12:15:19Z",
+    "url": "http://arxiv.org/abs/1506.01227v1"
+  },
+  {
+    "id": "1410.5257v1",
+    "title": "On Content-centric Wireless Delivery Networks",
+    "abstract": "The flux of social media and the convenience of mobile connectivity has created a mobile data phenomenon that is expected to overwhelm the mobile cellular networks in the foreseeable future. Despite the advent of 4G/LTE, the growth rate of wireless data has far exceeded the capacity increase of the mobile networks. A fundamentally new design paradigm is required to tackle the ever-growing wireless data challenge.   In this article, we investigate the problem of massive content delivery over wireless networks and present a systematic view on content-centric network design and its underlying challenges. Towards this end, we first review some of the recent advancements in Information Centric Networking (ICN) which provides the basis on how media contents can be labeled, distributed, and placed across the networks. We then formulate the content delivery task into a content rate maximization problem over a share wireless channel, which, contrasting the conventional wisdom that attempts to increase the bit-rate of a unicast system, maximizes the content delivery capability with a fixed amount of wireless resources. This conceptually simple change enables us to exploit the \"content diversity\" and the \"network diversity\" by leveraging the abundant computation sources (through application-layer encoding, pushing and caching, etc.) within the existing wireless networks. A network architecture that enables wireless network crowdsourcing for content delivery is then described, followed by an exemplary campus wireless network that encompasses the above concepts.",
+    "authors": [
+      "Hui Liu",
+      "Zhiyong Chen",
+      "Xiaohua Tian",
+      "Xinbing Wang",
+      "Meixia Tao"
+    ],
+    "categories": [
+      "cs.NI",
+      "cs.IT"
+    ],
+    "published": "2014-10-20T13:04:26Z",
+    "url": "http://arxiv.org/abs/1410.5257v1"
+  },
+  {
+    "id": "1204.2035v2",
+    "title": "Wireless Information Transfer with Opportunistic Energy Harvesting",
+    "abstract": "Energy harvesting is a promising solution to prolong the operation of energy-constrained wireless networks. In particular, scavenging energy from ambient radio signals, namely wireless energy harvesting (WEH), has recently drawn significant attention. In this paper, we consider a point-to-point wireless link over the narrowband flat-fading channel subject to time-varying co-channel interference. It is assumed that the receiver has no fixed power supplies and thus needs to replenish energy opportunistically via WEH from the unintended interference and/or the intended signal sent by the transmitter. We further assume a single-antenna receiver that can only decode information or harvest energy at any time due to the practical circuit limitation. Therefore, it is important to investigate when the receiver should switch between the two modes of information decoding (ID) and energy harvesting (EH), based on the instantaneous channel and interference condition. In this paper, we derive the optimal mode switching rule at the receiver to achieve various trade-offs between wireless information transfer and energy harvesting. Specifically, we determine the minimum transmission outage probability for delay-limited information transfer and the maximum ergodic capacity for no-delay-limited information transfer versus the maximum average energy harvested at the receiver, which are characterized by the boundary of so-called \"outage-energy\" region and \"rate-energy\" region, respectively. Moreover, for the case when the channel state information (CSI) is known at the transmitter, we investigate the joint optimization of transmit power control, information and energy transfer scheduling, and the receiver's mode switching. Our results provide useful guidelines for the efficient design of emerging wireless communication systems powered by opportunistic WEH.",
+    "authors": [
+      "Liang Liu",
+      "Rui Zhang",
+      "Kee-Chaing Chua"
+    ],
+    "categories": [
+      "cs.IT"
+    ],
+    "published": "2012-04-10T03:06:24Z",
+    "url": "http://arxiv.org/abs/1204.2035v2"
+  },
+  {
+    "id": "1603.01115v3",
+    "title": "Optimization of Energy-Constrained Wireless Powered Communication Networks with Heterogeneous Nodes",
+    "abstract": "In this paper, we study wireless networks where nodes have two energy sources, namely a battery and radio frequency (RF) energy harvesting circuitry. We formulate two optimization problems with different objective functions, namely maximizing the sum throughput and maximizing the minimum throughput, for enhanced fairness. Furthermore, we show the generality of the proposed system model through characterizing the conditions under which the two formulated optimization problems can be reduced to the corresponding problems of different known wireless networks, namely, conventional wireless networks (battery-powered) and wireless powered communications networks (WPCNs) with only RF energy harvesting nodes. In addition, we introduce WPCNs with two types of nodes, with and without RF energy harvesting capability, in which the nodes without RF energy harvesting are utilized to enhance the sum throughput, even beyond WPCNs with all energy harvesting nodes. We establish the convexity of all formulated problems which opens room for efficient solution using standard techniques. Our numerical results show that the two types of wireless networks, namely WPCNs with only RF energy harvesting nodes and conventional wireless networks, are considered, respectively, as lower and upper bounds on the performance of the generalized problem setting in terms of the maximum sum throughput and the maxmin throughput. Moreover, the results reveal new insights and throughput-fairness trade-offs unique to our new problem setting.",
+    "authors": [
+      "Mohamed A. Abd-Elmagid",
+      "Tamer ElBatt",
+      "Karim G. Seddik"
+    ],
+    "categories": [
+      "cs.IT"
+    ],
+    "published": "2016-03-03T14:55:09Z",
+    "url": "http://arxiv.org/abs/1603.01115v3"
+  },
+  {
+    "id": "1401.7141v1",
+    "title": "Adaptive Power Management for Wireless Base Station in Smart Grid Environment",
+    "abstract": "The growing concerns of a global environmental change raises a revolution on the way of utilizing energy. In wireless industry, green wireless communications has recently gained increasing attention and is expected to play a major role in reduction of electrical power consumption. In particular, actions to promote energy saving of wireless communications with regard to environmental protection are becoming imperative. To this purpose, we study a green communication system model where wireless base station is provisioned with a combination of renewable power source and electrical grid to minimize power consumption as well as meeting the users' demand. More specifically, we focus on an adaptive power management for wireless base station to minimize power consumption under various uncertainties including renewable power generation, power price, and wireless traffic load. We believe that demand side power management solution based on the studied communication architecture is a major step towards green wireless communications.",
+    "authors": [
+      "Dusit Niyato",
+      "Xiao Lu",
+      "Ping Wang"
+    ],
+    "categories": [
+      "cs.NI"
+    ],
+    "published": "2014-01-28T11:12:21Z",
+    "url": "http://arxiv.org/abs/1401.7141v1"
+  },
+  {
+    "id": "2602.01919v1",
+    "title": "From Code-Centric to Concept-Centric: Teaching NLP with LLM-Assisted \"Vibe Coding\"",
+    "abstract": "The rapid advancement of Large Language Models (LLMs) presents both challenges and opportunities for Natural Language Processing (NLP) education. This paper introduces ``Vibe Coding,'' a pedagogical approach that leverages LLMs as coding assistants while maintaining focus on conceptual understanding and critical thinking. We describe the implementation of this approach in a senior-level undergraduate NLP course, where students completed seven labs using LLMs for code generation while being assessed primarily on conceptual understanding through critical reflection questions. Analysis of end-of-course feedback from 19 students reveals high satisfaction (mean scores 4.4-4.6/5.0) across engagement, conceptual learning, and assessment fairness. Students particularly valued the reduced cognitive load from debugging, enabling deeper focus on NLP concepts. However, challenges emerged around time constraints, LLM output verification, and the need for clearer task specifications. Our findings suggest that when properly structured with mandatory prompt logging and reflection-based assessment, LLM-assisted learning can shift focus from syntactic fluency to conceptual mastery, preparing students for an AI-augmented professional landscape.",
+    "authors": [
+      "Hend Al-Khalifa"
+    ],
+    "categories": [
+      "cs.CL"
+    ],
+    "published": "2026-02-02T10:21:34Z",
+    "url": "http://arxiv.org/abs/2602.01919v1"
+  },
+  {
+    "id": "1409.3107v2",
+    "title": "Spatial Throughput Maximization of Wireless Powered Communication Networks",
+    "abstract": "Wireless charging is a promising way to power wireless nodes' transmissions. This paper considers new dual-function access points (APs) which are able to support the energy/information transmission to/from wireless nodes. We focus on a large-scale wireless powered communication network (WPCN), and use stochastic geometry to analyze the wireless nodes' performance tradeoff between energy harvesting and information transmission. We study two cases with battery-free and battery-deployed wireless nodes. For both cases, we consider a harvest-then-transmit protocol by partitioning each time frame into a downlink (DL) phase for energy transfer, and an uplink (UL) phase for information transfer. By jointly optimizing frame partition between the two phases and the wireless nodes' transmit power, we maximize the wireless nodes' spatial throughput subject to a successful information transmission probability constraint. For the battery-free case, we show that the wireless nodes prefer to choose small transmit power to obtain large transmission opportunity. For the battery-deployed case, we first study an ideal infinite-capacity battery scenario for wireless nodes, and show that the optimal charging design is not unique, due to the sufficient energy stored in the battery. We then extend to the practical finite-capacity battery scenario. Although the exact performance is difficult to be obtained analytically, it is shown to be upper and lower bounded by those in the infinite-capacity battery scenario and the battery-free case, respectively. Finally, we provide numerical results to corroborate our study.",
+    "authors": [
+      "Yue Ling Che",
+      "Lingjie Duan",
+      "Rui Zhang"
+    ],
+    "categories": [
+      "cs.IT"
+    ],
+    "published": "2014-09-10T15:10:20Z",
+    "url": "http://arxiv.org/abs/1409.3107v2"
+  },
+  {
+    "id": "1701.05599v1",
+    "title": "Energy-efficient Analog Sensing for Large-scale, High-density Persistent Wireless Monitoring",
+    "abstract": "The research challenge of current Wireless Sensor Networks~(WSNs) is to design energy-efficient, low-cost, high-accuracy, self-healing, and scalable systems for applications such as environmental monitoring. Traditional WSNs consist of low density, power-hungry digital motes that are expensive and cannot remain functional for long periods on a single charge. In order to address these challenges, a \\textit{dumb-sensing and smart-processing} architecture that splits sensing and computation capabilities among tiers is proposed. Tier-1 consists of dumb sensors that only sense and transmit, while the nodes in Tier-2 do all the smart processing on Tier-1 sensor data. A low-power and low-cost solution for Tier-1 sensors has been proposed using Analog Joint Source Channel Coding~(AJSCC). An analog circuit that realizes the rectangular type of AJSCC has been proposed and realized on a Printed Circuit Board for feasibility analysis. A prototype consisting of three Tier-1 sensors (sensing temperature and humidity) communicating to a Tier-2 Cluster Head has been demonstrated to verify the proposed approach. Results show that our framework is indeed feasible to support large scale high density and persistent WSN deployment.",
+    "authors": [
+      "Vidyasagar Sadhu",
+      "Xueyuan Zhao",
+      "Dario Pompili"
+    ],
+    "categories": [
+      "cs.NI"
+    ],
+    "published": "2017-01-19T21:07:56Z",
+    "url": "http://arxiv.org/abs/1701.05599v1"
+  },
+  {
+    "id": "1907.09769v2",
+    "title": "Federated Learning over Wireless Fading Channels",
+    "abstract": "We study federated machine learning at the wireless network edge, where limited power wireless devices, each with its own dataset, build a joint model with the help of a remote parameter server (PS). We consider a bandwidth-limited fading multiple access channel (MAC) from the wireless devices to the PS, and propose various techniques to implement distributed stochastic gradient descent (DSGD). We first propose a digital DSGD (D-DSGD) scheme, in which one device is selected opportunistically for transmission at each iteration based on the channel conditions; the scheduled device quantizes its gradient estimate to a finite number of bits imposed by the channel condition, and transmits these bits to the PS in a reliable manner. Next, motivated by the additive nature of the wireless MAC, we propose a novel analog communication scheme, referred to as the compressed analog DSGD (CA-DSGD), where the devices first sparsify their gradient estimates while accumulating error, and project the resultant sparse vector into a low-dimensional vector for bandwidth reduction. Numerical results show that D-DSGD outperforms other digital approaches in the literature; however, in general the proposed CA-DSGD algorithm converges faster than the D-DSGD scheme and other schemes in the literature, and reaches a higher level of accuracy. We have observed that the gap between the analog and digital schemes increases when the datasets of devices are not independent and identically distributed (i.i.d.). Furthermore, the performance of the CA-DSGD scheme is shown to be robust against imperfect channel state information (CSI) at the devices. Overall these results show clear advantages for the proposed analog over-the-air DSGD scheme, which suggests that learning and communication algorithms should be designed jointly to achieve the best end-to-end performance in machine learning applications at the wireless edge.",
+    "authors": [
+      "Mohammad Mohammadi Amiri",
+      "Deniz Gunduz"
+    ],
+    "categories": [
+      "cs.IT",
+      "cs.DC",
+      "cs.LG"
+    ],
+    "published": "2019-07-23T09:00:42Z",
+    "url": "http://arxiv.org/abs/1907.09769v2"
+  },
+  {
+    "id": "2311.15106v1",
+    "title": "Solving the Right Problem is Key for Translational NLP: A Case Study in UMLS Vocabulary Insertion",
+    "abstract": "As the immense opportunities enabled by large language models become more apparent, NLP systems will be increasingly expected to excel in real-world settings. However, in many instances, powerful models alone will not yield translational NLP solutions, especially if the formulated problem is not well aligned with the real-world task. In this work, we study the case of UMLS vocabulary insertion, an important real-world task in which hundreds of thousands of new terms, referred to as atoms, are added to the UMLS, one of the most comprehensive open-source biomedical knowledge bases. Previous work aimed to develop an automated NLP system to make this time-consuming, costly, and error-prone task more efficient. Nevertheless, practical progress in this direction has been difficult to achieve due to a problem formulation and evaluation gap between research output and the real-world task. In order to address this gap, we introduce a new formulation for UMLS vocabulary insertion which mirrors the real-world task, datasets which faithfully represent it and several strong baselines we developed through re-purposing existing solutions. Additionally, we propose an effective rule-enhanced biomedical language model which enables important new model behavior, outperforms all strong baselines and provides measurable qualitative improvements to editors who carry out the UVI task. We hope this case study provides insight into the considerable importance of problem formulation for the success of translational NLP solutions.",
+    "authors": [
+      "Bernal Jimenez Gutierrez",
+      "Yuqing Mao",
+      "Vinh Nguyen",
+      "Kin Wah Fung",
+      "Yu Su",
+      "Olivier Bodenreider"
+    ],
+    "categories": [
+      "cs.CL"
+    ],
+    "published": "2023-11-25T19:35:53Z",
+    "url": "http://arxiv.org/abs/2311.15106v1"
+  },
+  {
+    "id": "1912.01319v1",
+    "title": "AI-Assisted Low Information Latency Wireless Networking",
+    "abstract": "The 5G Phase-2 and beyond wireless systems will focus more on vertical applications such as autonomous driving and industrial Internet-of-things, many of which are categorized as ultra-Reliable Low-Latency Communications (uRLLC). In this article, an alternative view on uRLLC is presented, that information latency, which measures the distortion of information resulted from time lag of its acquisition process, is more relevant than conventional communication latency of uRLLC in wireless networked control systems. An AI-assisted Situationally-aware Multi-Agent Reinforcement learning framework for wireless neTworks (SMART) is presented to address the information latency optimization challenge. Case studies of typical applications in Autonomous Driving (AD) are demonstrated, i.e., dense platooning and intersection management, which show that SMART can effectively optimize information latency, and more importantly, information latency-optimized systems outperform conventional uRLLC-oriented systems significantly in terms of AD performance such as traffic efficiency, thus pointing out a new research and system design paradigm.",
+    "authors": [
+      "Zhiyuan Jiang",
+      "Siyu Fu",
+      "Sheng Zhou",
+      "Zhisheng Niu",
+      "Shunqing Zhang",
+      "Shugong Xu"
+    ],
+    "categories": [
+      "cs.IT",
+      "cs.NI",
+      "eess.SP"
+    ],
+    "published": "2019-12-03T11:46:42Z",
+    "url": "http://arxiv.org/abs/1912.01319v1"
+  },
+  {
+    "id": "1806.00696v3",
+    "title": "NLP-assisted software testing: A systematic mapping of the literature",
+    "abstract": "Context: To reduce manual effort of extracting test cases from natural-language requirements, many approaches based on Natural Language Processing (NLP) have been proposed in the literature. Given the large amount of approaches in this area, and since many practitioners are eager to utilize such techniques, it is important to synthesize and provide an overview of the state-of-the-art in this area. Objective: Our objective is to summarize the state-of-the-art in NLP-assisted software testing which could benefit practitioners to potentially utilize those NLP-based techniques. Moreover, this can benefit researchers in providing an overview of the research landscape. Method: To address the above need, we conducted a survey in the form of a systematic literature mapping (classification). After compiling an initial pool of 95 papers, we conducted a systematic voting, and our final pool included 67 technical papers. Results: This review paper provides an overview of the contribution types presented in the papers, types of NLP approaches used to assist software testing, types of required input requirements, and a review of tool support in this area. Some key results we have detected are: (1) only four of the 38 tools (11%) presented in the papers are available for download; (2) a larger ratio of the papers (30 of 67) provided a shallow exposure to the NLP aspects (almost no details). Conclusion: This paper would benefit both practitioners and researchers by serving as an \"index\" to the body of knowledge in this area. The results could help practitioners utilizing the existing NLP-based techniques; this in turn reduces the cost of test-case design and decreases the amount of human resources spent on test activities. After sharing this review with some of our industrial collaborators, initial insights show that this review can indeed be useful and beneficial to practitioners.",
+    "authors": [
+      "Vahid Garousi",
+      "Sara Bauer",
+      "Michael Felderer"
+    ],
+    "categories": [
+      "cs.SE",
+      "cs.CL"
+    ],
+    "published": "2018-06-02T20:00:44Z",
+    "url": "http://arxiv.org/abs/1806.00696v3"
+  },
+  {
+    "id": "1402.6441v2",
+    "title": "Collaborative Wireless Energy and Information Transfer in Interference Channel",
+    "abstract": "This paper studies the simultaneous wireless information and power transfer (SWIPT) in a multiuser wireless system, in which distributed transmitters send independent messages to their respective receivers, and at the same time cooperatively transmit wireless power to the receivers via energy beamforming. Accordingly, from the wireless information transmission (WIT) perspective, the system of interest can be modeled as the classic interference channel, while it also can be regarded as a distributed multiple-input multiple-output (MIMO) system for collaborative wireless energy transmission (WET). To enable both information decoding (ID) and energy harvesting (EH) in SWIPT, we adopt the low-complexity time switching operation at each receiver to switch between the ID and EH modes over scheduled time. Based on this hybrid model, we aim to characterize the achievable rate-energy (R-E) trade-offs in the multiuser SWIPT system under various transmitter-side collaboration schemes. Specifically, to facilitate the collaborative energy beamforming, we propose a new signal splitting scheme at the transmitters, where each transmit signal is generally composed of an information signal component and an energy signal component for WIT and WET, respectively. With this new scheme, first, we study the two-user SWIPT system and derive the optimal mode switching rule at the receivers and the corresponding transmit signal optimization to achieve various R-E trade-offs over the fading channel. We also compare the R-E performance of our proposed scheme with transmit energy beamforming and signal splitting against two existing schemes with partial or no cooperation of the transmitters, and show remarkable gains over these baseline schemes. Finally, the general case of SWIPT systems with more than two users is studied, for which we propose and compare two practical transmit collaboration schemes.",
+    "authors": [
+      "Seunghyun Lee",
+      "Liang Liu",
+      "Rui Zhang"
+    ],
+    "categories": [
+      "cs.IT"
+    ],
+    "published": "2014-02-26T07:09:00Z",
+    "url": "http://arxiv.org/abs/1402.6441v2"
+  },
+  {
+    "id": "1610.03527v2",
+    "title": "Cooperative Strategies for Wireless-Powered Communications: An Overview",
+    "abstract": "Radio frequency (RF) energy transfer and harvesting has been intensively studied recently as a promising approach to significantly extend the lifetime of energy-constrained wireless networks. This technique has a great potential to provide relatively stable and continuous RF energy to devices wirelessly; it thus opened a new research paradigm, termed wireless-powered communication (WPC), which has raised many new research opportunities with wide applications. Among these, the design and analysis of cooperative schemes towards efficient WPC have attracted tremendous research interests nowadays. This article provides an overview of various cooperative strategies for WPC, with particular emphasis on relaying protocols for wireless-powered cooperative communications, cooperative spectrum sharing schemes for cognitive wireless-powered networks, and cooperative jamming strategies towards wireless-powered secure communications. We also identify several interesting research directions in this area before concluding this article.",
+    "authors": [
+      "He Chen",
+      "Chao Zhai",
+      "Yonghui Li",
+      "Branka Vucetic"
+    ],
+    "categories": [
+      "cs.IT"
+    ],
+    "published": "2016-10-11T20:55:46Z",
+    "url": "http://arxiv.org/abs/1610.03527v2"
+  },
+  {
+    "id": "2312.11399v1",
+    "title": "News Signals: An NLP Library for Text and Time Series",
+    "abstract": "We present an open-source Python library for building and using datasets where inputs are clusters of textual data, and outputs are sequences of real values representing one or more time series signals. The news-signals library supports diverse data science and NLP problem settings related to the prediction of time series behaviour using textual data feeds. For example, in the news domain, inputs are document clusters corresponding to daily news articles about a particular entity, and targets are explicitly associated real-valued time series: the volume of news about a particular person or company, or the number of pageviews of specific Wikimedia pages. Despite many industry and research use cases for this class of problem settings, to the best of our knowledge, News Signals is the only open-source library designed specifically to facilitate data science and research settings with natural language inputs and time series targets. In addition to the core codebase for building and interacting with datasets, we also conduct a suite of experiments using several popular Machine Learning libraries, which are used to establish baselines for time series anomaly prediction using textual inputs.",
+    "authors": [
+      "Chris Hokamp",
+      "Demian Gholipour Ghalandari",
+      "Parsa Ghaffari"
+    ],
+    "categories": [
+      "cs.CL"
+    ],
+    "published": "2023-12-18T18:02:41Z",
+    "url": "http://arxiv.org/abs/2312.11399v1"
+  },
+  {
+    "id": "1501.06026v1",
+    "title": "Energy Harvesting Wireless Communications: A Review of Recent Advances",
+    "abstract": "This article summarizes recent contributions in the broad area of energy harvesting wireless communications. In particular, we provide the current state of the art for wireless networks composed of energy harvesting nodes, starting from the information-theoretic performance limits to transmission scheduling policies and resource allocation, medium access and networking issues. The emerging related area of energy transfer for self-sustaining energy harvesting wireless networks is considered in detail covering both energy cooperation aspects and simultaneous energy and information transfer. Various potential models with energy harvesting nodes at different network scales are reviewed as well as models for energy consumption at the nodes.",
+    "authors": [
+      "Sennur Ulukus",
+      "Aylin Yener",
+      "Elza Erkip",
+      "Osvaldo Simeone",
+      "Michele Zorzi",
+      "Pulkit Grover",
+      "Kaibin Huang"
+    ],
+    "categories": [
+      "cs.IT"
+    ],
+    "published": "2015-01-24T11:19:13Z",
+    "url": "http://arxiv.org/abs/1501.06026v1"
+  },
+  {
+    "id": "1909.07972v4",
+    "title": "A Joint Learning and Communications Framework for Federated Learning over Wireless Networks",
+    "abstract": "In this paper, the problem of training federated learning (FL) algorithms over a realistic wireless network is studied. In particular, in the considered model, wireless users execute an FL algorithm while training their local FL models using their own data and transmitting the trained local FL models to a base station (BS) that will generate a global FL model and send it back to the users. Since all training parameters are transmitted over wireless links, the quality of the training will be affected by wireless factors such as packet errors and the availability of wireless resources. Meanwhile, due to the limited wireless bandwidth, the BS must select an appropriate subset of users to execute the FL algorithm so as to build a global FL model accurately. This joint learning, wireless resource allocation, and user selection problem is formulated as an optimization problem whose goal is to minimize an FL loss function that captures the performance of the FL algorithm. To address this problem, a closed-form expression for the expected convergence rate of the FL algorithm is first derived to quantify the impact of wireless factors on FL. Then, based on the expected convergence rate of the FL algorithm, the optimal transmit power for each user is derived, under a given user selection and uplink resource block (RB) allocation scheme. Finally, the user selection and uplink RB allocation is optimized so as to minimize the FL loss function. Simulation results show that the proposed joint federated learning and communication framework can reduce the FL loss function value by up to 10% and 16%, respectively, compared to: 1) An optimal user selection algorithm with random resource allocation and 2) a standard FL algorithm with random user selection and resource allocation.",
+    "authors": [
+      "Mingzhe Chen",
+      "Zhaohui Yang",
+      "Walid Saad",
+      "Changchuan Yin",
+      "H. Vincent Poor",
+      "Shuguang Cui"
+    ],
+    "categories": [
+      "cs.NI",
+      "cs.LG",
+      "stat.ML"
+    ],
+    "published": "2019-09-17T02:38:21Z",
+    "url": "http://arxiv.org/abs/1909.07972v4"
+  },
+  {
+    "id": "2110.02472v1",
+    "title": "What is A Wireless UAV? A Design Blueprint for 6G Flying Wireless Nodes",
+    "abstract": "Wireless Unmanned Aerial Vehicles (UAVs) were introduced in the world of 4th generation networks (4G) as cellular users, and have attracted the interest of the wireless community ever since. In~5G, UAVs operate also as flying Base Stations providing service to ground users. They can also implement independent off-the-grid UAV networks. In~6G networks, wireless UAVs will connect ground users to in-orbit wireless infrastructure. As the design and prototyping of wireless UAVs are on the rise, the time is ripe for introducing a more precise definition of what is a wireless UAV. In doing so, we revise the major design challenges in the prototyping of wireless UAVs for future 6G spectrum research. We then introduce a new wireless UAV prototype that addresses these challenges. The design of our wireless UAV prototype will be made public and freely available to other researchers.",
+    "authors": [
+      "John Buczek",
+      "Lorenzo Bertizzolo",
+      "Stefano Basagni",
+      "Tommaso Melodia"
+    ],
+    "categories": [
+      "cs.NI",
+      "cs.RO"
+    ],
+    "published": "2021-10-06T03:07:34Z",
+    "url": "http://arxiv.org/abs/2110.02472v1"
+  },
+  {
+    "id": "1508.06366v2",
+    "title": "Wireless Powered Communication Networks: An Overview",
+    "abstract": "Wireless powered communication network (WPCN) is a new networking paradigm where the battery of wireless communication devices can be remotely replenished by means of microwave wireless power transfer (WPT) technology. WPCN eliminates the need of frequent manual battery replacement/recharging, and thus significantly improves the performance over conventional battery-powered communication networks in many aspects, such as higher throughput, longer device lifetime, and lower network operating cost. However, the design and future application of WPCN is essentially challenged by the low WPT efficiency over long distance and the complex nature of joint wireless information and power transfer within the same network. In this article, we provide an overview of the key networking structures and performance enhancing techniques to build an efficient WPCN. Besides, we point out new and challenging future research directions for WPCN.",
+    "authors": [
+      "Suzhi Bi",
+      "Yong Zeng",
+      "Rui Zhang"
+    ],
+    "categories": [
+      "cs.NI"
+    ],
+    "published": "2015-08-26T05:19:39Z",
+    "url": "http://arxiv.org/abs/1508.06366v2"
+  },
+  {
+    "id": "2211.08291v2",
+    "title": "Attacking and Defending Deep-Learning-Based Off-Device Wireless Positioning Systems",
+    "abstract": "Localization services for wireless devices play an increasingly important role in our daily lives and a plethora of emerging services and applications already rely on precise position information. Widely used on-device positioning methods, such as the global positioning system, enable accurate outdoor positioning and provide the users with full control over what services and applications are allowed to access their location information. In order to provide accurate positioning indoors or in cluttered urban scenarios without line-of-sight satellite connectivity, powerful off-device positioning systems, which process channel state information (CSI) measured at the infrastructure base stations or access points with deep neural networks, have emerged recently. Such off-device wireless positioning systems inherently link a user's data transmission with its localization, since accurate CSI measurements are necessary for reliable wireless communication -- this not only prevents the users from controlling who can access this information but also enables virtually everyone in the device's range to estimate its location, resulting in serious privacy and security concerns. We therefore propose on-device attacks against off-device wireless positioning systems in multi-antenna orthogonal frequency-division multiplexing systems while remaining standard compliant and minimizing the impact on quality-of-service, and we demonstrate their efficacy using real-world measured datasets for cellular outdoor and wireless LAN indoor scenarios. We also investigate defenses to counter such attack mechanisms, and we discuss the limitations and implications on protecting location privacy in existing and future wireless communication systems.",
+    "authors": [
+      "Pengzhi Huang",
+      "Emre G\u00f6n\u00fclta\u015f",
+      "Maximilian Arnold",
+      "K. Pavan Srinath",
+      "Jakob Hoydis",
+      "Christoph Studer"
+    ],
+    "categories": [
+      "eess.SP",
+      "cs.IT"
+    ],
+    "published": "2022-11-15T16:45:18Z",
+    "url": "http://arxiv.org/abs/2211.08291v2"
+  },
+  {
+    "id": "2302.04700v1",
+    "title": "Augmenting NLP data to counter Annotation Artifacts for NLI Tasks",
+    "abstract": "In this paper, we explore Annotation Artifacts - the phenomena wherein large pre-trained NLP models achieve high performance on benchmark datasets but do not actually \"solve\" the underlying task and instead rely on some dataset artifacts (same across train, validation, and test sets) to figure out the right answer. We explore this phenomenon on the well-known Natural Language Inference task by first using contrast and adversarial examples to understand limitations to the model's performance and show one of the biases arising from annotation artifacts (the way training data was constructed by the annotators). We then propose a data augmentation technique to fix this bias and measure its effectiveness.",
+    "authors": [
+      "Armaan Singh Bhullar"
+    ],
+    "categories": [
+      "cs.CL",
+      "cs.LG"
+    ],
+    "published": "2023-02-09T15:34:53Z",
+    "url": "http://arxiv.org/abs/2302.04700v1"
+  },
+  {
+    "id": "1512.06528v2",
+    "title": "Secrecy Wireless Information and Power Transfer: Challenges and Opportunities",
+    "abstract": "Wireless information and power transfer (WIPT) enables more sustainable and resilient communications owing to the fact that it avoids frequent battery charging and replacement. However, it also suffers from possible information interception due to the open nature of wireless channels. Compared to traditional secure communications, secrecy wireless information and power transfer (SWIPT) carries several distinct characteristics. On one hand, wireless power transfer may increase the vulnerability of eavesdropping, since a power receiver, as a potential eavesdropper, usually has a shorter access distance than an information receiver. On the other hand, wireless power transfer can be exploited to enhance wireless security. This article reviews the security issues in various SWIPT scenarios, with an emphasis on revealing the corresponding challenges and opportunities for implementing SWIPT. Furthermore, we provide a survey on a variety of physical layer security techniques to improve secrecy performance. In particular, we propose to use massive multiple-input multiple-output (MIMO) techniques to enhance power transfer efficiency and secure information transmission simultaneously. Finally, we discuss several potential research directions to further enhance the security in SWIPT systems.",
+    "authors": [
+      "Xiaoming Chen",
+      "Derrick Wing Kwan Ng",
+      "Hsiao-Hwa Chen"
+    ],
+    "categories": [
+      "cs.IT"
+    ],
+    "published": "2015-12-21T08:47:53Z",
+    "url": "http://arxiv.org/abs/1512.06528v2"
+  },
+  {
+    "id": "1807.08235v2",
+    "title": "Engineering Radio Map for Wireless Resource Management",
+    "abstract": "Radio map in general refers to the geographical signal power spectrum density, formed by the superposition of concurrent wireless transmissions, as a function of location, frequency and time. It contains rich and useful information regarding the spectral activities and propagation channels in wireless networks. Such information can be leveraged to not only improve the performance of existing wireless services (e.g., via proactive resource provisioning) but also enable new applications, such as wireless spectrum surveillance. However, practical implementation of radio maps in wireless communication is often difficult due to the heterogeneity of modern wireless networks and the sheer amount of wireless data to be collected, stored, and processed. In this article, we provide an overview on the state-of-the-art techniques for constructing radio maps as well as applying them to achieve efficient and secure resource management in wireless networks. Some key research challenges are highlighted to motivate future investigation.",
+    "authors": [
+      "Suzhi Bi",
+      "Jiangbin Lyu",
+      "Zhi Ding",
+      "Rui Zhang"
+    ],
+    "categories": [
+      "cs.IT"
+    ],
+    "published": "2018-07-22T04:54:43Z",
+    "url": "http://arxiv.org/abs/1807.08235v2"
+  },
+  {
+    "id": "1707.07067v1",
+    "title": "Multipath Multiplexing for Capacity Enhancement in SIMO Wireless Systems",
+    "abstract": "This paper proposes a novel and simple orthogonal faster than Nyquist (OFTN) data transmission and detection approach for a single input multiple output (SIMO) system. It is assumed that the signal having a bandwidth $B$ is transmitted through a wireless channel with $L$ multipath components. Under this assumption, the current paper provides a novel and simple OFTN transmission and symbol-by-symbol detection approach that exploits the multiplexing gain obtained by the multipath characteristic of wideband wireless channels. It is shown that the proposed design can achieve a higher transmission rate than the existing one (i.e., orthogonal frequency division multiplexing (OFDM)). Furthermore, the achievable rate gap between the proposed approach and that of the OFDM increases as the number of receiver antennas increases for a fixed value of $L$. This implies that the performance gain of the proposed approach can be very significant for a large-scale multi-antenna wireless system. The superiority of the proposed approach is shown theoretically and confirmed via numerical simulations. {Specifically, we have found {upper-bound average} rates of 15 bps/Hz and 28 bps/Hz with the OFDM and proposed approaches, respectively, in a Rayleigh fading channel with 32 receive antennas and signal to noise ratio (SNR) of 15.3 dB. The extension of the proposed approach for different system setups and associated research problems is also discussed.",
+    "authors": [
+      "Tadilo Endeshaw Bogale",
+      "Long Bao Le",
+      "Xianbin Wang",
+      "Luc Vandendorpe"
+    ],
+    "categories": [
+      "cs.IT"
+    ],
+    "published": "2017-07-21T23:17:25Z",
+    "url": "http://arxiv.org/abs/1707.07067v1"
+  },
+  {
+    "id": "2503.06078v1",
+    "title": "Biased Federated Learning under Wireless Heterogeneity",
+    "abstract": "Federated learning (FL) has emerged as a promising framework for distributed learning, enabling collaborative model training without sharing private data. Existing wireless FL works primarily adopt two communication strategies: (1) over-the-air (OTA) computation, which exploits wireless signal superposition for simultaneous gradient aggregation, and (2) digital communication, which allocates orthogonal resources for gradient uploads. Prior works on both schemes typically assume \\emph{homogeneous} wireless conditions (equal path loss across devices) to enforce zero-bias updates or permit uncontrolled bias, resulting in suboptimal performance and high-variance model updates in \\emph{heterogeneous} environments, where devices with poor channel conditions slow down convergence. This paper addresses FL over heterogeneous wireless networks by proposing novel OTA and digital FL updates that allow a structured, time-invariant model bias, thereby reducing variance in FL updates. We analyze their convergence under a unified framework and derive an upper bound on the model ``optimality error\", which explicitly quantifies the effect of bias and variance in terms of design parameters. Next, to optimize this trade-off, we study a non-convex optimization problem and develop a successive convex approximation (SCA)-based framework to jointly optimize the design parameters. We perform extensive numerical evaluations with several related design variants and state-of-the-art OTA and digital FL schemes. Our results confirm that minimizing the bias-variance trade-off while allowing a structured bias provides better FL convergence performance than existing schemes.",
+    "authors": [
+      "Muhammad Faraz Ul Abrar",
+      "Nicol\u00f2 Michelusi"
+    ],
+    "categories": [
+      "cs.LG",
+      "cs.IT",
+      "eess.SP"
+    ],
+    "published": "2025-03-08T05:55:14Z",
+    "url": "http://arxiv.org/abs/2503.06078v1"
+  },
+  {
+    "id": "1112.1158v1",
+    "title": "Wireless Communications and Networking Technologies for Smart Grid: Paradigms and Challenges",
+    "abstract": "Smart grid, regarded as the next generation power grid, uses two-way flows of electricity and information to create a widely distributed automated energy delivery network. In this work we present our vision on smart grid from the perspective of wireless communications and networking technologies. We present wireless communication and networking paradigms for four typical scenarios in the future smart grid and also point out the research challenges of the wireless communication and networking technologies used in smart grid",
+    "authors": [
+      "Xi Fang",
+      "Dejun Yang",
+      "Guoliang Xue"
+    ],
+    "categories": [
+      "cs.NI"
+    ],
+    "published": "2011-12-06T04:55:32Z",
+    "url": "http://arxiv.org/abs/1112.1158v1"
+  },
+  {
+    "id": "1509.09222v1",
+    "title": "On Jamming Against Wireless Networks",
+    "abstract": "In this paper, we study jamming attacks against wireless networks. Specifically, we consider a network of base stations (BS) or access points (AP) and investigate the impact of a fixed number of jammers that are randomly deployed according to a Binomial point process. We shed light on the network performance in terms of a) the outage probability and b) the error probability of a victim receiver in the downlink of this wireless network. We derive analytical expressions for both these metrics and discuss in detail how the jammer network must adapt to the various wireless network parameters in order to effectively attack the victim receivers. For instance, we will show that with only 1 jammer per BS/AP a) the outage probability of the wireless network can be increased from 1% (as seen in the non-jamming case) to 80% and b) when retransmissions are used, the jammers cause the effective network activity factor (and hence the interference among the BSs) to be doubled. Furthermore, we show that the behavior of the jammer network as a function of the BS/AP density is not obvious. In particular, an interesting concave-type behavior is seen which indicates that the number of jammers required to attack the wireless network must scale with the BS density only until a certain value beyond which it decreases. In the context of error probability of the victim receiver, we study whether or not some recent results related to jamming in the point-to-point link scenario can be extended to the case of jamming against wireless networks. Numerical results are presented to validate the theoretical inferences presented.",
+    "authors": [
+      "SaiDhiraj Amuru",
+      "Harpreet S. Dhillon",
+      "R. Michael Buehrer"
+    ],
+    "categories": [
+      "cs.IT",
+      "cs.NI"
+    ],
+    "published": "2015-09-30T15:29:49Z",
+    "url": "http://arxiv.org/abs/1509.09222v1"
+  },
+  {
+    "id": "2504.10357v2",
+    "title": "The Communication and Computation Trade-off in Wireless Semantic Communications",
+    "abstract": "Semantic communications have emerged as a crucial research direction for future wireless communication networks. However, as wireless systems become increasingly complex, the demands for computation and communication resources in semantic communications continue to grow rapidly. This paper investigates the trade-off between computation and communication in wireless semantic communications, taking into consideration transmission task delay and performance constraints within the semantic communication framework. We propose a novel tradeoff metric to analyze the balance between computation and communication in semantic transmissions and employ the deep reinforcement learning (DRL) algorithm to minimize this metric, thereby reducing the cost associated with balancing computation and communication. Through simulations, we analyze the tradeoff between computation and communication and demonstrate the effectiveness of optimizing this trade-off metric.",
+    "authors": [
+      "Xuyang Chen",
+      "Chong Huang",
+      "Gaojie Chen",
+      "Daquan Feng",
+      "Pei Xiao"
+    ],
+    "categories": [
+      "eess.SP"
+    ],
+    "published": "2025-04-14T16:06:20Z",
+    "url": "http://arxiv.org/abs/2504.10357v2"
+  },
+  {
+    "id": "2005.08510v4",
+    "title": "Improving Learning Efficiency for Wireless Resource Allocation with Symmetric Prior",
+    "abstract": "Improving learning efficiency is paramount for learning resource allocation with deep neural networks (DNNs) in wireless communications over highly dynamic environments. Incorporating domain knowledge into learning is a promising way of dealing with this issue, which is an emerging topic in the wireless community. In this article, we first briefly summarize two classes of approaches to using domain knowledge: introducing mathematical models or prior knowledge to deep learning. Then, we consider a kind of symmetric prior, permutation equivariance, which widely exists in wireless tasks. To explain how such a generic prior is harnessed to improve learning efficiency, we resort to ranking, which jointly sorts the input and output of a DNN. We use power allocation among subcarriers, probabilistic content caching, and interference coordination to illustrate the improvement of learning efficiency by exploiting the property. From the case study, we find that the required training samples to achieve given system performance decreases with the number of subcarriers or contents, owing to an interesting phenomenon: \"sample hardening\". Simulation results show that the training samples, the free parameters in DNNs and the training time can be reduced dramatically by harnessing the prior knowledge. The samples required to train a DNN after ranking can be reduced by $15 \\sim 2,400$ folds to achieve the same system performance as the counterpart without using prior.",
+    "authors": [
+      "Chengjian Sun",
+      "Jiajun Wu",
+      "Chenyang Yang"
+    ],
+    "categories": [
+      "eess.SP",
+      "cs.LG"
+    ],
+    "published": "2020-05-18T07:57:34Z",
+    "url": "http://arxiv.org/abs/2005.08510v4"
+  },
+  {
+    "id": "2005.14299v1",
+    "title": "What is SemEval evaluating? A Systematic Analysis of Evaluation Campaigns in NLP",
+    "abstract": "SemEval is the primary venue in the NLP community for the proposal of new challenges and for the systematic empirical evaluation of NLP systems. This paper provides a systematic quantitative analysis of SemEval aiming to evidence the patterns of the contributions behind SemEval. By understanding the distribution of task types, metrics, architectures, participation and citations over time we aim to answer the question on what is being evaluated by SemEval.",
+    "authors": [
+      "Oskar Wysocki",
+      "Malina Florea",
+      "Andre Freitas"
+    ],
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "published": "2020-05-28T21:17:43Z",
+    "url": "http://arxiv.org/abs/2005.14299v1"
+  },
+  {
+    "id": "1505.04220v1",
+    "title": "Context-Aware Small Cell Networks: How Social Metrics Improve Wireless Resource Allocation",
+    "abstract": "In this paper, a novel approach for optimizing and managing resource allocation in wireless small cell networks (SCNs) with device-to-device (D2D) communication is proposed. The proposed approach allows to jointly exploit both the wireless and social context of wireless users for optimizing the overall allocation of resources and improving traffic offload in SCNs. This context-aware resource allocation problem is formulated as a matching game in which user equipments (UEs) and resource blocks (RBs) rank one another, based on utility functions that capture both wireless and social metrics. Due to social interrelations, this game is shown to belong to a class of matching games with peer effects. To solve this game, a novel, selforganizing algorithm is proposed, using which UEs and RBs can interact to decide on their desired allocation. The proposed algorithm is then proven to converge to a two-sided stable matching between UEs and RBs. The properties of the resulting stable outcome are then studied and assessed. Simulation results using real social data show that clustering of socially connected users allows to offload a substantially larger amount of traffic than the conventional context-unaware approach. These results show that exploiting social context has high practical relevance in saving resources on the wireless links and on the backhaul.",
+    "authors": [
+      "Omid Semiari",
+      "Walid Saad",
+      "Stefan Valentin",
+      "Mehdi Bennis",
+      "H. Vincent Poor"
+    ],
+    "categories": [
+      "cs.IT",
+      "cs.GT"
+    ],
+    "published": "2015-05-15T23:36:03Z",
+    "url": "http://arxiv.org/abs/1505.04220v1"
+  },
+  {
+    "id": "1501.00683v1",
+    "title": "Performance Analysis of Simultaneous Wireless Information and Power Transfer with Ambient RF Energy Harvesting",
+    "abstract": "The advance in RF energy transfer and harvesting technique over the past decade has enabled wireless energy replenishment for electronic devices, which is deemed as a promising alternative to address the energy bottleneck of conventional battery-powered devices. In this paper, by using a stochastic geometry approach, we aim to analyze the performance of an RF-powered wireless sensor in a downlink simultaneous wireless information and power transfer (SWIPT) system with ambient RF transmitters. Specifically, we consider the point-to-point downlink SWIPT transmission from an access point to a wireless sensor in a network, where ambient RF transmitters are distributed as a Ginibre ?$\u03b1$-determinantal point process (DPP), which becomes the Poisson point process when $\u03b1$? approaches zero. In the considered network, we focus on analyzing the performance of a sensor equipped with the power-splitting architecture. Under this architecture, we characterize the expected RF energy harvesting rate of the sensor. Moreover, we derive the upper bound of both power and transmission outage probabilities. Numerical results show that our upper bounds are accurate for different value of ?$\u03b1$.",
+    "authors": [
+      "Xiao Lu",
+      "Ian Flint",
+      "Dusit Niyato",
+      "Nicolas Privault",
+      "Ping Wang"
+    ],
+    "categories": [
+      "cs.IT"
+    ],
+    "published": "2015-01-04T15:06:50Z",
+    "url": "http://arxiv.org/abs/1501.00683v1"
+  },
+  {
+    "id": "1505.06530v2",
+    "title": "Placement Optimization of Energy and Information Access Points in Wireless Powered Communication Networks",
+    "abstract": "The applications of wireless power transfer technology to wireless communications can help build a wireless powered communication network (WPCN) with more reliable and sustainable power supply compared to the conventional battery-powered network. However, due to the fundamental differences in wireless information and power transmissions, many important aspects of conventional battery-powered wireless communication networks need to be redesigned for efficient operations of WPCNs. In this paper, we study the placement optimization of energy and information access points in WPCNs, where the wireless devices (WDs) harvest the radio frequency energy transferred by dedicated energy nodes (ENs) in the downlink, and use the harvested energy to transmit data to information access points (APs) in the uplink. In particular, we are interested in minimizing the network deployment cost with minimum number of ENs and APs by optimizing their locations, while satisfying the energy harvesting and communication performance requirements of the WDs. Specifically, we first study the minimum-cost placement problem when the ENs and APs are separately located, where an alternating optimization method is proposed to jointly optimize the locations of ENs and APs. Then, we study the placement optimization when each pair of EN and AP are co-located and integrated as a hybrid access point, and propose an efficient algorithm to solve this problem. Simulation results show that the proposed methods can effectively reduce the network deployment cost and yet guarantee the given performance requirements, which is a key consideration in the future applications of WPCNs.",
+    "authors": [
+      "Suzhi Bi",
+      "Rui Zhang"
+    ],
+    "categories": [
+      "cs.NI"
+    ],
+    "published": "2015-05-25T03:22:26Z",
+    "url": "http://arxiv.org/abs/1505.06530v2"
+  },
+  {
+    "id": "1910.12678v5",
+    "title": "Massive Access for Future Wireless Communication Systems",
+    "abstract": "Multiple access technology played an important role in wireless communication in the last decades: it increases the capacity of the channel and allows different users to access the system simultaneously. However, the conventional multiple access technology, as originally designed for current human-centric wireless networks, is not scalable for future machine-centric wireless networks.   Massive access (studied in the literature under such names as massive-device multiple access, unsourced massive random access, massive connectivity, massive machine-type communication, and many-access channels) exhibits a clean break with current networks by potentially supporting millions of devices in each cellular network. The tremendous growth in the number of connected devices requires a fundamental rethinking of the conventional multiple access technologies in favor of new schemes suited for massive random access. Among the many new challenges arising in this setting, the most relevant are: the fundamental limits of communication from a massive number of bursty devices transmitting simultaneously with short packets, the design of low complexity and energy-efficient massive access coding and communication schemes, efficient methods for the detection of a relatively small number of active users among a large number of potential user devices with sporadic transmission pattern, and the integration of massive access with massive MIMO and other important wireless communication technologies. This paper presents an overview of the concept of massive access wireless communication and of the contemporary research on this important topic.",
+    "authors": [
+      "Yongpeng Wu",
+      "Xiqi Gao",
+      "Shidong Zhou",
+      "Wei Yang",
+      "Yury Polyanskiy",
+      "Giuseppe Caire"
+    ],
+    "categories": [
+      "cs.IT"
+    ],
+    "published": "2019-10-28T13:49:51Z",
+    "url": "http://arxiv.org/abs/1910.12678v5"
+  },
+  {
+    "id": "2402.16977v2",
+    "title": "Dealing with Data for RE: Mitigating Challenges while using NLP and Generative AI",
+    "abstract": "Across the dynamic business landscape today, enterprises face an ever-increasing range of challenges. These include the constantly evolving regulatory environment, the growing demand for personalization within software applications, and the heightened emphasis on governance. In response to these multifaceted demands, large enterprises have been adopting automation that spans from the optimization of core business processes to the enhancement of customer experiences. Indeed, Artificial Intelligence (AI) has emerged as a pivotal element of modern software systems. In this context, data plays an indispensable role. AI-centric software systems based on supervised learning and operating at an industrial scale require large volumes of training data to perform effectively. Moreover, the incorporation of generative AI has led to a growing demand for adequate evaluation benchmarks. Our experience in this field has revealed that the requirement for large datasets for training and evaluation introduces a host of intricate challenges. This book chapter explores the evolving landscape of Software Engineering (SE) in general, and Requirements Engineering (RE) in particular, in this era marked by AI integration. We discuss challenges that arise while integrating Natural Language Processing (NLP) and generative AI into enterprise-critical software systems. The chapter provides practical insights, solutions, and examples to equip readers with the knowledge and tools necessary for effectively building solutions with NLP at their cores. We also reflect on how these text data-centric tasks sit together with the traditional RE process. We also highlight new RE tasks that may be necessary for handling the increasingly important text data-centricity involved in developing software systems.",
+    "authors": [
+      "Smita Ghaisas",
+      "Anmol Singhal"
+    ],
+    "categories": [
+      "cs.SE",
+      "cs.CL"
+    ],
+    "published": "2024-02-26T19:19:47Z",
+    "url": "http://arxiv.org/abs/2402.16977v2"
+  },
+  {
+    "id": "2005.02270v1",
+    "title": "Hacking the Waveform: Generalized Wireless Adversarial Deep Learning",
+    "abstract": "This paper advances the state of the art by proposing the first comprehensive analysis and experimental evaluation of adversarial learning attacks to wireless deep learning systems. We postulate a series of adversarial attacks, and formulate a Generalized Wireless Adversarial Machine Learning Problem (GWAP) where we analyze the combined effect of the wireless channel and the adversarial waveform on the efficacy of the attacks. We propose a new neural network architecture called FIRNet, which can be trained to \"hack\" a classifier based only on its output. We extensively evaluate the performance on (i) a 1,000-device radio fingerprinting dataset, and (ii) a 24-class modulation dataset. Results obtained with several channel conditions show that our algorithms can decrease the classifier accuracy up to 3x. We also experimentally evaluate FIRNet on a radio testbed, and show that our data-driven blackbox approach can confuse the classifier up to 97% while keeping the waveform distortion to a minimum.",
+    "authors": [
+      "Francesco Restuccia",
+      "Salvatore D'Oro",
+      "Amani Al-Shawabka",
+      "Bruno Costa Rendon",
+      "Kaushik Chowdhury",
+      "Stratis Ioannidis",
+      "Tommaso Melodia"
+    ],
+    "categories": [
+      "cs.NI",
+      "eess.SP"
+    ],
+    "published": "2020-05-05T15:05:41Z",
+    "url": "http://arxiv.org/abs/2005.02270v1"
+  },
+  {
+    "id": "2105.01052v1",
+    "title": "Applied Language Technology: NLP for the Humanities",
+    "abstract": "This contribution describes a two-course module that seeks to provide humanities majors with a basic understanding of language technology and its applications using Python. The learning materials consist of interactive Jupyter Notebooks and accompanying YouTube videos, which are openly available with a Creative Commons licence.",
+    "authors": [
+      "Tuomo Hiippala"
+    ],
+    "categories": [
+      "cs.CL"
+    ],
+    "published": "2021-05-03T17:51:17Z",
+    "url": "http://arxiv.org/abs/2105.01052v1"
+  },
+  {
+    "id": "2201.01113v2",
+    "title": "Noisy Sensor Scheduling in Wireless Networked Control Systems: Freshness or Precision",
+    "abstract": "In linear wireless networked control systems whose control is based on the system state's noisy and delayed observations, an accurate functional relationship is derived between the estimation error and the observations' freshness and precision. The proposed functional relationship is then applied to formulate and solve the problem of scheduling among different wireless links from multiple noisy sensors, where a sliding window algorithm is further proposed. The algorithm's simulation results show significant performance gain over existing policies, even in scenarios that require high freshness or precision of observations.",
+    "authors": [
+      "He Ma",
+      "Shidong Zhou"
+    ],
+    "categories": [
+      "cs.IT"
+    ],
+    "published": "2022-01-04T12:49:33Z",
+    "url": "http://arxiv.org/abs/2201.01113v2"
+  },
+  {
+    "id": "1510.05205v1",
+    "title": "Asymptotic Scaling Laws of Wireless Adhoc Network with Physical Layer Caching",
+    "abstract": "We propose a physical layer (PHY) caching scheme for wireless adhoc networks. The PHY caching exploits cache-assisted multihop gain and cache-induced dual-layer CoMP gain, which substantially improves the throughput of wireless adhoc networks. In particular, the PHY caching scheme contains a novel PHY transmission mode called the cache-induced dual-layer CoMP which can support homogeneous opportunistic CoMP in the wireless adhoc network. Compared with traditional per-node throughput scaling results of \u0398\\left(1/\\sqrt{N}\\right), we can achieve O(1) per node throughput for a cached wireless adhoc network with N nodes. Moreover, we analyze the throughput of the PHY caching scheme for regular wireless adhoc networks and study the impact of various system parameters on the PHY caching gain.",
+    "authors": [
+      "An Liu",
+      "Vincent Lau"
+    ],
+    "categories": [
+      "cs.IT",
+      "cs.NI"
+    ],
+    "published": "2015-10-18T07:39:49Z",
+    "url": "http://arxiv.org/abs/1510.05205v1"
+  },
+  {
+    "id": "2302.05151v1",
+    "title": "Binomial Line Cox Processes: Statistical Characterization and Applications in Wireless Network Analysis",
+    "abstract": "The current analysis of wireless networks whose transceivers are confined to streets is largely based on Poissonian models, such as Poisson line processes and Poisson line Cox processes. We demonstrate important scenarios where a model with a finite and deterministic number of streets, termed binomial line process, is more accurate. We characterize the statistical properties of the BLP and the corresponding binomial line Cox process and apply them to analyze the performance of a network whose access points are deployed along the streets of a city. Such a deployment scenario will be typical for 5G and future wireless networks. In order to obtain a fine-grained insight into the network performance, we derive the meta distribution of the signal-to-interference and noise ratio. Accordingly, we investigate the mean local delay in transmission and the density of successful transmission. These metrics, respectively, characterize the latency and coverage performance of the network and are key performance indicators of next-generation wireless systems.",
+    "authors": [
+      "Mohammad Taha Shah",
+      "Gourab Ghatak",
+      "Souradip Sanyal",
+      "Martin Haenggi"
+    ],
+    "categories": [
+      "cs.IT"
+    ],
+    "published": "2023-02-10T10:14:41Z",
+    "url": "http://arxiv.org/abs/2302.05151v1"
+  },
+  {
+    "id": "1805.12308v1",
+    "title": "Stackelberg Game Approaches for Anti-jamming Defence in Wireless Networks",
+    "abstract": "This article investigates the anti-jamming communications problem in wireless networks from a Stackelberg game perspective. By exploring and analyzing the inherent characteristics of the anti-jamming problem, we present and discuss some technical challenges and fundamental requirements to address them. To be specific, the adversarial characteristic, incomplete information constraints, dynamics, uncertainty, dense deployment, and heterogeneous feature bring technical challenges to anti-jamming communications in wireless networks. Then, for the purpose of improving system performance, four requirements for anti-jamming communications are presented and discussed. Following the advantages of the Stackelberg game model in anti-jamming field, we formulate an anti-jamming decision-making framework based on the Stackelberg game for anti-jamming defence in wireless networks. Moreover, two preliminary case studies are presented and discussed for better understanding of the anti-jamming Stackelberg game problem. Finally, some future research directions are also provided.",
+    "authors": [
+      "Luliang Jia",
+      "Yuhua Xu",
+      "Youming Sun",
+      "Shuo Feng",
+      "Alagan Anpalagan"
+    ],
+    "categories": [
+      "cs.GT",
+      "cs.NI"
+    ],
+    "published": "2018-05-31T03:28:57Z",
+    "url": "http://arxiv.org/abs/1805.12308v1"
+  },
+  {
+    "id": "1008.0053v2",
+    "title": "Achieving the Scaling Law of SNR-Monitoring in Dynamic Wireless Networks",
+    "abstract": "The characteristics of wireless communication channels may vary with time due to fading, environmental changes and movement of mobile wireless devices. Tracking and estimating channel gains of wireless channels is therefore a fundamentally important element of many wireless communication systems. In particular, the receivers in many wireless networks need to estimate the channel gains by means of a training sequence. This paper studies the scaling law (on the network size) of the overhead for channel gain monitoring in wireless network. We first investigate the scenario in which a receiver needs to track the channel gains with respect to multiple transmitters. To be concrete, suppose that there are n transmitters, and that in the current round of channel-gain estimation, no more than k channels suffer significant variations since the last round. We proves that \"\u0398(k\\log((n+1)/k)) time slots\" is the minimum number of time slots needed to catch up with the k varied channels. At the same time, we propose a novel channel-gain monitoring scheme named ADMOT to achieve the overhead lower-bound. ADMOT leverages recent advances in compressive sensing in signal processing and interference processing in wireless communication, to enable the receiver to estimate all n channels in a reliable and computationally efficient manner within O(k\\log((n+1)/k)) time slots. To our best knowledge, all previous channel-tracking schemes require \u0398(n) time slots regardless of k. Note that based on above results for single receiver scenario, the scaling law of general setting is achieved in which there are multiple transmitters, relay nodes and receivers.",
+    "authors": [
+      "Hongyi Yao",
+      "Xiaohang Li",
+      "Soung Chang Liew"
+    ],
+    "categories": [
+      "cs.NI"
+    ],
+    "published": "2010-07-31T05:43:19Z",
+    "url": "http://arxiv.org/abs/1008.0053v2"
+  },
+  {
+    "id": "2503.04599v1",
+    "title": "Power-Efficient Deceptive Wireless Beamforming Against Eavesdroppers",
+    "abstract": "Eavesdroppers of wireless signals want to infer as much as possible regarding the transmitter (Tx). Popular methods to minimize information leakage to the eavesdropper include covert communication, directional modulation, and beamforming with nulling. In this paper we do not attempt to prevent information leakage to the eavesdropper like the previous methods. Instead we propose to beamform the wireless signal at the Tx in such a way that it incorporates deceptive information. The beamformed orthogonal frequency division multiplexing (OFDM) signal includes a deceptive value for the Doppler (velocity) and range of the Tx. To design the optimal baseband waveform with these characteristics, we define and solve an optimization problem for power-efficient deceptive wireless beamforming (DWB). The relaxed convex Quadratic Program (QP) is solved using a heuristic algorithm. Our simulation results indicate that our DWB scheme can successfully inject deceptive information with low power consumption, while preserving the shape of the created beam.",
+    "authors": [
+      "Georgios Chrysanidis",
+      "Antonios Argyriou",
+      "Le-Nam Tran",
+      "Yanming Zhang",
+      "Yanwei Liu"
+    ],
+    "categories": [
+      "eess.SP"
+    ],
+    "published": "2025-03-06T16:42:10Z",
+    "url": "http://arxiv.org/abs/2503.04599v1"
+  },
+  {
+    "id": "2407.10986v2",
+    "title": "Integrating Base Station with Intelligent Surface for 6G Wireless Networks: Architectures, Design Issues, and Future Directions",
+    "abstract": "Intelligent surface (IS) is envisioned as a promising technology for the sixth-generation (6G) wireless networks, which can effectively reconfigure the wireless propagation environment via dynamically controllable signal reflection/transmission. In particular, integrating passive intelligent surface (IS) into the base station (BS) is a novel solution to enhance the wireless network throughput and coverage both cost-effectively and energyefficiently. In this article, we provide an overview of IS-integrated BSs for wireless networks, including their motivations, practical architectures, and main design issues. Moreover, numerical results are presented to compare the performance of different IS-integrated BS architectures as well as the conventional BS without IS. Finally, promising directions are pointed out to stimulate future research on IS-BS/terminal integration in wireless networks.",
+    "authors": [
+      "Yuwei Huang",
+      "Lipeng Zhu",
+      "Rui Zhang"
+    ],
+    "categories": [
+      "eess.SP",
+      "cs.NI"
+    ],
+    "published": "2024-06-21T07:28:06Z",
+    "url": "http://arxiv.org/abs/2407.10986v2"
+  }
+]

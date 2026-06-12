@@ -1,0 +1,145 @@
+{
+  "query": "document classification BERT",
+  "top_k": 5,
+  "relevant_doc_ids": [],
+  "retrievers": {
+    "TF-IDF": {
+      "metrics": {
+        "P@5": 0.0,
+        "R@5": 0.0,
+        "F1@5": 0.0,
+        "AP": 0.0,
+        "NDCG@5": 0.0
+      },
+      "results": [
+        {
+          "rank": 1,
+          "doc_id": 14,
+          "score": 0.146463,
+          "paper_id": "2309.05113v1",
+          "title": "Personalized Search Via Neural Contextual Semantic Relevance Ranking"
+        },
+        {
+          "rank": 2,
+          "doc_id": 159,
+          "score": 0.123057,
+          "paper_id": "1807.09842v1",
+          "title": "Understanding and representing the semantics of large structured documents"
+        },
+        {
+          "rank": 3,
+          "doc_id": 58,
+          "score": 0.116607,
+          "paper_id": "1502.04348v1",
+          "title": "Semantic Modeling of Analytic-based Relationships with Direct Qualification"
+        },
+        {
+          "rank": 4,
+          "doc_id": 101,
+          "score": 0.105585,
+          "paper_id": "2302.07142v2",
+          "title": "Semantic Importance-Aware Communications Using Pre-trained Language Models"
+        },
+        {
+          "rank": 5,
+          "doc_id": 192,
+          "score": 0.094237,
+          "paper_id": "2406.09320v2",
+          "title": "Khmer Semantic Search Engine (KSE): Digital Information Access and Document Retrieval"
+        }
+      ]
+    },
+    "BM25": {
+      "metrics": {
+        "P@5": 0.0,
+        "R@5": 0.0,
+        "F1@5": 0.0,
+        "AP": 0.0,
+        "NDCG@5": 0.0
+      },
+      "results": [
+        {
+          "rank": 1,
+          "doc_id": 14,
+          "score": 5.837866,
+          "paper_id": "2309.05113v1",
+          "title": "Personalized Search Via Neural Contextual Semantic Relevance Ranking"
+        },
+        {
+          "rank": 2,
+          "doc_id": 58,
+          "score": 5.677469,
+          "paper_id": "1502.04348v1",
+          "title": "Semantic Modeling of Analytic-based Relationships with Direct Qualification"
+        },
+        {
+          "rank": 3,
+          "doc_id": 159,
+          "score": 5.664499,
+          "paper_id": "1807.09842v1",
+          "title": "Understanding and representing the semantics of large structured documents"
+        },
+        {
+          "rank": 4,
+          "doc_id": 101,
+          "score": 5.383781,
+          "paper_id": "2302.07142v2",
+          "title": "Semantic Importance-Aware Communications Using Pre-trained Language Models"
+        },
+        {
+          "rank": 5,
+          "doc_id": 192,
+          "score": 4.826547,
+          "paper_id": "2406.09320v2",
+          "title": "Khmer Semantic Search Engine (KSE): Digital Information Access and Document Retrieval"
+        }
+      ]
+    },
+    "Hybrid (alpha=0.6)": {
+      "metrics": {
+        "P@5": 0.0,
+        "R@5": 0.0,
+        "F1@5": 0.0,
+        "AP": 0.0,
+        "NDCG@5": 0.0
+      },
+      "results": [
+        {
+          "rank": 1,
+          "doc_id": 14,
+          "score": 1.0,
+          "paper_id": "2309.05113v1",
+          "title": "Personalized Search Via Neural Contextual Semantic Relevance Ranking"
+        },
+        {
+          "rank": 2,
+          "doc_id": 159,
+          "score": 0.899251,
+          "paper_id": "1807.09842v1",
+          "title": "Understanding and representing the semantics of large structured documents"
+        },
+        {
+          "rank": 3,
+          "doc_id": 58,
+          "score": 0.880342,
+          "paper_id": "1502.04348v1",
+          "title": "Semantic Modeling of Analytic-based Relationships with Direct Qualification"
+        },
+        {
+          "rank": 4,
+          "doc_id": 101,
+          "score": 0.801987,
+          "paper_id": "2302.07142v2",
+          "title": "Semantic Importance-Aware Communications Using Pre-trained Language Models"
+        },
+        {
+          "rank": 5,
+          "doc_id": 192,
+          "score": 0.684163,
+          "paper_id": "2406.09320v2",
+          "title": "Khmer Semantic Search Engine (KSE): Digital Information Access and Document Retrieval"
+        }
+      ]
+    }
+  }
+}

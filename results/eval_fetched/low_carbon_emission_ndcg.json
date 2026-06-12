@@ -1,0 +1,22 @@
+{
+  "source_file": "data\\low_carbon_emission\\papers.json",
+  "query": "low_carbon_emission",
+  "k": 5,
+  "relevance_array": [
+    0,
+    0
+  ],
+  "ndcg_score": 0,
+  "top_papers": [
+    {
+      "rank": 1,
+      "title": "Toxicity of Carbon Nanomaterials",
+      "relevance": 0
+    },
+    {
+      "rank": 2,
+      "title": "Encapsulating C59N azafullerene derivatives inside single-wall carbon nanotubes",
+      "relevance": 0
+    }
+  ]
+}

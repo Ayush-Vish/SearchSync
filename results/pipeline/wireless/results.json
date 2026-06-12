@@ -1,0 +1,40 @@
+{
+  "fetch_query": "semantic search attention",
+  "search_query": "wireless",
+  "k": 5,
+  "ndcg": 1.0,
+  "relevances": [
+    2,
+    1,
+    0,
+    0,
+    0
+  ],
+  "results": [
+    {
+      "title": "Semantic-based Detection of Segment Outliers and Unusual Events for Wireless Sensor Networks",
+      "score": 0.7667463062898683,
+      "rel": 2
+    },
+    {
+      "title": "Semantic Communications Based on Adaptive Generative Models and Information Bottleneck",
+      "score": 0.5,
+      "rel": 1
+    },
+    {
+      "title": "Conversational Search for Learning Technologies",
+      "score": 0.34859694787785467,
+      "rel": 0
+    },
+    {
+      "title": "Partial Connection Based on Channel Attention for Differentiable Neural Architecture Search",
+      "score": 0.34116978345647375,
+      "rel": 0
+    },
+    {
+      "title": "Semantic Communications with Discrete-time Analog Transmission: A PAPR Perspective",
+      "score": 0.3386847057470082,
+      "rel": 0
+    }
+  ]
+}

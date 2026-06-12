@@ -1,0 +1,163 @@
+{
+  "query": "contrastive learning representations",
+  "top_k": 5,
+  "relevant_doc_ids": [
+    14,
+    21,
+    24,
+    39,
+    49,
+    64,
+    74,
+    80,
+    84,
+    90,
+    121,
+    126,
+    128,
+    154,
+    171,
+    189,
+    195
+  ],
+  "retrievers": {
+    "TF-IDF": {
+      "metrics": {
+        "P@5": 1.0,
+        "R@5": 0.2941,
+        "F1@5": 0.4545,
+        "AP": 0.2941,
+        "NDCG@5": 1.0
+      },
+      "results": [
+        {
+          "rank": 1,
+          "doc_id": 80,
+          "score": 0.214029,
+          "paper_id": "2102.06191v3",
+          "title": "Unsupervised Semantic Segmentation by Contrasting Object Mask Proposals"
+        },
+        {
+          "rank": 2,
+          "doc_id": 84,
+          "score": 0.130798,
+          "paper_id": "2510.13827v2",
+          "title": "Bridging the Semantic Gap: Contrastive Rewards for Multilingual Text-to-SQL with GRPO"
+        },
+        {
+          "rank": 3,
+          "doc_id": 195,
+          "score": 0.121354,
+          "paper_id": "2501.07365v3",
+          "title": "Multimodal semantic retrieval for product search"
+        },
+        {
+          "rank": 4,
+          "doc_id": 49,
+          "score": 0.109001,
+          "paper_id": "2411.09702v1",
+          "title": "On the Surprising Effectiveness of Attention Transfer for Vision Transformers"
+        },
+        {
+          "rank": 5,
+          "doc_id": 21,
+          "score": 0.098551,
+          "paper_id": "2404.05163v1",
+          "title": "Semantic Flow: Learning Semantic Field of Dynamic Scenes from Monocular Videos"
+        }
+      ]
+    },
+    "BM25": {
+      "metrics": {
+        "P@5": 1.0,
+        "R@5": 0.2941,
+        "F1@5": 0.4545,
+        "AP": 0.2941,
+        "NDCG@5": 1.0
+      },
+      "results": [
+        {
+          "rank": 1,
+          "doc_id": 80,
+          "score": 9.008316,
+          "paper_id": "2102.06191v3",
+          "title": "Unsupervised Semantic Segmentation by Contrasting Object Mask Proposals"
+        },
+        {
+          "rank": 2,
+          "doc_id": 84,
+          "score": 6.170071,
+          "paper_id": "2510.13827v2",
+          "title": "Bridging the Semantic Gap: Contrastive Rewards for Multilingual Text-to-SQL with GRPO"
+        },
+        {
+          "rank": 3,
+          "doc_id": 195,
+          "score": 5.646595,
+          "paper_id": "2501.07365v3",
+          "title": "Multimodal semantic retrieval for product search"
+        },
+        {
+          "rank": 4,
+          "doc_id": 49,
+          "score": 5.107254,
+          "paper_id": "2411.09702v1",
+          "title": "On the Surprising Effectiveness of Attention Transfer for Vision Transformers"
+        },
+        {
+          "rank": 5,
+          "doc_id": 21,
+          "score": 4.849928,
+          "paper_id": "2404.05163v1",
+          "title": "Semantic Flow: Learning Semantic Field of Dynamic Scenes from Monocular Videos"
+        }
+      ]
+    },
+    "Hybrid (alpha=0.6)": {
+      "metrics": {
+        "P@5": 1.0,
+        "R@5": 0.2941,
+        "F1@5": 0.4545,
+        "AP": 0.2941,
+        "NDCG@5": 1.0
+      },
+      "results": [
+        {
+          "rank": 1,
+          "doc_id": 80,
+          "score": 1.0,
+          "paper_id": "2102.06191v3",
+          "title": "Unsupervised Semantic Segmentation by Contrasting Object Mask Proposals"
+        },
+        {
+          "rank": 2,
+          "doc_id": 84,
+          "score": 0.594474,
+          "paper_id": "2510.13827v2",
+          "title": "Bridging the Semantic Gap: Contrastive Rewards for Multilingual Text-to-SQL with GRPO"
+        },
+        {
+          "rank": 3,
+          "doc_id": 195,
+          "score": 0.532285,
+          "paper_id": "2501.07365v3",
+          "title": "Multimodal semantic retrieval for product search"
+        },
+        {
+          "rank": 4,
+          "doc_id": 49,
+          "score": 0.462614,
+          "paper_id": "2411.09702v1",
+          "title": "On the Surprising Effectiveness of Attention Transfer for Vision Transformers"
+        },
+        {
+          "rank": 5,
+          "doc_id": 21,
+          "score": 0.41965,
+          "paper_id": "2404.05163v1",
+          "title": "Semantic Flow: Learning Semantic Field of Dynamic Scenes from Monocular Videos"
+        }
+      ]
+    }
+  }
+}

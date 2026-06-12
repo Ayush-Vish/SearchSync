@@ -1,0 +1,145 @@
+{
+  "query": "named entity recognition biomedical",
+  "top_k": 5,
+  "relevant_doc_ids": [],
+  "retrievers": {
+    "TF-IDF": {
+      "metrics": {
+        "P@5": 0.0,
+        "R@5": 0.0,
+        "F1@5": 0.0,
+        "AP": 0.0,
+        "NDCG@5": 0.0
+      },
+      "results": [
+        {
+          "rank": 1,
+          "doc_id": 131,
+          "score": 0.132158,
+          "paper_id": "2603.07502v2",
+          "title": "SeDa: A Unified System for Dataset Discovery and Multi-Entity Augmented Semantic Exploration"
+        },
+        {
+          "rank": 2,
+          "doc_id": 174,
+          "score": 0.127925,
+          "paper_id": "1703.07805v1",
+          "title": "Supervised Typing of Big Graphs using Semantic Embeddings"
+        },
+        {
+          "rank": 3,
+          "doc_id": 163,
+          "score": 0.115809,
+          "paper_id": "2108.08443v1",
+          "title": "Semantic Reinforced Attention Learning for Visual Place Recognition"
+        },
+        {
+          "rank": 4,
+          "doc_id": 166,
+          "score": 0.059951,
+          "paper_id": "1901.00392v2",
+          "title": "Attribute-Aware Attention Model for Fine-grained Representation Learning"
+        },
+        {
+          "rank": 5,
+          "doc_id": 25,
+          "score": 0.059713,
+          "paper_id": "1908.09059v1",
+          "title": "Semi-Supervised Record Linkage for Construction of Large-Scale Sociocentric Networks in Resource-limited Settings: An application to the SEARCH Study in Rural Uganda and Kenya"
+        }
+      ]
+    },
+    "BM25": {
+      "metrics": {
+        "P@5": 0.0,
+        "R@5": 0.0,
+        "F1@5": 0.0,
+        "AP": 0.0,
+        "NDCG@5": 0.0
+      },
+      "results": [
+        {
+          "rank": 1,
+          "doc_id": 131,
+          "score": 6.826692,
+          "paper_id": "2603.07502v2",
+          "title": "SeDa: A Unified System for Dataset Discovery and Multi-Entity Augmented Semantic Exploration"
+        },
+        {
+          "rank": 2,
+          "doc_id": 174,
+          "score": 6.621669,
+          "paper_id": "1703.07805v1",
+          "title": "Supervised Typing of Big Graphs using Semantic Embeddings"
+        },
+        {
+          "rank": 3,
+          "doc_id": 163,
+          "score": 5.668983,
+          "paper_id": "2108.08443v1",
+          "title": "Semantic Reinforced Attention Learning for Visual Place Recognition"
+        },
+        {
+          "rank": 4,
+          "doc_id": 25,
+          "score": 4.298387,
+          "paper_id": "1908.09059v1",
+          "title": "Semi-Supervised Record Linkage for Construction of Large-Scale Sociocentric Networks in Resource-limited Settings: An application to the SEARCH Study in Rural Uganda and Kenya"
+        },
+        {
+          "rank": 5,
+          "doc_id": 9,
+          "score": 3.706062,
+          "paper_id": "1302.1393v1",
+          "title": "Semantic integration process of business components to support information system designers"
+        }
+      ]
+    },
+    "Hybrid (alpha=0.6)": {
+      "metrics": {
+        "P@5": 0.0,
+        "R@5": 0.0,
+        "F1@5": 0.0,
+        "AP": 0.0,
+        "NDCG@5": 0.0
+      },
+      "results": [
+        {
+          "rank": 1,
+          "doc_id": 131,
+          "score": 1.0,
+          "paper_id": "2603.07502v2",
+          "title": "SeDa: A Unified System for Dataset Discovery and Multi-Entity Augmented Semantic Exploration"
+        },
+        {
+          "rank": 2,
+          "doc_id": 174,
+          "score": 0.956364,
+          "paper_id": "1703.07805v1",
+          "title": "Supervised Typing of Big Graphs using Semantic Embeddings"
+        },
+        {
+          "rank": 3,
+          "doc_id": 163,
+          "score": 0.783173,
+          "paper_id": "2108.08443v1",
+          "title": "Semantic Reinforced Attention Learning for Visual Place Recognition"
+        },
+        {
+          "rank": 4,
+          "doc_id": 25,
+          "score": 0.382619,
+          "paper_id": "1908.09059v1",
+          "title": "Semi-Supervised Record Linkage for Construction of Large-Scale Sociocentric Networks in Resource-limited Settings: An application to the SEARCH Study in Rural Uganda and Kenya"
+        },
+        {
+          "rank": 5,
+          "doc_id": 9,
+          "score": 0.297066,
+          "paper_id": "1302.1393v1",
+          "title": "Semantic integration process of business components to support information system designers"
+        }
+      ]
+    }
+  }
+}

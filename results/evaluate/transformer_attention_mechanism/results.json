@@ -1,0 +1,193 @@
+{
+  "query": "transformer attention mechanism",
+  "top_k": 5,
+  "relevant_doc_ids": [
+    1,
+    2,
+    5,
+    10,
+    12,
+    17,
+    22,
+    28,
+    32,
+    34,
+    35,
+    38,
+    43,
+    46,
+    49,
+    50,
+    54,
+    56,
+    59,
+    60,
+    66,
+    75,
+    76,
+    82,
+    85,
+    86,
+    88,
+    98,
+    100,
+    110,
+    111,
+    112,
+    134,
+    135,
+    143,
+    147,
+    150,
+    156,
+    158,
+    163,
+    170,
+    178,
+    179,
+    189,
+    193,
+    194,
+    199
+  ],
+  "retrievers": {
+    "TF-IDF": {
+      "metrics": {
+        "P@5": 1.0,
+        "R@5": 0.1064,
+        "F1@5": 0.1923,
+        "AP": 0.1064,
+        "NDCG@5": 1.0
+      },
+      "results": [
+        {
+          "rank": 1,
+          "doc_id": 112,
+          "score": 0.269208,
+          "paper_id": "2007.14902v3",
+          "title": "Linear Attention Mechanism: An Efficient Attention for Semantic Segmentation"
+        },
+        {
+          "rank": 2,
+          "doc_id": 82,
+          "score": 0.221382,
+          "paper_id": "2409.17625v3",
+          "title": "Benign Overfitting in Token Selection of Attention Mechanism"
+        },
+        {
+          "rank": 3,
+          "doc_id": 135,
+          "score": 0.214401,
+          "paper_id": "1906.04972v1",
+          "title": "Toward Interpretable Music Tagging with Self-Attention"
+        },
+        {
+          "rank": 4,
+          "doc_id": 110,
+          "score": 0.213609,
+          "paper_id": "2503.02130v2",
+          "title": "Forgetting Transformer: Softmax Attention with a Forget Gate"
+        },
+        {
+          "rank": 5,
+          "doc_id": 88,
+          "score": 0.193007,
+          "paper_id": "2203.02636v1",
+          "title": "Boosting Crowd Counting via Multifaceted Attention"
+        }
+      ]
+    },
+    "BM25": {
+      "metrics": {
+        "P@5": 1.0,
+        "R@5": 0.1064,
+        "F1@5": 0.1923,
+        "AP": 0.1064,
+        "NDCG@5": 1.0
+      },
+      "results": [
+        {
+          "rank": 1,
+          "doc_id": 110,
+          "score": 7.443701,
+          "paper_id": "2503.02130v2",
+          "title": "Forgetting Transformer: Softmax Attention with a Forget Gate"
+        },
+        {
+          "rank": 2,
+          "doc_id": 82,
+          "score": 7.304136,
+          "paper_id": "2409.17625v3",
+          "title": "Benign Overfitting in Token Selection of Attention Mechanism"
+        },
+        {
+          "rank": 3,
+          "doc_id": 135,
+          "score": 7.281401,
+          "paper_id": "1906.04972v1",
+          "title": "Toward Interpretable Music Tagging with Self-Attention"
+        },
+        {
+          "rank": 4,
+          "doc_id": 88,
+          "score": 6.922135,
+          "paper_id": "2203.02636v1",
+          "title": "Boosting Crowd Counting via Multifaceted Attention"
+        },
+        {
+          "rank": 5,
+          "doc_id": 46,
+          "score": 6.781571,
+          "paper_id": "2209.15001v3",
+          "title": "Dilated Neighborhood Attention Transformer"
+        }
+      ]
+    },
+    "Hybrid (alpha=0.6)": {
+      "metrics": {
+        "P@5": 1.0,
+        "R@5": 0.1064,
+        "F1@5": 0.1923,
+        "AP": 0.1064,
+        "NDCG@5": 1.0
+      },
+      "results": [
+        {
+          "rank": 1,
+          "doc_id": 110,
+          "score": 0.892512,
+          "paper_id": "2503.02130v2",
+          "title": "Forgetting Transformer: Softmax Attention with a Forget Gate"
+        },
+        {
+          "rank": 2,
+          "doc_id": 82,
+          "score": 0.890872,
+          "paper_id": "2409.17625v3",
+          "title": "Benign Overfitting in Token Selection of Attention Mechanism"
+        },
+        {
+          "rank": 3,
+          "doc_id": 135,
+          "score": 0.874663,
+          "paper_id": "1906.04972v1",
+          "title": "Toward Interpretable Music Tagging with Self-Attention"
+        },
+        {
+          "rank": 4,
+          "doc_id": 88,
+          "score": 0.7904,
+          "paper_id": "2203.02636v1",
+          "title": "Boosting Crowd Counting via Multifaceted Attention"
+        },
+        {
+          "rank": 5,
+          "doc_id": 112,
+          "score": 0.766924,
+          "paper_id": "2007.14902v3",
+          "title": "Linear Attention Mechanism: An Efficient Attention for Semantic Segmentation"
+        }
+      ]
+    }
+  }
+}

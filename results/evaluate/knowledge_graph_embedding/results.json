@@ -1,0 +1,155 @@
+{
+  "query": "knowledge graph embedding",
+  "top_k": 5,
+  "relevant_doc_ids": [
+    18,
+    52,
+    58,
+    64,
+    91,
+    121,
+    131,
+    151,
+    174
+  ],
+  "retrievers": {
+    "TF-IDF": {
+      "metrics": {
+        "P@5": 0.8,
+        "R@5": 0.4444,
+        "F1@5": 0.5714,
+        "AP": 0.4444,
+        "NDCG@5": 0.8688
+      },
+      "results": [
+        {
+          "rank": 1,
+          "doc_id": 174,
+          "score": 0.2118,
+          "paper_id": "1703.07805v1",
+          "title": "Supervised Typing of Big Graphs using Semantic Embeddings"
+        },
+        {
+          "rank": 2,
+          "doc_id": 52,
+          "score": 0.211692,
+          "paper_id": "2112.04368v1",
+          "title": "Semantic TrueLearn: Using Semantic Knowledge Graphs in Recommendation Systems"
+        },
+        {
+          "rank": 3,
+          "doc_id": 91,
+          "score": 0.177391,
+          "paper_id": "2310.07348v1",
+          "title": "Semantic Association Rule Learning from Time Series Data and Knowledge Graphs"
+        },
+        {
+          "rank": 4,
+          "doc_id": 64,
+          "score": 0.152496,
+          "paper_id": "1809.09924v4",
+          "title": "Hierarchy-based Image Embeddings for Semantic Image Retrieval"
+        },
+        {
+          "rank": 5,
+          "doc_id": 2,
+          "score": 0.121886,
+          "paper_id": "2504.08280v2",
+          "title": "PNE-SGAN: Probabilistic NDT-Enhanced Semantic Graph Attention Network for LiDAR Loop Closure Detection"
+        }
+      ]
+    },
+    "BM25": {
+      "metrics": {
+        "P@5": 1.0,
+        "R@5": 0.5556,
+        "F1@5": 0.7143,
+        "AP": 0.5556,
+        "NDCG@5": 1.0
+      },
+      "results": [
+        {
+          "rank": 1,
+          "doc_id": 174,
+          "score": 9.023997,
+          "paper_id": "1703.07805v1",
+          "title": "Supervised Typing of Big Graphs using Semantic Embeddings"
+        },
+        {
+          "rank": 2,
+          "doc_id": 52,
+          "score": 8.237667,
+          "paper_id": "2112.04368v1",
+          "title": "Semantic TrueLearn: Using Semantic Knowledge Graphs in Recommendation Systems"
+        },
+        {
+          "rank": 3,
+          "doc_id": 91,
+          "score": 7.482814,
+          "paper_id": "2310.07348v1",
+          "title": "Semantic Association Rule Learning from Time Series Data and Knowledge Graphs"
+        },
+        {
+          "rank": 4,
+          "doc_id": 64,
+          "score": 6.351941,
+          "paper_id": "1809.09924v4",
+          "title": "Hierarchy-based Image Embeddings for Semantic Image Retrieval"
+        },
+        {
+          "rank": 5,
+          "doc_id": 131,
+          "score": 6.250321,
+          "paper_id": "2603.07502v2",
+          "title": "SeDa: A Unified System for Dataset Discovery and Multi-Entity Augmented Semantic Exploration"
+        }
+      ]
+    },
+    "Hybrid (alpha=0.6)": {
+      "metrics": {
+        "P@5": 1.0,
+        "R@5": 0.5556,
+        "F1@5": 0.7143,
+        "AP": 0.5556,
+        "NDCG@5": 1.0
+      },
+      "results": [
+        {
+          "rank": 1,
+          "doc_id": 174,
+          "score": 1.0,
+          "paper_id": "1703.07805v1",
+          "title": "Supervised Typing of Big Graphs using Semantic Embeddings"
+        },
+        {
+          "rank": 2,
+          "doc_id": 52,
+          "score": 0.935803,
+          "paper_id": "2112.04368v1",
+          "title": "Semantic TrueLearn: Using Semantic Knowledge Graphs in Recommendation Systems"
+        },
+        {
+          "rank": 3,
+          "doc_id": 91,
+          "score": 0.800494,
+          "paper_id": "2310.07348v1",
+          "title": "Semantic Association Rule Learning from Time Series Data and Knowledge Graphs"
+        },
+        {
+          "rank": 4,
+          "doc_id": 64,
+          "score": 0.654865,
+          "paper_id": "1809.09924v4",
+          "title": "Hierarchy-based Image Embeddings for Semantic Image Retrieval"
+        },
+        {
+          "rank": 5,
+          "doc_id": 131,
+          "score": 0.549483,
+          "paper_id": "2603.07502v2",
+          "title": "SeDa: A Unified System for Dataset Discovery and Multi-Entity Augmented Semantic Exploration"
+        }
+      ]
+    }
+  }
+}

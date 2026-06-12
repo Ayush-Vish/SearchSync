@@ -1,0 +1,70 @@
+{
+  "fetch_query": "bert language model",
+  "search_query": "bert fine tuning for nlp tasks",
+  "k": 10,
+  "ndcg": 0.9676790818408763,
+  "relevances": [
+    2,
+    2,
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+  ],
+  "results": [
+    {
+      "title": "Revisiting Few-sample BERT Fine-tuning",
+      "score": 0.9058946684900764,
+      "rel": 2
+    },
+    {
+      "title": "What the [MASK]? Making Sense of Language-Specific BERT Models",
+      "score": 0.7983067431773367,
+      "rel": 2
+    },
+    {
+      "title": "gaBERT -- an Irish Language Model",
+      "score": 0.7370881015736768,
+      "rel": 1
+    },
+    {
+      "title": "Demystifying Instruction Mixing for Fine-tuning Large Language Models",
+      "score": 0.7109709069227674,
+      "rel": 2
+    },
+    {
+      "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+      "score": 0.524125208314481,
+      "rel": 2
+    },
+    {
+      "title": "Mixed-Distil-BERT: Code-mixed Language Modeling for Bangla, English, and Hindi",
+      "score": 0.5156751383608126,
+      "rel": 2
+    },
+    {
+      "title": "EstBERT: A Pretrained Language-Specific BERT for Estonian",
+      "score": 0.482852325344799,
+      "rel": 2
+    },
+    {
+      "title": "A Primer in BERTology: What we know about how BERT works",
+      "score": 0.46719665622073736,
+      "rel": 2
+    },
+    {
+      "title": "KoreALBERT: Pretraining a Lite BERT Model for Korean Language Understanding",
+      "score": 0.45741787631284253,
+      "rel": 2
+    },
+    {
+      "title": "Innovative Bert-based Reranking Language Models for Speech Recognition",
+      "score": 0.45513705878010324,
+      "rel": 2
+    }
+  ]
+}

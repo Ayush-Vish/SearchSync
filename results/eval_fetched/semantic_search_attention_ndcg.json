@@ -1,0 +1,40 @@
+{
+  "source_file": "data\\semantic_search_attention\\papers.json",
+  "query": "attention",
+  "k": 5,
+  "relevance_array": [
+    0,
+    2,
+    2,
+    0,
+    0
+  ],
+  "ndcg_score": 0.6934264036172708,
+  "top_papers": [
+    {
+      "rank": 1,
+      "title": "Semantic Jira - Semantic Expert Finder in the Bug Tracking Tool Jira",
+      "relevance": 0
+    },
+    {
+      "rank": 2,
+      "title": "Partial Connection Based on Channel Attention for Differentiable Neural Architecture Search",
+      "relevance": 2
+    },
+    {
+      "rank": 3,
+      "title": "PNE-SGAN: Probabilistic NDT-Enhanced Semantic Graph Attention Network for LiDAR Loop Closure Detection",
+      "relevance": 2
+    },
+    {
+      "rank": 4,
+      "title": "High-Level ETL for Semantic Data Warehouses -- Full Version",
+      "relevance": 0
+    },
+    {
+      "rank": 5,
+      "title": "Searching for Programmatic Policies in Semantic Spaces",
+      "relevance": 0
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "source_file": "data\\artifical_intellegence\\papers.json",
+  "query": "artificial intelligence",
+  "k": 5,
+  "relevance_array": [
+    2,
+    2,
+    1,
+    1,
+    0
+  ],
+  "ndcg_score": 1.0,
+  "top_papers": [
+    {
+      "rank": 1,
+      "title": "Physical Artificial Intelligence: The Concept Expansion of Next-Generation Artificial Intelligence",
+      "relevance": 2
+    },
+    {
+      "rank": 2,
+      "title": "Artifical intelligence and inherent mathematical difficulty",
+      "relevance": 2
+    },
+    {
+      "rank": 3,
+      "title": "Initialization of multilayer forecasting artifical neural networks",
+      "relevance": 1
+    },
+    {
+      "rank": 4,
+      "title": "Artifical atoms in interacting graphene quantum dots",
+      "relevance": 1
+    },
+    {
+      "rank": 5,
+      "title": "Cascade Training Technique for Particle Identification",
+      "relevance": 0
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+[
+  {
+    "id": "2105.06564v2",
+    "title": "Physical Artificial Intelligence: The Concept Expansion of Next-Generation Artificial Intelligence",
+    "abstract": "Artificial Intelligence has been a growth catalyst to our society and is cosidered across all idustries as a fundamental technology. However, its development has been limited to the signal processing domain that relies on the generated and collected data from other sensors. In recent research, concepts of Digital Artificial Intelligence and Physicial Artifical Intelligence have emerged and this can be considered a big step in the theoretical development of Artifical Intelligence. In this paper we explore the concept of Physicial Artifical Intelligence and propose two subdomains: Integrated Physicial Artifical Intelligence and Distributed Physicial Artifical Intelligence. The paper will also examine the trend and governance of Physicial Artifical Intelligence.",
+    "authors": [
+      "Yingbo Li",
+      "Yucong Duan",
+      "Anamaria-Beatrice Spulber",
+      "Haoyang Che",
+      "Zakaria Maamar",
+      "Zhao Li",
+      "Chen Yang",
+      "Yu lei"
+    ],
+    "categories": [
+      "cs.AI"
+    ],
+    "published": "2021-05-13T21:46:46Z",
+    "url": "http://arxiv.org/abs/2105.06564v2"
+  },
+  {
+    "id": "2408.03345v1",
+    "title": "Artifical intelligence and inherent mathematical difficulty",
+    "abstract": "This paper explores the relationship of artificial intelligence to the task of resolving open questions in mathematics. We first present an updated version of a traditional argument that limitative results from computability and complexity theory show that proof discovery is an inherently difficult problem. We then illustrate how several recent applications of artificial intelligence-inspired methods -- respectively involving automated theorem proving, SAT-solvers, and large language models -- do indeed raise novel questions about the nature of mathematical proof. We also argue that the results obtained by such techniques do not tell against our basic argument. This is so because they are embodiments of brute force search and are thus capable of deciding only statements of low logical complexity.",
+    "authors": [
+      "Walter Dean",
+      "Alberto Naibo"
+    ],
+    "categories": [
+      "math.HO",
+      "cs.AI",
+      "cs.CC",
+      "math.LO"
+    ],
+    "published": "2024-08-01T20:08:31Z",
+    "url": "http://arxiv.org/abs/2408.03345v1"
+  },
+  {
+    "id": "1410.6413v1",
+    "title": "Initialization of multilayer forecasting artifical neural networks",
+    "abstract": "In this paper, a new method was developed for initialising artificial neural networks predicting dynamics of time series. Initial weighting coefficients were determined for neurons analogously to the case of a linear prediction filter. Moreover, to improve the accuracy of the initialization method for a multilayer neural network, some variants of decomposition of the transformation matrix corresponding to the linear prediction filter were suggested. The efficiency of the proposed neural network prediction method by forecasting solutions of the Lorentz chaotic system is shown in this paper.",
+    "authors": [
+      "Vladimir V. Bochkarev",
+      "Yulia S. Maslennikova"
+    ],
+    "categories": [
+      "cs.NE",
+      "stat.ME"
+    ],
+    "published": "2014-10-23T16:54:39Z",
+    "url": "http://arxiv.org/abs/1410.6413v1"
+  },
+  {
+    "id": "0905.3667v1",
+    "title": "Artifical atoms in interacting graphene quantum dots",
+    "abstract": "We describe the theory of few Coulomb-correlated electrons in a magnetic quantum dot formed in graphene. While the corresponding nonrelativistic (Schr\u00f6dinger) problem is well understood, a naive generalization to graphene's \"relativistic\" (Dirac-Weyl) spectrum encounters divergencies and is ill-defined. We employ Sucher's projection formalism to overcome these problems. Exact diagonalization results for the two-electron quantum dot, i.e., the artificial helium atom in graphene, are presented.",
+    "authors": [
+      "Wolfgang H\u00e4usler",
+      "Reinhold Egger"
+    ],
+    "categories": [
+      "cond-mat.mes-hall",
+      "cond-mat.str-el"
+    ],
+    "published": "2009-05-22T11:58:22Z",
+    "url": "http://arxiv.org/abs/0905.3667v1"
+  },
+  {
+    "id": "physics/0611267v1",
+    "title": "Cascade Training Technique for Particle Identification",
+    "abstract": "The cascade training technique which was developed during our work on the MiniBooNE particle identification has been found to be a very efficient way to improve the selection performance, especially when very low background contamination levels are desired. The detailed description of this technique is presented here based on the MiniBooNE detector Monte Carlo simulations, using both artifical neural networks and boosted decision trees as examples.",
+    "authors": [
+      "Yong Liu",
+      "Ion Stancu"
+    ],
+    "categories": [
+      "physics.data-an",
+      "hep-ex"
+    ],
+    "published": "2006-11-27T18:47:28Z",
+    "url": "http://arxiv.org/abs/physics/0611267v1"
+  },
+  {
+    "id": "2304.08419v1",
+    "title": "Predicting Malaria Incidence Using Artifical Neural Networks and Disaggregation Regression",
+    "abstract": "Disaggregation modelling is a method of predicting disease risk at high resolution using aggregated response data. High resolution disease mapping is an important public health tool to aid the optimisation of resources, and is commonly used in assisting responses to diseases such as malaria. Current disaggregation regression methods are slow, inflexible, and do not easily allow non-linear terms.   Neural networks may offer a solution to the limitations of current disaggregation methods. This project aimed to design a neural network which mimics the behaviour of disaggregation, then benchmark it against current methods for accuracy, flexibility and speed.   Cross-validation and nested cross-validation tested neural networks against traditional disaggregation for accuracy and execution speed was measured.   Neural networks did not improve on the accuracy of current disaggregation methods, although did see an improvement in execution time. The neural network models are more flexible and offer potential for further improvements on all metrics. The R package 'Kedis' (Keras-Disaggregation) is introduced as a user-friendly method of implementing neural network disaggregation models.",
+    "authors": [
+      "Jack A. Hall",
+      "Tim C. D. Lucas"
+    ],
+    "categories": [
+      "stat.ME"
+    ],
+    "published": "2023-04-17T16:41:56Z",
+    "url": "http://arxiv.org/abs/2304.08419v1"
+  },
+  {
+    "id": "1603.05189v1",
+    "title": "Applying Artifical Neural Networks To Predict Nominal Vehicle Performance",
+    "abstract": "This paper investigates the use of artificial neural networks (ANNs) to replace traditional algorithms and manual review for identifying anomalies in vehicle run data. The specific data used for this study is from undersea vehicle qualification tests. Such data is highly non-linear, therefore traditional algorithms are not adequate and manual review is time consuming. By using ANNs to predict nominal vehicle performance based solely on information available pre-run, vehicle deviation from expected performance can be automatically identified in the post-run data. Such capability is only now becoming available due to the rapid increase in understanding of ANN framework and available computing power in the past decade. The ANN trained for the purpose of this investigation is relatively simple, to keep the computing requirements within the parameters of a modern desktop PC. This ANN showed potential in predicting vehicle performance, particularly during transient events within the run data. However, there were also several performance cases, such as steady state operation and cases which did not have sufficient training data, where the ANN showed deficiencies. It is expected that as computational power becomes more readily available, ANN understanding matures, and more training data is acquired from real world tests, the performance predictions of the ANN will surpass traditional algorithms and manual human review.",
+    "authors": [
+      "Adam J. Last"
+    ],
+    "categories": [
+      "cs.NE",
+      "eess.SY"
+    ],
+    "published": "2016-03-16T17:47:57Z",
+    "url": "http://arxiv.org/abs/1603.05189v1"
+  },
+  {
+    "id": "2408.08318v1",
+    "title": "First Analysis of the EU Artifical Intelligence Act: Towards a Global Standard for Trustworthy AI?",
+    "abstract": "The EU Artificial Intelligence Act  (AI Act) came into force in the European Union (EU) on 1 August 2024. It is a key piece of legislation both for the citizens at the heart of AI technologies and for the industry active in the internal market. The AI Act imposes progressive compliance on organisations - both private and public - involved in the global value chain of AI systems and models marketed and used in the EU. While the Act is unprecedented on an international scale in terms of its horizontal and binding regulatory scope, its global appeal in support of trustworthy AI is one of its major challenges.",
+    "authors": [
+      "Marion Ho-Dac"
+    ],
+    "categories": [
+      "cs.CY",
+      "cs.AI"
+    ],
+    "published": "2024-07-31T12:16:03Z",
+    "url": "http://arxiv.org/abs/2408.08318v1"
+  },
+  {
+    "id": "1203.4510v3",
+    "title": "Topology of Fracture Networks",
+    "abstract": "We propose a mapping from fracture systems consisting of intersecting fracture sheets in three dimensions to an abstract network consisting of nodes and links. This makes it possible to analyze fracture systems with the methods developed within modern network theory. We test the mapping for two-dimensional geological fracture outcrops and find that the equivalent networks are small-world and dissasortative. By anlayzing the Discrete Fracture Network model, which is used to generate artifical fracture networks, we also find small world networks. However, the networks turn out to be assortative.",
+    "authors": [
+      "Christian Andr\u00e9 Andresen",
+      "Alex Hansen",
+      "Romain Le Goc",
+      "Philippe Davy",
+      "Sigmund Mongstad Hope"
+    ],
+    "categories": [
+      "physics.data-an",
+      "physics.soc-ph"
+    ],
+    "published": "2012-03-19T14:48:42Z",
+    "url": "http://arxiv.org/abs/1203.4510v3"
+  },
+  {
+    "id": "1112.0913v2",
+    "title": "Magnetic anisotropy of elongated thin ferromagnetic nano-islands for artifical spin ice arrays",
+    "abstract": "The energetics of thin elongated ferromagnetic nano-islands is considered for some different shapes, aspect ratios, and applied magnetic field directions. These nano-island particles are important for artificial spin-ice materials. For low temperature, the magnetic internal energy of an individual particle is evaluated numerically as a function of the direction of a particle's net magnetization. This leads to estimations of effective anisotropy constants for (1) the easy axis along the particle's long direction, and (2) the hard axis along the particle's thin direction. A spin relaxation algorithm together with fast Fourier transform for the demagnetization field is used to solve the micromagnetics problem for a thin system. The magnetic hysteresis is also found. The results indicate some possibilities for controlling the equilibrium and dynamics in spin-ice materials by using different island geometries.",
+    "authors": [
+      "G. M. Wysin",
+      "W. A. Moura-Melo",
+      "L. A. S. M\u00f3l",
+      "A. R. Pereira"
+    ],
+    "categories": [
+      "cond-mat.mes-hall"
+    ],
+    "published": "2011-12-05T13:01:14Z",
+    "url": "http://arxiv.org/abs/1112.0913v2"
+  }
+]

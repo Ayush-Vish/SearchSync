@@ -1,0 +1,149 @@
+{
+  "query": "text summarization abstractive",
+  "top_k": 5,
+  "relevant_doc_ids": [
+    32,
+    106,
+    119
+  ],
+  "retrievers": {
+    "TF-IDF": {
+      "metrics": {
+        "P@5": 0.6,
+        "R@5": 1.0,
+        "F1@5": 0.75,
+        "AP": 0.6389,
+        "NDCG@5": 0.7328
+      },
+      "results": [
+        {
+          "rank": 1,
+          "doc_id": 185,
+          "score": 0.109024,
+          "paper_id": "1911.06657v1",
+          "title": "A Policy Editor for Semantic Sensor Networks"
+        },
+        {
+          "rank": 2,
+          "doc_id": 119,
+          "score": 0.10161,
+          "paper_id": "1907.10676v1",
+          "title": "Semantic Web for Machine Translation: Challenges and Directions"
+        },
+        {
+          "rank": 3,
+          "doc_id": 32,
+          "score": 0.100387,
+          "paper_id": "2208.03922v1",
+          "title": "CSSAM:Code Search via Attention Matching of Code Semantics and Structures"
+        },
+        {
+          "rank": 4,
+          "doc_id": 106,
+          "score": 0.098083,
+          "paper_id": "2009.07726v1",
+          "title": "Leveraging Semantic Parsing for Relation Linking over Knowledge Bases"
+        },
+        {
+          "rank": 5,
+          "doc_id": 63,
+          "score": 0.095719,
+          "paper_id": "cmp-lg/9606024v1",
+          "title": "A Data-Oriented Approach to Semantic Interpretation"
+        }
+      ]
+    },
+    "BM25": {
+      "metrics": {
+        "P@5": 0.6,
+        "R@5": 1.0,
+        "F1@5": 0.75,
+        "AP": 1.0,
+        "NDCG@5": 1.0
+      },
+      "results": [
+        {
+          "rank": 1,
+          "doc_id": 119,
+          "score": 6.366278,
+          "paper_id": "1907.10676v1",
+          "title": "Semantic Web for Machine Translation: Challenges and Directions"
+        },
+        {
+          "rank": 2,
+          "doc_id": 106,
+          "score": 6.202139,
+          "paper_id": "2009.07726v1",
+          "title": "Leveraging Semantic Parsing for Relation Linking over Knowledge Bases"
+        },
+        {
+          "rank": 3,
+          "doc_id": 32,
+          "score": 5.830665,
+          "paper_id": "2208.03922v1",
+          "title": "CSSAM:Code Search via Attention Matching of Code Semantics and Structures"
+        },
+        {
+          "rank": 4,
+          "doc_id": 63,
+          "score": 5.414481,
+          "paper_id": "cmp-lg/9606024v1",
+          "title": "A Data-Oriented Approach to Semantic Interpretation"
+        },
+        {
+          "rank": 5,
+          "doc_id": 185,
+          "score": 5.349725,
+          "paper_id": "1911.06657v1",
+          "title": "A Policy Editor for Semantic Sensor Networks"
+        }
+      ]
+    },
+    "Hybrid (alpha=0.6)": {
+      "metrics": {
+        "P@5": 0.6,
+        "R@5": 1.0,
+        "F1@5": 0.75,
+        "AP": 1.0,
+        "NDCG@5": 1.0
+      },
+      "results": [
+        {
+          "rank": 1,
+          "doc_id": 119,
+          "score": 0.966715,
+          "paper_id": "1907.10676v1",
+          "title": "Semantic Web for Machine Translation: Challenges and Directions"
+        },
+        {
+          "rank": 2,
+          "doc_id": 106,
+          "score": 0.929906,
+          "paper_id": "2009.07726v1",
+          "title": "Leveraging Semantic Parsing for Relation Linking over Knowledge Bases"
+        },
+        {
+          "rank": 3,
+          "doc_id": 32,
+          "score": 0.892791,
+          "paper_id": "2208.03922v1",
+          "title": "CSSAM:Code Search via Attention Matching of Code Semantics and Structures"
+        },
+        {
+          "rank": 4,
+          "doc_id": 185,
+          "score": 0.870121,
+          "paper_id": "1911.06657v1",
+          "title": "A Policy Editor for Semantic Sensor Networks"
+        },
+        {
+          "rank": 5,
+          "doc_id": 63,
+          "score": 0.81866,
+          "paper_id": "cmp-lg/9606024v1",
+          "title": "A Data-Oriented Approach to Semantic Interpretation"
+        }
+      ]
+    }
+  }
+}

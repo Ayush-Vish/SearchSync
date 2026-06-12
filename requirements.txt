@@ -1,0 +1,20 @@
+# Core (no install needed — stdlib only for basic keyword functionality)
+# All of the below are optional enhancements
+
+# Better NER
+spacy>=3.7.0
+# Run after install: python -m spacy download en_core_web_sm
+
+# Testing
+pytest>=7.0
+
+# Semantic retrieval (enables --semantic flag; ~80 MB model download on first use)
+sentence-transformers>=2.2.0
+numpy>=1.24
+
+# Optional: faster BM25
+# rank-bm25>=0.2.2
+
+# Optional: data analysis / evaluation plots
+# matplotlib>=3.7
+# pandas>=2.0

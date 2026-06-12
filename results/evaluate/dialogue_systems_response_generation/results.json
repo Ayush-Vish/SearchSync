@@ -1,0 +1,154 @@
+{
+  "query": "dialogue systems response generation",
+  "top_k": 5,
+  "relevant_doc_ids": [
+    36,
+    40,
+    65,
+    84,
+    97,
+    109,
+    143,
+    148
+  ],
+  "retrievers": {
+    "TF-IDF": {
+      "metrics": {
+        "P@5": 0.8,
+        "R@5": 0.5,
+        "F1@5": 0.6154,
+        "AP": 0.5,
+        "NDCG@5": 0.8688
+      },
+      "results": [
+        {
+          "rank": 1,
+          "doc_id": 143,
+          "score": 0.150088,
+          "paper_id": "1806.00778v1",
+          "title": "Multi-Cast Attention Networks for Retrieval-based Question Answering and Response Prediction"
+        },
+        {
+          "rank": 2,
+          "doc_id": 36,
+          "score": 0.116499,
+          "paper_id": "1911.10422v1",
+          "title": "SemEval-2010 Task 8: Multi-Way Classification of Semantic Relations Between Pairs of Nominals"
+        },
+        {
+          "rank": 3,
+          "doc_id": 65,
+          "score": 0.087309,
+          "paper_id": "2506.05334v2",
+          "title": "Search Arena: Analyzing Search-Augmented LLMs"
+        },
+        {
+          "rank": 4,
+          "doc_id": 40,
+          "score": 0.079012,
+          "paper_id": "2405.09814v2",
+          "title": "Semantic Gesticulator: Semantics-Aware Co-Speech Gesture Synthesis"
+        },
+        {
+          "rank": 5,
+          "doc_id": 133,
+          "score": 0.062897,
+          "paper_id": "2306.04335v3",
+          "title": "Semantic web technologies in sensor-based personal health monitoring systems: A systematic mapping study"
+        }
+      ]
+    },
+    "BM25": {
+      "metrics": {
+        "P@5": 1.0,
+        "R@5": 0.625,
+        "F1@5": 0.7692,
+        "AP": 0.625,
+        "NDCG@5": 1.0
+      },
+      "results": [
+        {
+          "rank": 1,
+          "doc_id": 143,
+          "score": 9.581432,
+          "paper_id": "1806.00778v1",
+          "title": "Multi-Cast Attention Networks for Retrieval-based Question Answering and Response Prediction"
+        },
+        {
+          "rank": 2,
+          "doc_id": 36,
+          "score": 7.513035,
+          "paper_id": "1911.10422v1",
+          "title": "SemEval-2010 Task 8: Multi-Way Classification of Semantic Relations Between Pairs of Nominals"
+        },
+        {
+          "rank": 3,
+          "doc_id": 65,
+          "score": 6.606942,
+          "paper_id": "2506.05334v2",
+          "title": "Search Arena: Analyzing Search-Augmented LLMs"
+        },
+        {
+          "rank": 4,
+          "doc_id": 40,
+          "score": 5.749973,
+          "paper_id": "2405.09814v2",
+          "title": "Semantic Gesticulator: Semantics-Aware Co-Speech Gesture Synthesis"
+        },
+        {
+          "rank": 5,
+          "doc_id": 109,
+          "score": 4.284502,
+          "paper_id": "2510.03260v1",
+          "title": "Semantic-Inductive Attribute Selection for Zero-Shot Learning"
+        }
+      ]
+    },
+    "Hybrid (alpha=0.6)": {
+      "metrics": {
+        "P@5": 0.8,
+        "R@5": 0.5,
+        "F1@5": 0.6154,
+        "AP": 0.5,
+        "NDCG@5": 0.8688
+      },
+      "results": [
+        {
+          "rank": 1,
+          "doc_id": 143,
+          "score": 1.0,
+          "paper_id": "1806.00778v1",
+          "title": "Multi-Cast Attention Networks for Retrieval-based Question Answering and Response Prediction"
+        },
+        {
+          "rank": 2,
+          "doc_id": 36,
+          "score": 0.744662,
+          "paper_id": "1911.10422v1",
+          "title": "SemEval-2010 Task 8: Multi-Way Classification of Semantic Relations Between Pairs of Nominals"
+        },
+        {
+          "rank": 3,
+          "doc_id": 65,
+          "score": 0.589533,
+          "paper_id": "2506.05334v2",
+          "title": "Search Arena: Analyzing Search-Augmented LLMs"
+        },
+        {
+          "rank": 4,
+          "doc_id": 40,
+          "score": 0.500543,
+          "paper_id": "2405.09814v2",
+          "title": "Semantic Gesticulator: Semantics-Aware Co-Speech Gesture Synthesis"
+        },
+        {
+          "rank": 5,
+          "doc_id": 133,
+          "score": 0.311351,
+          "paper_id": "2306.04335v3",
+          "title": "Semantic web technologies in sensor-based personal health monitoring systems: A systematic mapping study"
+        }
+      ]
+    }
+  }
+}

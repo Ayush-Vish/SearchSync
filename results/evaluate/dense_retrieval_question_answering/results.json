@@ -1,0 +1,151 @@
+{
+  "query": "dense retrieval question answering",
+  "top_k": 5,
+  "relevant_doc_ids": [
+    61,
+    106,
+    143,
+    195,
+    197
+  ],
+  "retrievers": {
+    "TF-IDF": {
+      "metrics": {
+        "P@5": 1.0,
+        "R@5": 1.0,
+        "F1@5": 1.0,
+        "AP": 1.0,
+        "NDCG@5": 1.0
+      },
+      "results": [
+        {
+          "rank": 1,
+          "doc_id": 197,
+          "score": 0.192267,
+          "paper_id": "2001.11673v1",
+          "title": "Augmenting Visual Question Answering with Semantic Frame Information in a Multitask Learning Approach"
+        },
+        {
+          "rank": 2,
+          "doc_id": 195,
+          "score": 0.189573,
+          "paper_id": "2501.07365v3",
+          "title": "Multimodal semantic retrieval for product search"
+        },
+        {
+          "rank": 3,
+          "doc_id": 143,
+          "score": 0.183293,
+          "paper_id": "1806.00778v1",
+          "title": "Multi-Cast Attention Networks for Retrieval-based Question Answering and Response Prediction"
+        },
+        {
+          "rank": 4,
+          "doc_id": 61,
+          "score": 0.150092,
+          "paper_id": "2601.18771v1",
+          "title": "Dep-Search: Learning Dependency-Aware Reasoning Traces with Persistent Memory"
+        },
+        {
+          "rank": 5,
+          "doc_id": 106,
+          "score": 0.120064,
+          "paper_id": "2009.07726v1",
+          "title": "Leveraging Semantic Parsing for Relation Linking over Knowledge Bases"
+        }
+      ]
+    },
+    "BM25": {
+      "metrics": {
+        "P@5": 1.0,
+        "R@5": 1.0,
+        "F1@5": 1.0,
+        "AP": 1.0,
+        "NDCG@5": 1.0
+      },
+      "results": [
+        {
+          "rank": 1,
+          "doc_id": 143,
+          "score": 10.804215,
+          "paper_id": "1806.00778v1",
+          "title": "Multi-Cast Attention Networks for Retrieval-based Question Answering and Response Prediction"
+        },
+        {
+          "rank": 2,
+          "doc_id": 197,
+          "score": 10.478581,
+          "paper_id": "2001.11673v1",
+          "title": "Augmenting Visual Question Answering with Semantic Frame Information in a Multitask Learning Approach"
+        },
+        {
+          "rank": 3,
+          "doc_id": 61,
+          "score": 9.477689,
+          "paper_id": "2601.18771v1",
+          "title": "Dep-Search: Learning Dependency-Aware Reasoning Traces with Persistent Memory"
+        },
+        {
+          "rank": 4,
+          "doc_id": 195,
+          "score": 9.464267,
+          "paper_id": "2501.07365v3",
+          "title": "Multimodal semantic retrieval for product search"
+        },
+        {
+          "rank": 5,
+          "doc_id": 106,
+          "score": 7.592365,
+          "paper_id": "2009.07726v1",
+          "title": "Leveraging Semantic Parsing for Relation Linking over Knowledge Bases"
+        }
+      ]
+    },
+    "Hybrid (alpha=0.6)": {
+      "metrics": {
+        "P@5": 1.0,
+        "R@5": 1.0,
+        "F1@5": 1.0,
+        "AP": 1.0,
+        "NDCG@5": 1.0
+      },
+      "results": [
+        {
+          "rank": 1,
+          "doc_id": 143,
+          "score": 0.978686,
+          "paper_id": "1806.00778v1",
+          "title": "Multi-Cast Attention Networks for Retrieval-based Question Answering and Response Prediction"
+        },
+        {
+          "rank": 2,
+          "doc_id": 197,
+          "score": 0.97792,
+          "paper_id": "2001.11673v1",
+          "title": "Augmenting Visual Question Answering with Semantic Frame Information in a Multitask Learning Approach"
+        },
+        {
+          "rank": 3,
+          "doc_id": 195,
+          "score": 0.902746,
+          "paper_id": "2501.07365v3",
+          "title": "Multimodal semantic retrieval for product search"
+        },
+        {
+          "rank": 4,
+          "doc_id": 61,
+          "score": 0.809881,
+          "paper_id": "2601.18771v1",
+          "title": "Dep-Search: Learning Dependency-Aware Reasoning Traces with Persistent Memory"
+        },
+        {
+          "rank": 5,
+          "doc_id": 106,
+          "score": 0.610726,
+          "paper_id": "2009.07726v1",
+          "title": "Leveraging Semantic Parsing for Relation Linking over Knowledge Bases"
+        }
+      ]
+    }
+  }
+}

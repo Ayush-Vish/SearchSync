@@ -1,0 +1,40 @@
+{
+  "fetch_query": "semantic search attention",
+  "search_query": "semantic search using self attention",
+  "k": 5,
+  "ndcg": 1.0,
+  "relevances": [
+    2,
+    2,
+    2,
+    2,
+    2
+  ],
+  "results": [
+    {
+      "title": "Beyond Self-attention: External Attention using Two Linear Layers for Visual Tasks",
+      "score": 0.8325398919790814,
+      "rel": 2
+    },
+    {
+      "title": "Integrating Three Mechanisms of Visual Attention for Active Visual Search",
+      "score": 0.7848530615078855,
+      "rel": 2
+    },
+    {
+      "title": "Elliptical Attention",
+      "score": 0.7538645293807997,
+      "rel": 2
+    },
+    {
+      "title": "Personalized Search Via Neural Contextual Semantic Relevance Ranking",
+      "score": 0.6743821999544631,
+      "rel": 2
+    },
+    {
+      "title": "Human Scanpath Prediction in Target-Present Visual Search with Semantic-Foveal Bayesian Attention",
+      "score": 0.6458792250406928,
+      "rel": 2
+    }
+  ]
+}

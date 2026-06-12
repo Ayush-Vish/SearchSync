@@ -1,0 +1,85 @@
+{
+  "query": "transformer",
+  "top_k": 2,
+  "results": [
+    {
+      "rank": 1,
+      "doc_id": 75,
+      "score": 1.0,
+      "extraction": {
+        "paper_id": "1801.04261v2",
+        "title": "Deep saliency: What is learnt by a deep network about saliency?",
+        "authors": [
+          "Sen He",
+          "Nicolas Pugeault"
+        ],
+        "published": "2018-01-12T18:32:15Z",
+        "categories": [
+          "cs.CV"
+        ],
+        "url": "http://arxiv.org/abs/1801.04261v2",
+        "named_entities": {
+          "persons": [],
+          "organizations": [
+            "CNN"
+          ],
+          "locations": [],
+          "dates": [],
+          "misc": []
+        },
+        "years_mentioned": [],
+        "emails": [],
+        "tech_keywords": [
+          "cnn",
+          "neural"
+        ],
+        "key_phrases": [
+          "saliency detection",
+          "receptive fields",
+          "deep convolutional",
+          "convolutional neural",
+          "neural networks"
+        ]
+      }
+    },
+    {
+      "rank": 2,
+      "doc_id": 6,
+      "score": 0.3333,
+      "extraction": {
+        "paper_id": "2012.06469v1",
+        "title": "DILIE: Deep Internal Learning for Image Enhancement",
+        "authors": [
+          "Indra Deep Mastan",
+          "Shanmuganathan Raman"
+        ],
+        "published": "2020-12-11T16:39:44Z",
+        "categories": [
+          "cs.CV"
+        ],
+        "url": "http://arxiv.org/abs/2012.06469v1",
+        "named_entities": {
+          "persons": [],
+          "organizations": [
+            "Deep Internal Learning for Image Enhancement"
+          ],
+          "locations": [],
+          "dates": [],
+          "misc": [
+            "two"
+          ]
+        },
+        "years_mentioned": [],
+        "emails": [],
+        "tech_keywords": [],
+        "key_phrases": [
+          "image enhancement",
+          "deep internal",
+          "internal learning",
+          "training data",
+          "consider generic"
+        ]
+      }
+    }
+  ]
+}

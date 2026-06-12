@@ -1,0 +1,39 @@
+{
+  "query": "dense retrieval",
+  "top_k": 1,
+  "results": [
+    {
+      "rank": 1,
+      "doc_id": 0,
+      "score": 1.0,
+      "extraction": {
+        "paper_id": "2209.14281v2",
+        "title": "Multilingual Search with Subword TF-IDF",
+        "authors": [
+          "Artit Wangperawong"
+        ],
+        "published": "2022-09-28T17:49:37Z",
+        "categories": [
+          "cs.CL",
+          "cs.AI",
+          "cs.LG"
+        ],
+        "url": "http://arxiv.org/abs/2209.14281v2",
+        "named_entities": {},
+        "years_mentioned": [],
+        "emails": [],
+        "tech_keywords": [
+          "retrieval",
+          "tf-idf"
+        ],
+        "key_phrases": [
+          "subword tokenization",
+          "tf idf",
+          "stf idf",
+          "multilingual search",
+          "search achieved"
+        ]
+      }
+    }
+  ]
+}

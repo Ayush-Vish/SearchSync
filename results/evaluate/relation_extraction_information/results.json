@@ -1,0 +1,153 @@
+{
+  "query": "relation extraction information",
+  "top_k": 5,
+  "relevant_doc_ids": [
+    80,
+    106,
+    125,
+    176,
+    189,
+    192,
+    194
+  ],
+  "retrievers": {
+    "TF-IDF": {
+      "metrics": {
+        "P@5": 0.8,
+        "R@5": 0.5714,
+        "F1@5": 0.6667,
+        "AP": 0.5714,
+        "NDCG@5": 0.8688
+      },
+      "results": [
+        {
+          "rank": 1,
+          "doc_id": 106,
+          "score": 0.257635,
+          "paper_id": "2009.07726v1",
+          "title": "Leveraging Semantic Parsing for Relation Linking over Knowledge Bases"
+        },
+        {
+          "rank": 2,
+          "doc_id": 176,
+          "score": 0.114255,
+          "paper_id": "1602.00515v2",
+          "title": "Marvin: Semantic annotation using multiple knowledge sources"
+        },
+        {
+          "rank": 3,
+          "doc_id": 189,
+          "score": 0.109995,
+          "paper_id": "2106.04905v1",
+          "title": "DGA-Net Dynamic Gaussian Attention Network for Sentence Semantic Matching"
+        },
+        {
+          "rank": 4,
+          "doc_id": 194,
+          "score": 0.095788,
+          "paper_id": "2003.00830v1",
+          "title": "GSANet: Semantic Segmentation with Global and Selective Attention"
+        },
+        {
+          "rank": 5,
+          "doc_id": 130,
+          "score": 0.095187,
+          "paper_id": "2101.07434v5",
+          "title": "Channelized Axial Attention for Semantic Segmentation -- Considering Channel Relation within Spatial Attention for Semantic Segmentation"
+        }
+      ]
+    },
+    "BM25": {
+      "metrics": {
+        "P@5": 0.8,
+        "R@5": 0.5714,
+        "F1@5": 0.6667,
+        "AP": 0.5714,
+        "NDCG@5": 0.8688
+      },
+      "results": [
+        {
+          "rank": 1,
+          "doc_id": 106,
+          "score": 10.666594,
+          "paper_id": "2009.07726v1",
+          "title": "Leveraging Semantic Parsing for Relation Linking over Knowledge Bases"
+        },
+        {
+          "rank": 2,
+          "doc_id": 176,
+          "score": 5.911859,
+          "paper_id": "1602.00515v2",
+          "title": "Marvin: Semantic annotation using multiple knowledge sources"
+        },
+        {
+          "rank": 3,
+          "doc_id": 189,
+          "score": 5.133974,
+          "paper_id": "2106.04905v1",
+          "title": "DGA-Net Dynamic Gaussian Attention Network for Sentence Semantic Matching"
+        },
+        {
+          "rank": 4,
+          "doc_id": 194,
+          "score": 4.881144,
+          "paper_id": "2003.00830v1",
+          "title": "GSANet: Semantic Segmentation with Global and Selective Attention"
+        },
+        {
+          "rank": 5,
+          "doc_id": 130,
+          "score": 4.150448,
+          "paper_id": "2101.07434v5",
+          "title": "Channelized Axial Attention for Semantic Segmentation -- Considering Channel Relation within Spatial Attention for Semantic Segmentation"
+        }
+      ]
+    },
+    "Hybrid (alpha=0.6)": {
+      "metrics": {
+        "P@5": 0.8,
+        "R@5": 0.5714,
+        "F1@5": 0.6667,
+        "AP": 0.5714,
+        "NDCG@5": 0.8688
+      },
+      "results": [
+        {
+          "rank": 1,
+          "doc_id": 106,
+          "score": 1.0,
+          "paper_id": "2009.07726v1",
+          "title": "Leveraging Semantic Parsing for Relation Linking over Knowledge Bases"
+        },
+        {
+          "rank": 2,
+          "doc_id": 176,
+          "score": 0.464485,
+          "paper_id": "1602.00515v2",
+          "title": "Marvin: Semantic annotation using multiple knowledge sources"
+        },
+        {
+          "rank": 3,
+          "doc_id": 189,
+          "score": 0.408661,
+          "paper_id": "2106.04905v1",
+          "title": "DGA-Net Dynamic Gaussian Attention Network for Sentence Semantic Matching"
+        },
+        {
+          "rank": 4,
+          "doc_id": 194,
+          "score": 0.369286,
+          "paper_id": "2003.00830v1",
+          "title": "GSANet: Semantic Segmentation with Global and Selective Attention"
+        },
+        {
+          "rank": 5,
+          "doc_id": 130,
+          "score": 0.322479,
+          "paper_id": "2101.07434v5",
+          "title": "Channelized Axial Attention for Semantic Segmentation -- Considering Channel Relation within Spatial Attention for Semantic Segmentation"
+        }
+      ]
+    }
+  }
+}

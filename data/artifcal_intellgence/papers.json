@@ -1,0 +1,60 @@
+[
+  {
+    "id": "2112.05657v1",
+    "title": "Artificial Intellgence -- Application in Life Sciences and Beyond. The Upper Rhine Artificial Intelligence Symposium UR-AI 2021",
+    "abstract": "The TriRhenaTech alliance presents the accepted papers of the 'Upper-Rhine Artificial Intelligence Symposium' held on October 27th 2021 in Kaiserslautern, Germany. Topics of the conference are applications of Artificial Intellgence in life sciences, intelligent systems, industry 4.0, mobility and others. The TriRhenaTech alliance is a network of universities in the Upper-Rhine Trinational Metropolitan Region comprising of the German universities of applied sciences in Furtwangen, Kaiserslautern, Karlsruhe, Offenburg and Trier, the Baden-Wuerttemberg Cooperative State University Loerrach, the French university network Alsace Tech (comprised of 14 'grandes \u00e9coles' in the fields of engineering, architecture and management) and the University of Applied Sciences and Arts Northwestern Switzerland. The alliance's common goal is to reinforce the transfer of knowledge, research, and technology, as well as the cross-border mobility of students.",
+    "authors": [
+      "Karl-Herbert Sch\u00e4fer",
+      "Franz Quint"
+    ],
+    "categories": [
+      "cs.AI",
+      "cs.CV",
+      "cs.LG",
+      "cs.NE"
+    ],
+    "published": "2021-12-10T16:43:01Z",
+    "url": "http://arxiv.org/abs/2112.05657v1"
+  },
+  {
+    "id": "2208.08757v1",
+    "title": "Speech Representation Disentanglement with Adversarial Mutual Information Learning for One-shot Voice Conversion",
+    "abstract": "One-shot voice conversion (VC) with only a single target speaker's speech for reference has become a hot research topic. Existing works generally disentangle timbre, while information about pitch, rhythm and content is still mixed together. To perform one-shot VC effectively with further disentangling these speech components, we employ random resampling for pitch and content encoder and use the variational contrastive log-ratio upper bound of mutual information and gradient reversal layer based adversarial mutual information learning to ensure the different parts of the latent space containing only the desired disentangled representation during training. Experiments on the VCTK dataset show the model achieves state-of-the-art performance for one-shot VC in terms of naturalness and intellgibility. In addition, we can transfer characteristics of one-shot VC on timbre, pitch and rhythm separately by speech representation disentanglement. Our code, pre-trained models and demo are available at https://im1eon.github.io/IS2022-SRDVC/.",
+    "authors": [
+      "SiCheng Yang",
+      "Methawee Tantrawenith",
+      "Haolin Zhuang",
+      "Zhiyong Wu",
+      "Aolan Sun",
+      "Jianzong Wang",
+      "Ning Cheng",
+      "Huaizhen Tang",
+      "Xintao Zhao",
+      "Jie Wang",
+      "Helen Meng"
+    ],
+    "categories": [
+      "eess.AS",
+      "cs.LG",
+      "cs.SD"
+    ],
+    "published": "2022-08-18T10:36:27Z",
+    "url": "http://arxiv.org/abs/2208.08757v1"
+  },
+  {
+    "id": "2312.16756v1",
+    "title": "On Chernoff Lower-Bound of Outage Threshold for Non-Central $\u03c7^2$-Distributed Beamforming Gain in URLLC Systems",
+    "abstract": "The cumulative distribution function (CDF) of a non-central $\u03c7^2$-distributed random variable (RV) is often used when measuring the outage probability of communication systems. For ultra-reliable low-latency communication (URLLC), it is important but mathematically challenging to determine the outage threshold for an extremely small outage target. This motivates us to investigate lower bounds of the outage threshold, and it is found that the one derived from the Chernoff inequality (named Cher-LB) is the most effective lower bound. This finding is associated with three rigorously established properties of the Cher-LB with respect to the mean, variance, reliability requirement, and degrees of freedom of the non-central $\u03c7^2$-distributed RV. The Cher-LB is then employed to predict the beamforming gain in URLLC for both conventional multi-antenna systems (i.e., MIMO) under first-order Markov time-varying channel and reconfigurable intellgent surface (RIS) systems. It is exhibited that, with the proposed Cher-LB, the pessimistic prediction of the beamforming gain is made sufficiently accurate for guaranteed reliability as well as the transmit-energy efficiency.",
+    "authors": [
+      "Jinfei Wang",
+      "Yi Ma",
+      "Rahim Tafazolli",
+      "Zhibo Pang"
+    ],
+    "categories": [
+      "eess.SP"
+    ],
+    "published": "2023-12-28T00:27:39Z",
+    "url": "http://arxiv.org/abs/2312.16756v1"
+  }
+]

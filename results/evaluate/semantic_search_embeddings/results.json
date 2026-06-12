@@ -1,0 +1,191 @@
+{
+  "query": "semantic search embeddings",
+  "top_k": 5,
+  "relevant_doc_ids": [
+    0,
+    4,
+    7,
+    11,
+    14,
+    16,
+    18,
+    19,
+    28,
+    30,
+    31,
+    32,
+    33,
+    58,
+    62,
+    64,
+    69,
+    80,
+    101,
+    109,
+    121,
+    122,
+    127,
+    129,
+    131,
+    136,
+    137,
+    145,
+    147,
+    149,
+    151,
+    152,
+    154,
+    162,
+    163,
+    168,
+    170,
+    174,
+    175,
+    180,
+    181,
+    182,
+    192,
+    195,
+    198
+  ],
+  "retrievers": {
+    "TF-IDF": {
+      "metrics": {
+        "P@5": 1.0,
+        "R@5": 0.1111,
+        "F1@5": 0.2,
+        "AP": 0.1111,
+        "NDCG@5": 1.0
+      },
+      "results": [
+        {
+          "rank": 1,
+          "doc_id": 127,
+          "score": 0.20528,
+          "paper_id": "2112.08918v1",
+          "title": "Khmer Word Search: Challenges, Solutions, and Semantic-Aware Search"
+        },
+        {
+          "rank": 2,
+          "doc_id": 181,
+          "score": 0.199465,
+          "paper_id": "1604.04873v1",
+          "title": "From Incremental Meaning to Semantic Unit (phrase by phrase)"
+        },
+        {
+          "rank": 3,
+          "doc_id": 64,
+          "score": 0.190503,
+          "paper_id": "1809.09924v4",
+          "title": "Hierarchy-based Image Embeddings for Semantic Image Retrieval"
+        },
+        {
+          "rank": 4,
+          "doc_id": 136,
+          "score": 0.183895,
+          "paper_id": "2105.06355v1",
+          "title": "Audio Captioning with Composition of Acoustic and Semantic Information"
+        },
+        {
+          "rank": 5,
+          "doc_id": 174,
+          "score": 0.181634,
+          "paper_id": "1703.07805v1",
+          "title": "Supervised Typing of Big Graphs using Semantic Embeddings"
+        }
+      ]
+    },
+    "BM25": {
+      "metrics": {
+        "P@5": 1.0,
+        "R@5": 0.1111,
+        "F1@5": 0.2,
+        "AP": 0.1111,
+        "NDCG@5": 1.0
+      },
+      "results": [
+        {
+          "rank": 1,
+          "doc_id": 127,
+          "score": 6.50768,
+          "paper_id": "2112.08918v1",
+          "title": "Khmer Word Search: Challenges, Solutions, and Semantic-Aware Search"
+        },
+        {
+          "rank": 2,
+          "doc_id": 14,
+          "score": 5.500999,
+          "paper_id": "2309.05113v1",
+          "title": "Personalized Search Via Neural Contextual Semantic Relevance Ranking"
+        },
+        {
+          "rank": 3,
+          "doc_id": 168,
+          "score": 5.442528,
+          "paper_id": "1405.2986v1",
+          "title": "Semantic Support for Log Analysis of Safety-Critical Embedded Systems"
+        },
+        {
+          "rank": 4,
+          "doc_id": 136,
+          "score": 5.349816,
+          "paper_id": "2105.06355v1",
+          "title": "Audio Captioning with Composition of Acoustic and Semantic Information"
+        },
+        {
+          "rank": 5,
+          "doc_id": 174,
+          "score": 5.267871,
+          "paper_id": "1703.07805v1",
+          "title": "Supervised Typing of Big Graphs using Semantic Embeddings"
+        }
+      ]
+    },
+    "Hybrid (alpha=0.6)": {
+      "metrics": {
+        "P@5": 1.0,
+        "R@5": 0.1111,
+        "F1@5": 0.2,
+        "AP": 0.1111,
+        "NDCG@5": 1.0
+      },
+      "results": [
+        {
+          "rank": 1,
+          "doc_id": 127,
+          "score": 1.0,
+          "paper_id": "2112.08918v1",
+          "title": "Khmer Word Search: Challenges, Solutions, and Semantic-Aware Search"
+        },
+        {
+          "rank": 2,
+          "doc_id": 14,
+          "score": 0.774144,
+          "paper_id": "2309.05113v1",
+          "title": "Personalized Search Via Neural Contextual Semantic Relevance Ranking"
+        },
+        {
+          "rank": 3,
+          "doc_id": 136,
+          "score": 0.764555,
+          "paper_id": "2105.06355v1",
+          "title": "Audio Captioning with Composition of Acoustic and Semantic Information"
+        },
+        {
+          "rank": 4,
+          "doc_id": 174,
+          "score": 0.745637,
+          "paper_id": "1703.07805v1",
+          "title": "Supervised Typing of Big Graphs using Semantic Embeddings"
+        },
+        {
+          "rank": 5,
+          "doc_id": 181,
+          "score": 0.732071,
+          "paper_id": "1604.04873v1",
+          "title": "From Incremental Meaning to Semantic Unit (phrase by phrase)"
+        }
+      ]
+    }
+  }
+}
